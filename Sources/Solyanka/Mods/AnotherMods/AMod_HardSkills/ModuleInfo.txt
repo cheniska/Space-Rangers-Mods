@@ -1,0 +1,14 @@
+Name=AMod_HardSkills
+Author=Huk
+Conflict=
+Priority=10
+Section=HukMods
+SmallDescription=Изменение системы получения навыков
+FullDescription=Мод изменяет текущую систему получения навыков - теперь для получения нового уровня навыка необходимо производить какие-то действия - для повышения навыки атаки, к примеру, нужно совершить n-ное количество выстрелов, и т.п.
+FullDescription=Опыт продолжает накапливаться, но не может быть потрачен, посему висит мёртвым грузом.
+
+SectionEng=HukMods
+Languages=Rus, Eng
+SmallDescriptionEng=Changes how skills are acquired.
+FullDescriptionEng=To raise an ability, practise it. For example, fire enough shots to improve Attack.
+FullDescriptionEng=Experience still accumulates, but it can no longer be spent on skills.
