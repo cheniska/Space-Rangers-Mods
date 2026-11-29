@@ -1,0 +1,540 @@
+﻿{
+    "FileID": 573785173,
+    "FileVersion": 8,
+    "ViewPos.x": -75,
+    "ViewPos.y": -186,
+    "ScriptName": "Mod_Varg_MMContainer",
+    "ScriptFileOut": "Mod_Varg_MMContainer.scr",
+    "ScriptTextOut": "Mod_Varg_MMContainer.txt",
+    "LangDatIn": "",
+    "LangDatOut": "",
+    "MainDatIn": "",
+    "MainDatOut": "",
+    "CacheDatIn": "",
+    "CacheDatOut": "",
+    "ExportLangTxt": false,
+    "ExportLangDat": false,
+    "Visual.Objects": [
+        {
+            "ConstellationCount": 0,
+            "DialogAnswers": [
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "restart",
+                    "Pos.x": 0,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 20,
+                    "Msg": "DAnswer('restart~'+CT(\"Script.Mod_Varg_MMContainer.4\"));",
+                    "AMsg.Num": "0"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 120,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 21,
+                    "Msg": "DAnswer('exit');",
+                    "AMsg.Num": "1"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "restart",
+                    "Pos.x": 240,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 22,
+                    "Msg": "DAnswer('restart~'+CT(\"Script.Mod_Varg_MMContainer.12\"));",
+                    "AMsg.Num": "2"
+                }
+            ],
+            "DialogMessages": [
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 0,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 17,
+                    "Msg": "",
+                    "DMsg.Num": "0"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 150,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 18,
+                    "Msg": "",
+                    "DMsg.Num": "1"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 300,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 19,
+                    "Msg": "",
+                    "DMsg.Num": "2"
+                }
+            ],
+            "Dialogs": [
+                {
+                    "Type": "TDialog",
+                    "Name": "MM_container",
+                    "Pos.x": 0,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 14
+                },
+                {
+                    "Type": "TDialog",
+                    "Name": "VMMC_BuyContainer",
+                    "Pos.x": 180,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 15
+                },
+                {
+                    "Type": "TDialog",
+                    "Name": "VMMC_BuyContainer_debug-buy",
+                    "Pos.x": 420,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 16
+                }
+            ],
+            "Groups": [
+                {
+                    "Type": "TGroup",
+                    "Name": "PlayerGroup",
+                    "Pos.x": 0,
+                    "Pos.y": 180,
+                    "Parent": -1,
+                    "#": 8,
+                    "Owner": 62,
+                    "Group.Type": 126,
+                    "CntShipMin": 1,
+                    "CntShipMax": 1,
+                    "SpeedMin": 100,
+                    "SpeedMax": 10000,
+                    "Weapon": 0,
+                    "CargoHook": 0,
+                    "EmptySpace": 0,
+                    "AddPlayer": true,
+                    "StatusTraderMin": 0,
+                    "StatusTraderMax": 100,
+                    "StatusWarriorMin": 0,
+                    "StatusWarriorMax": 100,
+                    "StatusPirateMin": 0,
+                    "StatusPirateMax": 100,
+                    "DistSearch": 10000,
+                    "Dialog": -1,
+                    "StrengthMin": "0",
+                    "StrengthMax": "0",
+                    "Ruins": "",
+                    "+Planet": "PlanetNew",
+                    "+State": 0
+                }
+            ],
+            "Items": [],
+            "Operations": [
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 0,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 9,
+                    "Code.Type": "Global",
+                    "Code": [
+                        "GRun();"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 60,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 10,
+                    "Code.Type": "Init",
+                    "Code": [
+                        "//SFT(\"*** Init IN\");"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 120,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 11,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "if(!ShipIsTakeoff(Player())) {",
+                        "  //SFT(\"*** Turn IN\");",
+                        "}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 180,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 12,
+                    "Code.Type": "DialogBegin",
+                    "Code": [
+                        "cur_ruin = GetShipRuins(Player());",
+                        "//SFT(\"*** DialogBegin IN\");",
+                        "if(cur_ruin)",
+                        "{",
+                        "    if(ShipType(cur_ruin) == 'RC')",
+                        "    {",
+                        "        if(GetGameOptions('FontDialog') == 0) DefSplt = '</color>-------------------------------------------------------------';",
+                        "        else if(GetGameOptions('FontDialog') == 1) DefSplt = '</color>------------------------------------------';",
+                        "        else if(GetGameOptions('FontDialog') == 2) DefSplt = '</color>-----------------------------------------';",
+                        "        else DefSplt = '</color>-------------------------------------';",
+                        "",
+                        "        if(!IsScriptActive('Mod_ExpRC') || CT('ExpRC.MMContainerMenuHook') != '1') AddDialogInject('MM_container', '', CT(\"Script.Mod_Varg_MMContainer.13\"), 1);",
+                        "",
+                        "    }",
+                        "}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": -20,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 23,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DChange(0);",
+                        "exit;"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 160,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 24,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "item=CreateQuestItem('Mod_Varg_MMContainer_Item30',Fei);",
+                        "ItemCost(item, 15000);",
+                        "AddItemToShip(Player(),item);",
+                        "RangerBaseNodes(Player(), RangerBaseNodes(Player()) - VMMC_NodePrice);",
+                        "ShipMoney(Player(), ShipMoney(Player()) - VMMC_CrPrice);",
+                        "Sound('Sound.Sell');",
+                        "DChange(1);",
+                        "exit;"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 400,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 25,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "RangerBaseNodes(Player(), RangerBaseNodes(Player()) + 3000);",
+                        "ShipMoney(Player(), ShipMoney(Player()) + 150000);",
+                        "Sound('Sound.Sell');",
+                        "DChange(2);",
+                        "exit;"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": -20,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 26,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.Mod_Varg_MMContainer.2\"),\"<0>\",VMMC_CrPrice,\"<1>\",VMMC_NodePrice));    AddDialogBlock(CT(\"Script.Mod_Varg_MMContainer.1\"), 1);",
+                        "if ((RangerBaseNodes(Player()) >= VMMC_NodePrice) && (ShipMoney(Player()) >= VMMC_CrPrice)) {",
+                        "    AddDialogBlock(CT(\"Script.Mod_Varg_MMContainer.1\"), 0);",
+                        "}",
+                        "InjectAnswer('VMMC_BuyContainer', CT(\"Script.Mod_Varg_MMContainer.1\"), 1);",
+                        "if(CT('Script.Mod_Varg_MMContainer.DebugOption') == 1) {",
+                        "  InjectAnswer('VMMC_BuyContainer_debug-buy', CT(\"Script.Mod_Varg_MMContainer.11\"), 1);",
+                        "}",
+                        "DAdd(0);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 130,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 27,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(CT(\"Script.Mod_Varg_MMContainer.3\"));    DAdd(1);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 280,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 28,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(CT(\"Script.Mod_Varg_MMContainer.10\"));    DAdd(2);"
+                    ]
+                }
+            ],
+            "Places": [],
+            "Planets": [
+                {
+                    "Type": "TPlanet",
+                    "Name": "PlanetNew",
+                    "Pos.x": 0,
+                    "Pos.y": 135,
+                    "Parent": -1,
+                    "#": 7,
+                    "Race": 62,
+                    "Owner": 62,
+                    "Economy": 14,
+                    "Goverment": 62,
+                    "RangeMin": 0,
+                    "RangeMax": 100,
+                    "Dialog": -1,
+                    "+Star": "StarNew"
+                }
+            ],
+            "Ships": [
+                {
+                    "Type": "TStarShip",
+                    "Name": "",
+                    "Pos.x": 0,
+                    "Pos.y": 45,
+                    "Parent": -1,
+                    "#": 6,
+                    "Count": 1,
+                    "Owner": 62,
+                    "Ship.Type": 126,
+                    "Player": true,
+                    "SpeedMin": 0,
+                    "SpeedMax": 10000,
+                    "Weapon": 0,
+                    "CargoHook": 0,
+                    "EmptySpace": 0,
+                    "StatusTraderMin": 0,
+                    "StatusTraderMax": 100,
+                    "StatusWarriorMin": 0,
+                    "StatusWarriorMax": 100,
+                    "StatusPirateMin": 0,
+                    "StatusPirateMax": 100,
+                    "StrengthMin": "0",
+                    "StrengthMax": "0",
+                    "Ruins": "",
+                    "+Star": "StarNew"
+                }
+            ],
+            "Stars": [
+                {
+                    "Type": "TStar",
+                    "Name": "StarNew",
+                    "Pos.x": 0,
+                    "Pos.y": 90,
+                    "Parent": -1,
+                    "#": 5,
+                    "Constellation": 0,
+                    "Priority": 0,
+                    "NoKling": false,
+                    "NoComeKling": false
+                }
+            ],
+            "States": [
+                {
+                    "Type": "TState",
+                    "Name": "PlayerState",
+                    "Pos.x": 0,
+                    "Pos.y": 205,
+                    "Parent": -1,
+                    "#": 13,
+                    "Move": 0,
+                    "MoveObj": -1,
+                    "Attack.Count": 0,
+                    "TakeItem": -1,
+                    "TakeAllItem": false,
+                    "OnTalk": "",
+                    "OnActCode": "",
+                    "EType": 0,
+                    "EUnique": "",
+                    "EMsg": ""
+                }
+            ],
+            "Variables": [
+                {
+                    "Type": "TVar",
+                    "Name": "VMMC_NodePrice",
+                    "Pos.x": 0,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 0,
+                    "Var.Type": "Int",
+                    "Init": "300",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "cur_ruin",
+                    "Pos.x": 210,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 1,
+                    "Var.Type": "Dword",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "item",
+                    "Pos.x": 330,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 2,
+                    "Var.Type": "Dword",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "DefSplt",
+                    "Pos.x": 420,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 3,
+                    "Var.Type": "Str",
+                    "Init": "",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "VMMC_CrPrice",
+                    "Pos.x": 540,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 4,
+                    "Var.Type": "Int",
+                    "Init": "15000",
+                    "Global": false
+                }
+            ]
+        }
+    ],
+    "Visual.Links": [
+        {
+            "Type": "TGraphLink",
+            "Begin": 14,
+            "End": 23,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 15,
+            "End": 24,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 16,
+            "End": 25,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 17,
+            "End": 26,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 18,
+            "End": 27,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 19,
+            "End": 28,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 6,
+            "End": 5,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 7,
+            "End": 5,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 8,
+            "End": 7,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 8,
+            "End": 13,
+            "Nom": 0,
+            "Arrow": true
+        }
+    ],
+    "Rect.Text": [
+        {
+            "Type": "TGraphRectText",
+            "Rect.Left": 632,
+            "Rect.Top": -268,
+            "Rect.Right": 1339,
+            "Rect.Bottom": -80,
+            "FStyle": 0,
+            "FColor": 10710818,
+            "BStyle": 0,
+            "BColor": 14474460,
+            "BSize": 1,
+            "BCoef": "0.300000011920929",
+            "AlignX": 0,
+            "AlignY": 0,
+            "AlignRect": false,
+            "Text": "SCR Decompiling Mod_Varg_MMContainer\r\n\r\nChangeState(...) -> Link to StateName\r\nDChange(...) -> Link to DMsg.Num\r\nDAdd(...) -> Link to AMsg.Num",
+            "Color": 16777215,
+            "Font": "Segoe UI",
+            "FontSize": 10,
+            "fsBold": true,
+            "fsItalic": false,
+            "fsUnderline": false
+        }
+    ]
+}

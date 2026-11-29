@@ -1,0 +1,906 @@
+﻿{
+    "FileID": 573785173,
+    "FileVersion": 8,
+    "ViewPos.x": -75,
+    "ViewPos.y": -186,
+    "ScriptName": "mod_npcequipment",
+    "ScriptFileOut": "mod_npcequipment.scr",
+    "ScriptTextOut": "mod_npcequipment.txt",
+    "LangDatIn": "",
+    "LangDatOut": "",
+    "MainDatIn": "",
+    "MainDatOut": "",
+    "CacheDatIn": "",
+    "CacheDatOut": "",
+    "ExportLangTxt": false,
+    "ExportLangDat": false,
+    "Visual.Objects": [
+        {
+            "ConstellationCount": 0,
+            "DialogAnswers": [
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 0,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 26,
+                    "Msg": "DAnswer('exit~'+Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str1));",
+                    "AMsg.Num": "0"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 120,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 27,
+                    "Msg": "DAnswer('exit~'+Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str1));",
+                    "AMsg.Num": "1"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 240,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 28,
+                    "Msg": "DAnswer('exit~'+Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str1));",
+                    "AMsg.Num": "2"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 360,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 29,
+                    "Msg": "DAnswer('exit~'+Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str1));",
+                    "AMsg.Num": "3"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 480,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 30,
+                    "Msg": "DAnswer('exit~'+Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str1));",
+                    "AMsg.Num": "4"
+                },
+                {
+                    "Type": "TDialogAnswer",
+                    "Name": "exit",
+                    "Pos.x": 600,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 31,
+                    "Msg": "DAnswer('exit~'+Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str1));",
+                    "AMsg.Num": "5"
+                }
+            ],
+            "DialogMessages": [
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 0,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 20,
+                    "Msg": "",
+                    "DMsg.Num": "0"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 150,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 21,
+                    "Msg": "",
+                    "DMsg.Num": "1"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 300,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 22,
+                    "Msg": "",
+                    "DMsg.Num": "2"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 480,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 23,
+                    "Msg": "",
+                    "DMsg.Num": "3"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 630,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 24,
+                    "Msg": "",
+                    "DMsg.Num": "4"
+                },
+                {
+                    "Type": "TDialogMsg",
+                    "Name": "",
+                    "Pos.x": 780,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 25,
+                    "Msg": "",
+                    "DMsg.Num": "5"
+                }
+            ],
+            "Dialogs": [
+                {
+                    "Type": "TDialog",
+                    "Name": "dBuyEq",
+                    "Pos.x": 0,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 16
+                },
+                {
+                    "Type": "TDialog",
+                    "Name": "BuyThisItem",
+                    "Pos.x": 90,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 17
+                },
+                {
+                    "Type": "TDialog",
+                    "Name": "dGiftEq",
+                    "Pos.x": 270,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 18
+                },
+                {
+                    "Type": "TDialog",
+                    "Name": "GiftThisItem",
+                    "Pos.x": 390,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 19
+                }
+            ],
+            "Groups": [
+                {
+                    "Type": "TGroup",
+                    "Name": "GroupNew",
+                    "Pos.x": 0,
+                    "Pos.y": 180,
+                    "Parent": -1,
+                    "#": 11,
+                    "Owner": 62,
+                    "Group.Type": 126,
+                    "CntShipMin": 1,
+                    "CntShipMax": 1,
+                    "SpeedMin": 100,
+                    "SpeedMax": 10000,
+                    "Weapon": 0,
+                    "CargoHook": 0,
+                    "EmptySpace": 0,
+                    "AddPlayer": true,
+                    "StatusTraderMin": 0,
+                    "StatusTraderMax": 100,
+                    "StatusWarriorMin": 0,
+                    "StatusWarriorMax": 100,
+                    "StatusPirateMin": 0,
+                    "StatusPirateMax": 100,
+                    "DistSearch": 10000,
+                    "Dialog": -1,
+                    "StrengthMin": "0",
+                    "StrengthMax": "0",
+                    "Ruins": "",
+                    "+Planet": "PlanetNew",
+                    "+State": 0
+                }
+            ],
+            "Items": [],
+            "Operations": [
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 0,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 12,
+                    "Code.Type": "Global",
+                    "Code": [
+                        "GRun();"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 60,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 13,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "if(ShipPartners(Player())+PlayerPirates()!=AmodCurPartners)",
+                        "\t{",
+                        "\tfor(i=0;i<ShipPartners(Player());i=i+1)",
+                        "\t\t{",
+                        "\t\tdwd0=ShipPartners(Player(),i);",
+                        "\t\tif(ShipFindCustomShipInfoByType(dwd0,'AMod_NpcEquipment_infos')<0)ShipAddCustomShipInfo(dwd0,'AMod_NpcEquipment_infos','NoShow');",
+                        "\t\t}",
+                        "\tfor(i=0;i<PlayerPirates();i=i+1)",
+                        "\t\t{",
+                        "\t\tdwd0=PlayerPirates(i);",
+                        "\t\tif(ShipFindCustomShipInfoByType(dwd0,'AMod_NpcEquipment_infos')<0)ShipAddCustomShipInfo(dwd0,'AMod_NpcEquipment_infos','NoShow');",
+                        "\t\t}",
+                        "\tAmodCurPartners=ShipPartners(Player())+PlayerPirates();",
+                        "\t}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 120,
+                    "Pos.y": 440,
+                    "Parent": -1,
+                    "#": 14,
+                    "Code.Type": "DialogBegin",
+                    "Code": [
+                        "if(GetTalkShip()>0) {",
+                        "  if(!ShipInScript(GetTalkShip())) {",
+                        "    if(!TalkByAI()) {",
+                        "      if(ShipOwner(GetTalkShip())<5 || ShipOwner(GetTalkShip())==7) {",
+                        "        int0=1;",
+                        "        if(ShipTypeN(GetTalkShip())==t_Warrior && ShipSubType(GetTalkShip())==1)int0=0;",
+                        "        if(ShipTypeN(GetTalkShip())==t_Tranclucator)int0=0;",
+                        "        if(ShipScanerPower(Player())<ShipProtectability(GetTalkShip()))int0=0;",
+                        "        if(ShipIsPartner(GetTalkShip())==Player())",
+                        "        \t{",
+                        "        \tint0=0;",
+                        "        \tAddDialogInject('dGiftEq','',CT('Script.mod_npcequipment.OfferGift'),0);",
+                        "        \t}",
+                        "        if(int0==1)AddDialogInject('dBuyEq','',CT('Script.mod_npcequipment.OfferTrade'),0);",
+                        "      }",
+                        "    }",
+                        "  }",
+                        "}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": -20,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 32,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "if(RelationToRanger(GetTalkShip(),Player())<30) {",
+                        "  int0=Rnd(0,1);",
+                        "  if(int0==0)str0='</color>'+CT('Talk.Trade.AnswerBadRelations');",
+                        "  else str0='</color>'+CT('Talk.Trade.AnswerBadRelations1');",
+                        "  str1=CT('Script.mod_npcequipment.EndCall');",
+                        "  DChange(1);",
+                        "  exit;",
+                        "}",
+                        "if(RelationToRanger(GetTalkShip(),Player())>=30) {",
+                        "  if(ShipGetBad(GetTalkShip())) {",
+                        "    int0=Rnd(0,1);",
+                        "    if(int0==0)str0=CT('Script.mod_npcequipment.BusyInBattle');",
+                        "    else str0=Format(CT('Script.mod_npcequipment.HelpFirst'),\"<0>\",ShipName(Player()),\"<1>\",Name(ShipGetBad(GetTalkShip())));",
+                        "    str1=CT('Script.mod_npcequipment.EndCall');",
+                        "    DChange(1);",
+                        "    exit;",
+                        "  }",
+                        "  if(!ShipGetBad(GetTalkShip())) {",
+                        "    int0=0;",
+                        "    for(i=1;i<ShipItems(GetTalkShip());i=i+1)",
+                        "    \t{",
+                        "    \tdwd0=ShipItems(GetTalkShip(),i);",
+                        "    \tif(ItemType(dwd0)==t_FuelTanks && ItemIsInUse(dwd0))continue;",
+                        "    \tif(ItemType(dwd0)==t_Engine && ItemIsInUse(dwd0))continue;",
+                        "    \tif(ItemType(dwd0)<t_FuelTanks)continue;",
+                        "    \tif(ItemType(dwd0)>t_CustomWeapon)continue;",
+                        "    \tif(ItemInScript(dwd0))continue;",
+                        "    \tif(NoDropItem(dwd0))continue;",
+                        "    \tif(dwd0==ShipWeapon(GetTalkShip(),1))continue;",
+                        "    \tint0=1;",
+                        "    \tbreak;",
+                        "    \t}",
+                        "    if(ShipItems(GetTalkShip())<7)int0=0;",
+                        "    if(int0==0)",
+                        "    \t{",
+                        "    \tstr0=CT('Script.mod_npcequipment.NothingToSell');",
+                        "    \tstr1=CT('Script.mod_npcequipment.EndCall');",
+                        "    \t}",
+                        "    if(int0==1)",
+                        "    \t{",
+                        "    \tif(Dist(GetTalkShip(),Player())<=250)",
+                        "    \t\t{",
+                        "    \t\tstr0=CT('Script.mod_npcequipment.SellingOnly');",
+                        "    \t\tstr1=CT('Script.mod_npcequipment.EndCall');",
+                        "    \t\t}",
+                        "    \tif(Dist(GetTalkShip(),Player())>250)",
+                        "    \t\t{",
+                        "    \t\tstr0=CT('Script.mod_npcequipment.Approach');",
+                        "    \t\tstr1=CT('Script.mod_npcequipment.EndCall');",
+                        "    \t\t}",
+                        "    \t}",
+                        "    if(int0==0) {",
+                        "      DChange(1);",
+                        "      exit;",
+                        "    }",
+                        "    if(int0==1) {",
+                        "      if(Dist(GetTalkShip(),Player())>250) {",
+                        "        DChange(1);",
+                        "        exit;",
+                        "      }",
+                        "      if(Dist(GetTalkShip(),Player())<=250) {",
+                        "        DChange(0);",
+                        "        exit;",
+                        "      }",
+                        "    }",
+                        "  }",
+                        "}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 70,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 33,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "dwd0=ShipItems(GetTalkShip(),GAnswerData);",
+                        "int0=ItemCost(dwd0)*5;",
+                        "if(ShipMoney(Player())>=int0)",
+                        "\t{",
+                        "\tstr0=Format(CT('Script.mod_npcequipment.AcceptPrice'),\"<0>\",Name(dwd0),\"<1>\",int0);",
+                        "\tstr1=CT('Script.mod_npcequipment.Dock');",
+                        "\t}",
+                        "if(ShipMoney(Player())<int0)",
+                        "\t{",
+                        "\tstr0=Format(CT('Script.mod_npcequipment.PaymentFirst'),\"<0>\",Name(dwd0));",
+                        "\tstr1=CT('Script.mod_npcequipment.EndCall');",
+                        "\t}",
+                        "DChange(2);",
+                        "exit;"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 250,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 34,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "if(Dist(GetTalkShip(),Player())<=250)",
+                        "\t{",
+                        "\tstr0=Format(CT('Script.mod_npcequipment.CargoLimit'),\"<0>\",ShipFreeSpace(GetTalkShip()));",
+                        "\tstr1=CT('Script.mod_npcequipment.EndCall');",
+                        "\t}",
+                        "if(Dist(GetTalkShip(),Player())>250)",
+                        "\t{",
+                        "\tstr0='</color>Так ничего у нас не выйдет. Подлети поближе, тогда и поговорим.';",
+                        "\tstr1=CT('Script.mod_npcequipment.EndCall');",
+                        "\t}",
+                        "if(Dist(GetTalkShip(),Player())<=250) {",
+                        "  DChange(4);",
+                        "  exit;",
+                        "}",
+                        "if(Dist(GetTalkShip(),Player())>250) {",
+                        "  DChange(3);",
+                        "  exit;",
+                        "}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 370,
+                    "Pos.y": 305,
+                    "Parent": -1,
+                    "#": 35,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "dwd0=ShipItems(Player(),GAnswerData);",
+                        "int0=ItemSize(dwd0);",
+                        "ShipCalcParam(GetTalkShip());",
+                        "str0=CT('Script.mod_npcequipment.AcceptGift');",
+                        "str1=CT('Script.mod_npcequipment.EndCall');",
+                        "DChange(5);",
+                        "exit;"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": -20,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 36,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str0));    for(i=1;i<ShipItems(GetTalkShip());i=i+1)",
+                        "\t{",
+                        "\tdwd0=ShipItems(GetTalkShip(),i);",
+                        "\tif(ItemType(dwd0)==t_FuelTanks && ItemIsInUse(dwd0))continue;",
+                        "\tif(ItemType(dwd0)==t_Engine && ItemIsInUse(dwd0))continue;",
+                        "\tif(ItemType(dwd0)<t_FuelTanks)continue;",
+                        "\tif(ItemType(dwd0)>t_CustomWeapon)continue;",
+                        "\tif(ItemInScript(dwd0))continue;",
+                        "\tif(NoDropItem(dwd0))continue;",
+                        "\tif(dwd0==ShipWeapon(GetTalkShip(),1))continue;",
+                        "\tint0=ItemCost(dwd0)*5;",
+                        "\tInjectAnswer('BuyThisItem',Name(dwd0)+Format(CT('Script.mod_npcequipment.Price'),\"<0>\",int0),i);",
+                        "\t}",
+                        "DAdd(0);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 130,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 37,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str0));    DAdd(1);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 280,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 38,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str0));    DAdd(2);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 460,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 39,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str0));    DAdd(3);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 610,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 40,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str0));    for(i=1;i<ShipItems(Player());i=i+1)",
+                        "\t{",
+                        "\tdwd0=ShipItems(Player(),i);",
+                        "\tif(ItemIsInUse(dwd0))continue;",
+                        "\tif(ItemType(dwd0)<t_FuelTanks)continue;",
+                        "\tif(ItemType(dwd0)>t_CustomWeapon)continue;",
+                        "\tif(ItemInScript(dwd0))continue;",
+                        "\tif(NoDropItem(dwd0))continue;",
+                        "\tint0=ItemSize(dwd0);",
+                        "\tif(ShipFreeSpace(GetTalkShip())>=int0)InjectAnswer('GiftThisItem',Name(dwd0)+Format(CT('Script.mod_npcequipment.Tonnage'),\"<0>\",ItemSize(dwd0)),i);",
+                        "\t}",
+                        "DAdd(4);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 760,
+                    "Pos.y": 350,
+                    "Parent": -1,
+                    "#": 41,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "DText(Format(CT(\"Script.mod_npcequipment.0\"),\"<0>\",str0));    DAdd(5);"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 220,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 42,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "if(ShipMoney(Player())>=int0) {",
+                        "  dwd0=GetItemFromShip(GetTalkShip(),GAnswerData);",
+                        "  AddItemToShip(Player(),dwd0);",
+                        "  ShipMoney(Player(),ShipMoney(Player())-int0);",
+                        "  ShipMoney(GetTalkShip(),ShipMoney(GetTalkShip())+int0);",
+                        "  Sound('Sound.Sell');",
+                        "  RelationToRanger(GetTalkShip(),Player(),RelationToRanger(GetTalkShip(),Player())+Rnd(2,8));",
+                        "}"
+                    ]
+                },
+                {
+                    "Type": "Top",
+                    "Name": "",
+                    "Pos.x": 580,
+                    "Pos.y": 395,
+                    "Parent": -1,
+                    "#": 43,
+                    "Code.Type": "Turn",
+                    "Code": [
+                        "if(ShipFreeSpace(GetTalkShip())>=int0) {",
+                        "  dwd0=GetItemFromShip(Player(),GAnswerData);",
+                        "  AddItemToShip(GetTalkShip(),dwd0);",
+                        "  int0=0;",
+                        "  if(ShipTypeN(GetTalkShip())==t_Pirate)",
+                        "  \t{",
+                        "  \tif(GetShipPirateRank(Player())==7)",
+                        "  \t\t{",
+                        "  \t\tNoDropItem(dwd0,1);",
+                        "  \t\tItemExtraSpecialsAddByType(dwd0,FindBonusByCustomTag('PlayerGiftItem'),1);",
+                        "  \t\tint0=1;",
+                        "  \t\t}",
+                        "  \t}",
+                        "  else",
+                        "  \t{",
+                        "  \tif(ShipRank(Player())==7)",
+                        "  \t\t{",
+                        "  \t\tNoDropItem(dwd0,1);",
+                        "  \t\tItemExtraSpecialsAddByType(dwd0,FindBonusByCustomTag('PlayerGiftItem'),1);",
+                        "  \t\tint0=1;",
+                        "  \t\t}",
+                        "  \t}",
+                        "  ArrangeItems(GetTalkShip());",
+                        "  ShipCalcParam(GetTalkShip());",
+                        "  RelationToRanger(GetTalkShip(),Player(),RelationToRanger(GetTalkShip(),Player())+Rnd(2,8));",
+                        "  if(int0==1)",
+                        "  \t{",
+                        "  \tfor(i=1;i<ShipItems(GetTalkShip());i=i+1)",
+                        "  \t\t{",
+                        "  \t\tdwd0=ShipItems(GetTalkShip(),i);",
+                        "  \t\tif(ItemIsInUse(dwd0))continue;",
+                        "  \t\tif(ItemExtraSpecialsCountByType(dwd0,FindBonusByCustomTag('PlayerGiftItem'))<1)continue;",
+                        "  \t\tNoDropItem(dwd0,0);",
+                        "  \t\tItemExtraSpecialsDeleteByType(dwd0,FindBonusByCustomTag('PlayerGiftItem'),1);",
+                        "  \t\t}",
+                        "  \t}",
+                        "}"
+                    ]
+                }
+            ],
+            "Places": [],
+            "Planets": [
+                {
+                    "Type": "TPlanet",
+                    "Name": "PlanetNew",
+                    "Pos.x": 0,
+                    "Pos.y": 135,
+                    "Parent": -1,
+                    "#": 10,
+                    "Race": 62,
+                    "Owner": 62,
+                    "Economy": 14,
+                    "Goverment": 62,
+                    "RangeMin": 0,
+                    "RangeMax": 100,
+                    "Dialog": -1,
+                    "+Star": "StarNew"
+                }
+            ],
+            "Ships": [
+                {
+                    "Type": "TStarShip",
+                    "Name": "",
+                    "Pos.x": 0,
+                    "Pos.y": 45,
+                    "Parent": -1,
+                    "#": 9,
+                    "Count": 1,
+                    "Owner": 62,
+                    "Ship.Type": 126,
+                    "Player": true,
+                    "SpeedMin": 0,
+                    "SpeedMax": 10000,
+                    "Weapon": 0,
+                    "CargoHook": 0,
+                    "EmptySpace": 0,
+                    "StatusTraderMin": 0,
+                    "StatusTraderMax": 100,
+                    "StatusWarriorMin": 0,
+                    "StatusWarriorMax": 100,
+                    "StatusPirateMin": 0,
+                    "StatusPirateMax": 100,
+                    "StrengthMin": "0",
+                    "StrengthMax": "0",
+                    "Ruins": "",
+                    "+Star": "StarNew"
+                }
+            ],
+            "Stars": [
+                {
+                    "Type": "TStar",
+                    "Name": "StarNew",
+                    "Pos.x": 0,
+                    "Pos.y": 90,
+                    "Parent": -1,
+                    "#": 8,
+                    "Constellation": 0,
+                    "Priority": 0,
+                    "NoKling": false,
+                    "NoComeKling": false
+                }
+            ],
+            "States": [
+                {
+                    "Type": "TState",
+                    "Name": "StateNew",
+                    "Pos.x": 0,
+                    "Pos.y": 205,
+                    "Parent": -1,
+                    "#": 15,
+                    "Move": 0,
+                    "MoveObj": -1,
+                    "Attack.Count": 0,
+                    "TakeItem": -1,
+                    "TakeAllItem": false,
+                    "OnTalk": "",
+                    "OnActCode": "",
+                    "EType": 0,
+                    "EUnique": "",
+                    "EMsg": ""
+                }
+            ],
+            "Variables": [
+                {
+                    "Type": "TVar",
+                    "Name": "dwd0",
+                    "Pos.x": 0,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 0,
+                    "Var.Type": "Dword",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "int0",
+                    "Pos.x": 60,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 1,
+                    "Var.Type": "Int",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "str0",
+                    "Pos.x": 150,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 2,
+                    "Var.Type": "Str",
+                    "Init": "",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "str1",
+                    "Pos.x": 240,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 3,
+                    "Var.Type": "Str",
+                    "Init": "",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "i",
+                    "Pos.x": 300,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 4,
+                    "Var.Type": "Int",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "int1",
+                    "Pos.x": 390,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 5,
+                    "Var.Type": "Int",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "dwd1",
+                    "Pos.x": 450,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 6,
+                    "Var.Type": "Int",
+                    "Init": "0",
+                    "Global": false
+                },
+                {
+                    "Type": "TVar",
+                    "Name": "AmodCurPartners",
+                    "Pos.x": 540,
+                    "Pos.y": 0,
+                    "Parent": -1,
+                    "#": 7,
+                    "Var.Type": "Int",
+                    "Init": "0",
+                    "Global": false
+                }
+            ]
+        }
+    ],
+    "Visual.Links": [
+        {
+            "Type": "TGraphLink",
+            "Begin": 16,
+            "End": 32,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 17,
+            "End": 33,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 18,
+            "End": 34,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 19,
+            "End": 35,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 20,
+            "End": 36,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 21,
+            "End": 37,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 22,
+            "End": 38,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 23,
+            "End": 39,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 24,
+            "End": 40,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 25,
+            "End": 41,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 28,
+            "End": 42,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 31,
+            "End": 43,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 9,
+            "End": 8,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 10,
+            "End": 8,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 11,
+            "End": 10,
+            "Nom": 0,
+            "Arrow": true
+        },
+        {
+            "Type": "TGraphLink",
+            "Begin": 11,
+            "End": 15,
+            "Nom": 0,
+            "Arrow": true
+        }
+    ],
+    "Rect.Text": [
+        {
+            "Type": "TGraphRectText",
+            "Rect.Left": 632,
+            "Rect.Top": -268,
+            "Rect.Right": 1339,
+            "Rect.Bottom": -80,
+            "FStyle": 0,
+            "FColor": 10710818,
+            "BStyle": 0,
+            "BColor": 14474460,
+            "BSize": 1,
+            "BCoef": "0.300000011920929",
+            "AlignX": 0,
+            "AlignY": 0,
+            "AlignRect": false,
+            "Text": "SCR Decompiling mod_npcequipment\r\n\r\nChangeState(...) -> Link to StateName\r\nDChange(...) -> Link to DMsg.Num\r\nDAdd(...) -> Link to AMsg.Num",
+            "Color": 16777215,
+            "Font": "Segoe UI",
+            "FontSize": 10,
+            "fsBold": true,
+            "fsItalic": false,
+            "fsUnderline": false
+        }
+    ]
+}

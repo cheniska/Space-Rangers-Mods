@@ -1,0 +1,28 @@
+Name=MMContainer
+Author=VargWiZZ
+Conflict=
+Priority=1
+Section=Солянка
+SectionEng=Solyanka
+Languages=Rus,Eng
+SmallDescription=<color=200,25,25>(Тестируется)</color> Добавляет в игру контейнер для микромодулей.
+
+FullDescription=<color=200,25,25>(Тестируется)</color> 
+FullDescription= - Добавляет в игру контейнер для микромодулей. Версия 14.
+FullDescription= - Контейнер доступен к покупке на Центре Рейнджеров за 15 000 кредитов и 300 нод. 
+FullDescription= - Микромодули с " --- ", " cr, " и с переносом строки просто сломают контейнер. ММ от кастомных факций (портальные и клисанские) влезать не должны.
+FullDescription= - В будущем планирую попробовать добавить совместимость с черным рынком, м.б. версии с комплектом ММ как дроп или раздачу на неизвестных планетах. 
+FullDescription= - Пишите, что понравилось и что добавить: Discord @VargWiZZ.
+FullDescription= 
+FullDescription= - Sound Effect by freesound_community from pixabay.com/sound-effects/people-coffee-slurp-7-94517/ .
+FullDescription= - 3D Model by CGgame from www.fab.com/listings/27f573b6-4e85-4eba-ad4c-a2b9770fea83 and colour scheme was edited by me.
+
+
+
+
+SmallDescriptionEng=Adds a micromodule container to the game.
+FullDescriptionEng=Version 14. The container holds up to 30 micromodules.
+FullDescriptionEng=Buy it at a Ranger Center for 15,000 credits and 300 nodes.
+FullDescriptionEng=Micromodule names containing " --- ", " cr, " or line breaks may break the container. Modules from custom factions such as portal invaders and Klissans are intended to be excluded.
+FullDescriptionEng=Feedback and suggestions: VargWiZZ on Discord.
+FullDescriptionEng=Sound effect: freesound_community (Pixabay). 3D model: CGgame (Fab). The mod author changed the colour scheme.
