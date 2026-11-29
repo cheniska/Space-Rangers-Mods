@@ -1,0 +1,14 @@
+Name=Cat_MM
+Author=MLGcat, Elemental Games, denball, VargWiZZ
+Conflict=
+Dependence=
+Priority=99
+Section=КОТянка
+SectionEng=CATyanka
+Languages=Rus,Eng
+SmallDescription=Добавление новых ММ, а также линейка доминаторских микромодулей
+FullDescription=- Добавление 44 новых ММ первого уровня, а также линейка доминаторских микромодулей 1 уровня в количестве 14 штук.
+FullDescription=- Внимание, модули весьма сильные, рекомендую использовать только на сложности 250+
+SmallDescriptionEng=Adding 30 new third level MMs, as well as a line of 14 dominator level 3 micromodules.
+FullDescriptionEng=- Adding 30 new third level MMs, as well as a line of dominator level 3 micromodules in the amount of 14 pieces.
+FullDescriptionEng=- Attention, the modules are very strong, I recommend using only on difficulty 250+ 

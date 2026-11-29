@@ -1,0 +1,4203 @@
+{
+  "FileID": 573785173,
+  "FileVersion": 8,
+  "ViewPos.x": -396,
+  "ViewPos.y": -348,
+  "ScriptName": "Yamato",
+  "ScriptFileOut": "DATA\\Script\\Yamato.scr",
+  "ScriptTextOut": "DATA\\Script\\Yamato.txt",
+  "LangDatIn": "CFG\\Rus\\Lang.txt",
+  "LangDatOut": "CFG\\Rus\\Lang.dat",
+  "MainDatIn": "CFG\\Main.txt",
+  "MainDatOut": "CFG\\Main.dat",
+  "CacheDatIn": "CFG\\CacheData.txt",
+  "CacheDatOut": "CFG\\CacheData.dat",
+  "ExportLangTxt": true,
+  "ExportLangDat": true,
+  "Visual.Objects": [
+    {
+      "DialogAnswers": [
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 740,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 31,
+          "Msg": "Ладно-ладно, уже взлетаю...",
+          "AMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 33,
+          "Msg": "Купить корпус за <cost> cr.",
+          "AMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 34,
+          "Msg": "Оставить в музей.",
+          "AMsg.Num": "2"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 760,
+          "Pos.y": 210,
+          "Parent": -1,
+          "#": 36,
+          "Msg": "Я подумаю...",
+          "AMsg.Num": "3"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 820,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 42,
+          "Msg": "Эх, в детстве я любил ходить в музеи и смотреть на экспонаты, такой внушительный корабль точно придаст мотивации подросткам пойти в армию или в ряды рейнджеров.",
+          "AMsg.Num": "4"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 820,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 43,
+          "Msg": "Отлично, пойду посмотрю на него.",
+          "AMsg.Num": "5"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 50,
+          "Msg": "Ямато. Я привозил его на <base_name> недавно.",
+          "AMsg.Num": "6"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 780,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 52,
+          "Msg": "Ок.",
+          "AMsg.Num": "7"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 760,
+          "Pos.y": 320,
+          "Parent": -1,
+          "#": 62,
+          "Msg": "Мне нужно ещё подумать.",
+          "AMsg.Num": "8"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 65,
+          "Msg": "Ямато, Линкор такой...",
+          "AMsg.Num": "9"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 780,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 67,
+          "Msg": "Ладно, видимо я ошибся...",
+          "AMsg.Num": "10"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 920,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 68,
+          "Msg": "Ну, осталось только дождаться, когда вы закончите работу.",
+          "AMsg.Num": "11"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 77,
+          "Msg": "А когда сможете закончить?",
+          "AMsg.Num": "12"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 780,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 79,
+          "Msg": "Хорошо",
+          "AMsg.Num": "13"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 740,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 81,
+          "Msg": "До свидания",
+          "AMsg.Num": "14"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 87,
+          "Msg": "Как вы смеете?! Это вообще-то отреставрированный легендарный крейсер Ямато!",
+          "AMsg.Num": "15"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 780,
+          "Pos.y": 420,
+          "Parent": -1,
+          "#": 90,
+          "Msg": "Я передумал.",
+          "AMsg.Num": "16"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 800,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 91,
+          "Msg": "Глобальная модернизация всех систем корабля (<upgrade_cost> cr.)",
+          "AMsg.Num": "17"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 860,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 95,
+          "Msg": "Отлично! Наконец я получил его, Линкор Ямато!",
+          "AMsg.Num": "18"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 102,
+          "Msg": "Ну, ладно",
+          "AMsg.Num": "19"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 840,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 104,
+          "Msg": "Решено! Ждать столько времени я не могу, я проспонсирую этот проект.",
+          "AMsg.Num": "20"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 840,
+          "Pos.y": 60,
+          "Parent": -1,
+          "#": 105,
+          "Msg": "Ну нет, столько денег у меня нет, так что справляйтесь своими силами.",
+          "AMsg.Num": "21"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 840,
+          "Pos.y": 80,
+          "Parent": -1,
+          "#": 110,
+          "Msg": "Я подумаю",
+          "AMsg.Num": "22"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 780,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 128,
+          "Msg": "Слушать дальше",
+          "AMsg.Num": "23"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 141,
+          "Msg": "Отключить противоракетную систему \"Эгида\"",
+          "AMsg.Num": "24"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": -40,
+          "Parent": -1,
+          "#": 142,
+          "Msg": "Активировать противоракетную систему \"Эгида\"",
+          "AMsg.Num": "25"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 340,
+          "Pos.y": -40,
+          "Parent": -1,
+          "#": 147,
+          "Msg": "Поднять щиты",
+          "AMsg.Num": "26"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 340,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 148,
+          "Msg": "Убрать щиты",
+          "AMsg.Num": "27"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 290,
+          "Pos.y": 160,
+          "Parent": -1,
+          "#": 154,
+          "Msg": "Выпустить штурмовиков (недостаточно ресурсов)",
+          "AMsg.Num": "28"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 220,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 155,
+          "Msg": "Выпустить штурмовиков",
+          "AMsg.Num": "29"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 290,
+          "Pos.y": 190,
+          "Parent": -1,
+          "#": 160,
+          "Msg": "Выпустить штурмовиков (уже запущены)",
+          "AMsg.Num": "30"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 340,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 163,
+          "Msg": "Поднять щиты (недостаточно энергии)",
+          "AMsg.Num": "31"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 290,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 165,
+          "Msg": "Выпустить штурмовиков (активно камуфлирующее устройство)",
+          "AMsg.Num": "32"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 340,
+          "Pos.y": 410,
+          "Parent": -1,
+          "#": 173,
+          "Msg": "Чуть позже, пожалуй",
+          "AMsg.Num": "33"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 300,
+          "Pos.y": 490,
+          "Parent": -1,
+          "#": 174,
+          "Msg": "А давайте!",
+          "AMsg.Num": "34"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": -180,
+          "Pos.y": 260,
+          "Parent": -1,
+          "#": 185,
+          "Msg": "Следуй за мной",
+          "AMsg.Num": "35"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": -140,
+          "Pos.y": 260,
+          "Parent": -1,
+          "#": 188,
+          "Msg": "Немедленно атакуй корабль...",
+          "AMsg.Num": "36"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": -100,
+          "Pos.y": 260,
+          "Parent": -1,
+          "#": 189,
+          "Msg": "Прекратить любые действия!",
+          "AMsg.Num": "37"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": -60,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 195,
+          "Msg": "Далее",
+          "AMsg.Num": "38"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": -220,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 196,
+          "Msg": "Далее",
+          "AMsg.Num": "39"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": -100,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 198,
+          "Msg": "Нет, пожалуй, не стоит",
+          "AMsg.Num": "40"
+        }
+      ],
+      "DialogMessages": [
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 14,
+          "Msg": "А? Ты там совсем оборзел <ShipName(Player())>? Очкарики уже отказываются брать хлам, так ты его нам решил сбагрить, давай проваливай и хлам свой забери!",
+          "DMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 30,
+          "Msg": "Что это вы нам привезли? Вы бы еще консервных банок насобирали! Ну сколько можно, <ShipName(Player())>? Вы, рейджеры, каждый день таскаете нам на базу сотни тонн хлама.\r\nУ нас тут не свалка между прочим, забирайте свой \"корабль\" и летите отсюда.",
+          "DMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 210,
+          "Parent": -1,
+          "#": 32,
+          "Msg": "Да-да, мы вас ждали, нам удалось его восстановить, однако его ТТХ оставляет желать лучшего, как-никак его технологиям больше тысячи лет... Годится он сейчас разве что для музея, но если вы желаете его купить, мешать вам не станем. Решать вам, можете не спешить с ответом.\r\nСтоимость покупки составляет <cost> cr.\r\n",
+          "DMsg.Num": "2"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 800,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 40,
+          "Msg": "Музейное содружесво всех рас, и человеческое в особенности, благодарят вас. Корпус немедленно доставят в ближайший музей космических кораблей. В благодарность Вам переводят <cost_museum> cr.",
+          "DMsg.Num": "3"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 800,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 41,
+          "Msg": "Корпус доставлен на склад.",
+          "DMsg.Num": "4"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 49,
+          "Msg": "Каким кораблем?",
+          "DMsg.Num": "5"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 51,
+          "Msg": "Ну вот туда и летите.",
+          "DMsg.Num": "6"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 60,
+          "Msg": "Сдаём корпус в музей или вы желаете его купить?\r\nНапоминаю вам что стоимость покупки составляет <cost> cr.\r\n",
+          "DMsg.Num": "7"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 64,
+          "Msg": "С каким кораблем?",
+          "DMsg.Num": "8"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 66,
+          "Msg": "Ни разу о таком не слышал.",
+          "DMsg.Num": "9"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 76,
+          "Msg": "Корпус был в ужасном состоянии, а чертежи, по которым он был построен, было найти наверное столь же сложно, как и сам корабль, так что мы ещё не закончили ремонт.",
+          "DMsg.Num": "10"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 78,
+          "Msg": "Работы закончатся приблизительно <GameDateTxtByTurn(1 + research_start_date + research_time)>.",
+          "DMsg.Num": "11"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 80,
+          "Msg": "Не понимаю о чем вы",
+          "DMsg.Num": "12"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 86,
+          "Msg": "Да, это стандартная процедура. Сейчас мы оценим стоимость и... Что это за корыто, где вы его откопали?",
+          "DMsg.Num": "13"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 88,
+          "Msg": "Да?! Ну извините просто такое оборудование... Я даже не могу представить насколько давно его использовали. Ладно, можем попробовать, но ничего не обещаю и стоить это будет вам очень не дёшево. (<upgrade_cost>) cr.",
+          "DMsg.Num": "14"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 840,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 94,
+          "Msg": "Мы сделали всё что могли, это самые лучше механизмы и технологии доступные коалиции на данный момент.",
+          "DMsg.Num": "15"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 800,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 103,
+          "Msg": "Агрхх! Молчать рядовой, тебе слова не давали! А ты, <ShipName(Player())>, покажи-ка ещё раз свой хлам, где ты, говоришь, его нашел?\r\nСейчас сверюсь с документами... Ох, рабогамскую жабу мне в горло, а ведь и правда, ЯМАТО был подбит в том секторе!\r\nЧто же вы раньше не сказали?! Такс, <ShipName(Player())> сейчас прикину сколько на это уйдет времени... Кхм, если вы проспонсируете реконструкцию, то мы сможем начать прямо сейчас и справимся примерно за полтора года, стоить это будет <cost_sponsor> cr. Если же вы не можете нас спонсировать, то придётся ждать помощи у правительства, а это дело не быстрое. Ориентеровочно в этом случае мы сможем завершить все работы только через три-четыре года, не раньше. Ну что же, решайте, какой вариант выбираем?",
+          "DMsg.Num": "16"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 900,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 109,
+          "Msg": "Приступаем к реконструкции",
+          "DMsg.Num": "17"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 760,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 127,
+          "Msg": "Стойте капитан! Вы присмотритесь, это же похоже на корабль из человеческих сказок. Как же его, кхм.. ах, да, ЯМАТО!\r\n",
+          "DMsg.Num": "18"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 240,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 133,
+          "Msg": "Великий пилот на мостике великого корабля.\r\n\r\nОтсюда вы можете переменить ход... То есть режимы работы бортовых систем линкора.\r\n\r\nСистема противоракетной обороны <Aegis>\r\nАктивные щиты <Shields>\r\nШтурмовики (<SturmerLvL> ур.): <SturmerState> <SturmerCnt>\r\n",
+          "DMsg.Num": "19"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 410,
+          "Parent": -1,
+          "#": 169,
+          "Msg": "О, да проще некуда! это улучшение обойдётся вам в каких-то <cost> cr.! Решайтесь!",
+          "DMsg.Num": "20"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 340,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 176,
+          "Msg": "Отлично! Ваша астронесущая платформа уже была переоборудована в соответствии с новыми возможностями ваших штурмовиков. Пользуйтесь!",
+          "DMsg.Num": "21"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": -140,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 179,
+          "Msg": "На связи Штурмовой корабль.\r\n\r\nЖду указаний от материнского корабля.",
+          "DMsg.Num": "22"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": -220,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 193,
+          "Msg": "Так точно! Следую за материнским кораблём!",
+          "DMsg.Num": "23"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": -60,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 194,
+          "Msg": "Так точно!",
+          "DMsg.Num": "24"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": -140,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 197,
+          "Msg": "",
+          "DMsg.Num": "25"
+        }
+      ],
+      "Dialogs": [
+        {
+          "Type": "TDialog",
+          "Name": "DialogWB1",
+          "Pos.x": 640,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 6
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase1",
+          "Pos.x": 640,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 26
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogWB2",
+          "Pos.x": 640,
+          "Pos.y": 210,
+          "Parent": -1,
+          "#": 27
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase2",
+          "Pos.x": 640,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 28
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogWB3",
+          "Pos.x": 640,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 29
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase3",
+          "Pos.x": 640,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 63
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogWB1.5",
+          "Pos.x": 640,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 74
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase1.5",
+          "Pos.x": 640,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 75
+        },
+        {
+          "Type": "TDialog",
+          "Name": "TCUpgrade",
+          "Pos.x": 660,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 85
+        },
+        {
+          "Type": "TDialog",
+          "Name": "Yamato_Settings",
+          "Pos.x": 240,
+          "Pos.y": -40,
+          "Parent": -1,
+          "#": 132
+        },
+        {
+          "Type": "TDialog",
+          "Name": "Yamato_SturmersUpgrade",
+          "Pos.x": 300,
+          "Pos.y": 330,
+          "Parent": -1,
+          "#": 168
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogSturmer",
+          "Pos.x": -140,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 178
+        }
+      ],
+      "Groups": [
+        {
+          "Type": "TGroup",
+          "Name": "GroupNew",
+          "Pos.x": 420,
+          "Pos.y": 240,
+          "Parent": -1,
+          "#": 5,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 1,
+          "CntShipMax": 1,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": true,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "DistSearch": 10000,
+          "Dialog": -1,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        },
+        {
+          "Type": "TGroup",
+          "Name": "GroupSturmer",
+          "Pos.x": 250,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 177,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 0,
+          "CntShipMax": 0,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": false,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "DistSearch": 10000,
+          "Dialog": 178,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        }
+      ],
+      "Items": [
+        {
+          "Type": "TItem",
+          "Name": "ShipFragment",
+          "Pos.x": 420,
+          "Pos.y": 150,
+          "Parent": -1,
+          "#": 4,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "hull_bad",
+          "Pos.x": 420,
+          "Pos.y": 110,
+          "Parent": -1,
+          "#": 118,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "hull_good",
+          "Pos.x": 420,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 119,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        }
+      ],
+      "Operations": [
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 490,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 0,
+          "Code.Type": "Global",
+          "Code": [
+            "GRun();"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 510,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 1,
+          "Code.Type": "Init",
+          "Code": [
+            "bad_special_name = CT('Script.Yamato.Settings.bad_special_name');",
+            "good_special_name = CT('Script.Yamato.Settings.good_special_name');",
+            "",
+            "cost = CT('Script.Yamato.Settings.cost');",
+            "upgrade_cost = CT('Script.Yamato.Settings.upgrade_cost');",
+            "cost_sponsor = CT('Script.Yamato.Settings.cost_sponsor');",
+            "cost_museum = CT('Script.Yamato.Settings.cost_museum');",
+            "hull_cost_1 = CT('Script.Yamato.Settings.hull_cost_1');",
+            "hull_cost_2 = CT('Script.Yamato.Settings.hull_cost_2');",
+            "",
+            "research_time_slow = CT('Script.Yamato.Settings.research_time_slow');",
+            "research_time_fast = CT('Script.Yamato.Settings.research_time_fast');",
+            "",
+            "item_size = CT('Script.Yamato.Settings.item_size');",
+            "hull_size_bad= CT('Script.Yamato.Settings.hull_size_bad');",
+            "hull_size_good = CT('Script.Yamato.Settings.hull_size_good');",
+            "",
+            "",
+            "dword quest_item = CreateQuestItem('Cat_Yamato_Destroyed', People);",
+            "ItemSize(quest_item, Rnd(0.5 * item_size, 1.5 * item_size));",
+            "LinkItemToScript(quest_item, ShipFragment);",
+            "",
+            "dword star = StarNearbyStars(ShipStar(Player()), Rnd(25, 35));",
+            "int i = 0;",
+            "for (i = 0; i < StarPlanets(star); i = i + 1) {",
+            "    if (PlanetOwner(StarPlanets(star, i)) == None) {",
+            "        AddItemToPlanet(StarPlanets(star, i), quest_item);",
+            "        break;",
+            "    }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 11,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('DialogWB1', '', \"Я нашёл обломки какого-то корабля; за них никто не хочет браться, так, может, вы возьмётесь?\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 13,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('WrongBase1', '', \"Я тут обломок корабля на планете нашёл; Может, он вам пригодится - для исследований.\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 880,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 16,
+          "Code.Type": "Turn",
+          "Code": [
+            "FreeItem(GetItemFromShip(Player(), FindItemInShip(Player(), ShipFragment)));",
+            "",
+            "base_id = Id(GetShipRuins(Player()));",
+            "base_name = ShipName(GetShipRuins(Player()));",
+            "research_start_date = CurTurn();",
+            "",
+            "state = 1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": -20,
+          "Parent": -1,
+          "#": 22,
+          "Code.Type": "Turn",
+          "Code": [
+            "Ether(0, '', \"База <base_name> заершила исследования корпуса. Можно возвращаться за результатом\");",
+            "state = 2;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 210,
+          "Parent": -1,
+          "#": 25,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('DialogWB2', '', \"Я вот тут вернулся узнать: что там с тем кораблем, который я привозил?\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 780,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 35,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) + cost_museum);",
+            "ConChangeRelationToRanger(StarToCon(ShipStar(GetShipRuins(Player()))), Player(), 30);",
+            "state = 4;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 780,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 39,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "state = 4;",
+            "",
+            "hull = CreateHull(",
+            "    2,",
+            "    hull_size_bad,",
+            "    GalaxyTechLevel(),",
+            "    People,",
+            "    -1,",
+            "    0",
+            ");",
+            "int bonus_num = FindBonusByName(bad_special_name);",
+            "if (bonus_num > -1) {",
+            "    SpecialToEquipment(bonus_num, hull);",
+            "} else {",
+            "    SFT('[Cat_Yamato] Акрин '+bad_special_name+' не найден. Возможны дальнейшие проблемы');",
+            "}",
+            "",
+            "ItemSize(hull, hull_size_bad);",
+            "ItemCost(hull, hull_cost_1);",
+            "HullHP(hull, ItemSize(hull));",
+            "AddItemToStorage(GetShipRuins(Player()), hull);",
+            "LinkItemToScript(hull, hull_bad);",
+            "CanSellItem(hull_bad, 0);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 48,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('WrongBase2', '', \"Я вот тут вернулся узнать: что там с тем кораблем, который я привозил?\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 58,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('DialogWB3', '', \"Я решил, что я сделаю с кораблем!\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 59,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('WrongBase3', '', \"Я решил, что я сделаю с кораблем!\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 210,
+          "Parent": -1,
+          "#": 61,
+          "Code.Type": "Turn",
+          "Code": [
+            "state = 3;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 72,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('DialogWB1.5', '', \"Я вот тут вернулся узнать: что там с тем кораблем, который я привозил?\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 73,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('WrongBase1.5', '', \"Я вот тут вернулся узнать: что там с тем кораблем, который я привозил?\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 83,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "AddDialogInject('TCUpgrade', '', \"На военной базе я приобрёл корпус, но его ТТХ меня не устраивают, можете мне помочь?\", 1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 820,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 92,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - upgrade_cost);",
+            "Sound('Sound.Buy');",
+            "state = 5;",
+            "",
+            "hull = ScriptItemToItem(hull_bad);",
+            "",
+            "int bonus_num = FindBonusByName(good_special_name);",
+            "if (bonus_num > -1) {",
+            "    SpecialToEquipment(bonus_num, ShipItems(Player(), 0));",
+            "} else {",
+            "    SFT('[Cat_Yamato] Акрин '+good_special_name+' не найден. Возможны дальнейшие проблемы');",
+            "}",
+            "",
+            "ItemCost(hull, hull_cost_2);",
+            "ItemSize(hull, hull_size_good);",
+            "HullHP(hull, ItemSize(hull));",
+            "Chameleon(Player());",
+            "",
+            "ReleaseItemFromScript(hull, hull_bad);",
+            "LinkItemToScript(hull, hull_good);",
+            "CanSellItem(hull_good, 0);",
+            "Costyl = 1;",
+            "",
+            "ShipAddCustomShipInfo(Player(),'YamatoEgida_Info','NoShow');",
+            "ShipAddCustomShipInfo(Player(),'YamatoShield_Info','NoShow');",
+            "ShipAddCustomShipInfo(Player(),'YamatoSturmer_Info','NoShow');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 860,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 113,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - cost_sponsor);",
+            "Sound('Sound.Buy');",
+            "",
+            "research_time = Rnd(0.8 * research_time_fast, 1.2 * research_time_fast);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 860,
+          "Pos.y": 60,
+          "Parent": -1,
+          "#": 114,
+          "Code.Type": "Turn",
+          "Code": [
+            "research_time = Rnd(0.8 * research_time_slow, 1.2 * research_time_slow);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 620,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 124,
+          "Code.Type": "Turn",
+          "Code": [
+            "Ether(0, '', \"База <base_name> была уничтожена, корпус Ямато утерян навсегда...\");",
+            "state = -1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 420,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 131,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "if(EqSpecial(ShipEqInSlot(Player(),t_Hull)) == FindBonusByNameInCfg('Cat_Yamato_Upgraded') && Costyl && ~EqSpecial(Player())) {",
+            "    AddDialogInject('Yamato_Settings','',\"Управление работой систем Ямато\",1000);",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 240,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 140,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(ShipFindCustomShipInfoByType(Player(),'YamatoEgida_Info')) Aegis = \"активна\";",
+            "else Aegis = \"отключена\";",
+            "",
+            "if(ShipCustomShipInfoData(Player(),'YamatoShield_Info',1) == 0) Shields = \"отключены\";",
+            "else Shields = \"в активном режиме\";",
+            "",
+            "SturmerCnt = round(ShipCustomShipInfoData(Player(),'YamatoSturmer_Info',1)/10);",
+            "if(SturmersAlive) SturmerState = \"Штурмовики на вылете - в количестве\";",
+            "else SturmerState = \"Штурмовики не выпущены. Мы готовы запустить прямо сейчас\";"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": 10,
+          "Parent": -1,
+          "#": 143,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipAddCustomShipInfo(Player(),'YamatoEgida_Info');",
+            "Sound('Sound.Repair');",
+            "Aegis = \"активна\";"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": 80,
+          "Parent": -1,
+          "#": 144,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipDeleteCustomShipInfo(Player(),'YamatoEgida_Info');",
+            "Sound('Sound.Repair');",
+            "Aegis = \"отключена\";"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 340,
+          "Pos.y": 80,
+          "Parent": -1,
+          "#": 149,
+          "Code.Type": "Turn",
+          "Code": [
+            "Sound('Sound.Switch');",
+            "ShipCustomShipInfoData(Player(),'YamatoShield_Info',1,0);",
+            "ShipSpecialBonuses(Player(),bonDef,ShipSpecialBonuses(Player(),bonDef)-10);",
+            "ShipSpecialBonuses(Player(),bonSpeed,ShipSpecialBonuses(Player(),bonSpeed)+300);",
+            "Shields = \"отключены\";"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 340,
+          "Pos.y": 10,
+          "Parent": -1,
+          "#": 150,
+          "Code.Type": "Turn",
+          "Code": [
+            "Sound('Sound.Switch');",
+            "ShipCustomShipInfoData(Player(),'YamatoShield_Info',1,1);",
+            "Shields = \"в активном режиме\";"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 460,
+          "Pos.y": -50,
+          "Parent": -1,
+          "#": 151,
+          "Code.Type": "Init",
+          "Code": [
+            "function SpawnSturmer() {",
+            "    dword cur_star = ShipStar(Player());",
+            "    dword plan;",
+            "    dword tranc;",
+            "    dword tdwd;",
+            "    int i;",
+            "    int j;",
+            "",
+            "    //Ищем планету для спавна транка",
+            "    for(i=0;StarPlanets(cur_star)>i;i=i+1) {",
+            "        plan = StarPlanets(cur_star,i);",
+            "        if(PlanetOwner(plan) == 5 || PlanetOwner(plan) == 6) continue;",
+            "        break;",
+            "    }",
+            "",
+            "    tranc = BuyTranclucator(plan,0);",
+            "    //Начинаем красить транка",
+            "    ShipOwner(tranc,People);",
+            "    ShipPilotRace(tranc,People);",
+            "    ItemOwner(ShipEqInSlot(tranc,t_Hull),People);",
+            "    Chameleon('Ship.Akrin.YamatoSturmer');",
+            "",
+            "    //На всякий случай",
+            "    if(ShipOwner(Player()) == PirateClan) ShipStanding(tranc,7);",
+            "    else ShipStanding(tranc,3);",
+            "",
+            "    //Чтобы не сношаться с графикой предметов",
+            "    NoScanToShip(tranc,1);",
+            "",
+            "    if(ShipEqInSlot(tranc,t_Radar)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_Radar);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    if(ShipEqInSlot(tranc,t_Engine)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_Engine);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    if(ShipEqInSlot(tranc,t_FuelTanks)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_FuelTanks);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    if(ShipEqInSlot(tranc,t_Scaner)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_Scaner);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    if(ShipEqInSlot(tranc,t_DefGenerator)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_DefGenerator);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    if(ShipEqInSlot(tranc,t_RepairRobot)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_RepairRobot);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    if(ShipEqInSlot(tranc,t_CargoHook)) {",
+            "        tdwd = ShipEqInSlot(tranc,t_CargoHook);",
+            "        GetItemFromShip(tranc,tdwd);",
+            "        FreeItem(tdwd);",
+            "    }",
+            "    for(i=0;ShipSlots(tranc,1)>i;i=i+1) {",
+            "        if(ShipEqInSlot(tranc,t_Weapon1,i)) {",
+            "            tdwd = ShipEqInSlot(tranc,t_Weapon1,i);",
+            "            GetItemFromShip(tranc,tdwd);",
+            "            FreeItem(tdwd);",
+            "        }",
+            "    }",
+            "",
+            "    //А теперь набиваем транка барахлом",
+            "    if(SturmerLvL == 1) {",
+            "        ItemSize(ShipEqInSlot(tranc,t_Hull),100);",
+            "        HullHP(tranc,100);",
+            "        tdwd = CreateEquipment(t_FuelTanks,Rnd(5,10),1,People);",
+            "        AddItemToShip(tranc,tdwd);",
+            "        ItemIsInUse(tdwd,tranc,1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Radar,Rnd(7,15),3,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Engine,Rnd(15,20),3,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Scaner,Rnd(5,10),1,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateCustomWeapon('YamatoMinigun1',Rnd(5,10),1,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "",
+            "        HullSpecial(tranc,FindBonusByCustomTag('Yamato_OwfulResis'));",
+            "    }",
+            "    if(SturmerLvL == 2) {",
+            "        ItemSize(ShipEqInSlot(tranc,t_Hull),200);",
+            "        HullHP(tranc,200);",
+            "        ItemSize(ShipEqInSlot(tranc,t_Hull),100);",
+            "        HullHP(tranc,100);",
+            "        tdwd = CreateEquipment(t_FuelTanks,Rnd(5,10),1,People);",
+            "        AddItemToShip(tranc,tdwd);",
+            "        ItemIsInUse(tdwd,tranc,1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Radar,Rnd(7,15),6,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Engine,Rnd(15,20),6,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Scaner,Rnd(5,10),1,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_RepairRobot,Rnd(5,10),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateCustomWeapon('YamatoMinigun2',Rnd(5,10),6,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateCustomWeapon('YamatoMinigun2',Rnd(5,10),6,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "",
+            "        ShipSkill(tranc,0,3);",
+            "        ShipSkill(tranc,1,3);",
+            "    }",
+            "    if(SturmerLvL == 3) {",
+            "        ItemSize(ShipEqInSlot(tranc,t_Hull),300);",
+            "        HullHP(tranc,300);",
+            "        ItemSize(ShipEqInSlot(tranc,t_Hull),100);",
+            "        HullHP(tranc,100);",
+            "        tdwd = CreateEquipment(t_FuelTanks,Rnd(5,10),1,People);",
+            "        AddItemToShip(tranc,tdwd);",
+            "        ItemIsInUse(tdwd,tranc,1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Radar,Rnd(7,15),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Engine,Rnd(15,20),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_Scaner,Rnd(5,10),1,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_RepairRobot,Rnd(5,10),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateEquipment(t_DefGenerator,Rnd(5,10),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateCustomWeapon('YamatoMinigun3',Rnd(5,10),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateCustomWeapon('YamatoMinigun3',Rnd(5,10),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "        tdwd = CreateCustomWeapon('YamatoMinigun3',Rnd(5,10),8,People);",
+            "        AddItemToShip(Player(),tdwd);",
+            "        ItemIsInUse(tdwd,Player(),1);",
+            "        NoDropItem(tdwd);",
+            "",
+            "        ShipSkill(tranc,0,6);",
+            "        ShipSkill(tranc,1,6);",
+            "",
+            "        HullSpecial(tranc,FindBonusByCustomTag('Yamato_GoodResis'));",
+            "    }",
+            "",
+            "    //Переносим транка и отправляем его в скриптогруппу",
+            "    TransferShip(tranc,Player());",
+            "    OrderTakeOff(tranc);",
+            "    ShipJoin(GroupSturmer,tranc);",
+            "    ShipFace(tranc,99);",
+            "    ShipType(tranc, 'Sturmer');",
+            "",
+            "    //Чтобы точно не умел никуда улетать",
+            "    ShipSpecialBonuses(tranc,bonFuel,-5000000);",
+            "",
+            "    SetName(tranc,CT('Script.Yamato.SturmerName'));",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 220,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 161,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(ShipCustomShipInfoData(Player(),'YamatoSturmer_Info',1) >= 20) {",
+            "    SturmersAlive = CountBox('Bm.UselessItems.YamatoSturmer',\"Выберите количество штурмовиков, которых хотите запустить\",1,round(ShipCustomShipInfoData(Player(),'YamatoSturmer_Info',1)/10));",
+            "}",
+            "else SturmersAlive = 1;",
+            "",
+            "for(i=0;i<SturmersAlive;i=i+1) {",
+            "    SpawnSturmer();",
+            "}",
+            "MessageBox(\"Штурмовики согласно приказу выпущены!\");"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 460,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 167,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "if(ShipType(GetShipRuins(Player())) == 'TC') {",
+            "    if((SturmerLvL == 1 && GalaxyTechLevel() > 5) || (SturmerLvL == 2 && GalaxyTechLevel() > 7)) {",
+            "        AddDialogInject('Yamato_SturmersUpgrade','',\"Я хочу улучшить автономные боевые единицы Ямато\",1000);",
+            "    }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 370,
+          "Parent": -1,
+          "#": 171,
+          "Code.Type": "Turn",
+          "Code": [
+            "cost = CT('Script.Yamato.Sturmer'+(SturmerLvL+1)+'Cost');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 175,
+          "Code.Type": "Turn",
+          "Code": [
+            "Sound('Sound.Buy');",
+            "ShipMoney(Player(),ShipMoney(Player())-cost);",
+            "SturmerLvL = SturmerLvL + 1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 60,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 182,
+          "Code.Type": "Turn",
+          "Code": [
+            "coun = 0;",
+            "",
+            "for(i=0;StarShips(ShipStar(CurShip))>i;i=i+1) {",
+            "    if(RelationToRanger(StarShips(ShipStar(CurShip),i),Player()) < 10) coun = coun + 1;",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -100,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 190,
+          "Code.Type": "Turn",
+          "Code": [
+            "ChangeState('SturmerState',GetTalkShip());"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -140,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 191,
+          "Code.Type": "Turn",
+          "Code": [
+            "//"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -180,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 192,
+          "Code.Type": "Turn",
+          "Code": [
+            "ChangeState('FollowState',GetTalkShip());"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 420,
+          "Parent": -1,
+          "#": 200,
+          "Code.Type": "Turn",
+          "Code": [
+            "//"
+          ]
+        }
+      ],
+      "Planets": [
+        {
+          "Type": "TPlanet",
+          "Name": "PlanetNew",
+          "Pos.x": 420,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 3,
+          "Race": 62,
+          "Owner": 62,
+          "Economy": 14,
+          "Goverment": 62,
+          "RangeMin": 0,
+          "RangeMax": 100,
+          "Dialog": -1
+        }
+      ],
+      "Ships": [
+        {
+          "Type": "TStarShip",
+          "Name": "",
+          "Pos.x": 420,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 7,
+          "Count": 1,
+          "Owner": 62,
+          "Ship.Type": 126,
+          "Player": true,
+          "SpeedMin": 0,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        }
+      ],
+      "Stars": [
+        {
+          "Type": "TStar",
+          "Name": "StarNew",
+          "Pos.x": 420,
+          "Pos.y": 200,
+          "Parent": -1,
+          "#": 2,
+          "Constellation": 1,
+          "Priority": 0,
+          "NoKling": false,
+          "NoComeKling": false
+        }
+      ],
+      "Statements": [
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 8,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ShipType(GetShipRuins(Player())) == 'WB'"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 70,
+          "Parent": -1,
+          "#": 9,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ItemIn(ShipFragment, Player())"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 10,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "GetShipRuins(Player())"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 12,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ShipType(GetShipRuins(Player())) != 'WB'"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": -20,
+          "Parent": -1,
+          "#": 19,
+          "Code.Type": "Turn",
+          "Code": [
+            "CurTurn() >= research_start_date + research_time"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": -10,
+          "Parent": -1,
+          "#": 21,
+          "Code.Type": "Turn",
+          "Code": [
+            "state == 1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 23,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "Id(GetShipRuins(Player())) != base_id"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 210,
+          "Parent": -1,
+          "#": 24,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "Id(GetShipRuins(Player())) == base_id"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 740,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 37,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 70,
+          "Parent": -1,
+          "#": 45,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "state == 0"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 150,
+          "Parent": -1,
+          "#": 46,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "state == 1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 230,
+          "Parent": -1,
+          "#": 47,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "state == 2"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 590,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 53,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ShipType(GetShipRuins(Player())) == 'WB'"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 320,
+          "Parent": -1,
+          "#": 54,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "state == 3"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 300,
+          "Parent": -1,
+          "#": 55,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "Id(GetShipRuins(Player())) == base_id"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 56,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "Id(GetShipRuins(Player())) != base_id"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 590,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 57,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ShipType(GetShipRuins(Player())) == 'WB'"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 130,
+          "Parent": -1,
+          "#": 69,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "Id(GetShipRuins(Player())) == base_id"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 70,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "Id(GetShipRuins(Player())) != base_id"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 590,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 71,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ShipType(GetShipRuins(Player())) == 'WB'"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 82,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "state == 4"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 84,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ShipType(GetShipRuins(Player())) == 'TC'"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 780,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 89,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= upgrade_cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 70,
+          "Parent": -1,
+          "#": 100,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ItemExist(ShipFragment)"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 820,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 108,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost_sponsor"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 560,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 120,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ItemExist(hull_bad)"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 400,
+          "Parent": -1,
+          "#": 121,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "ItemIn(hull_bad, Player())"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": -20,
+          "Parent": -1,
+          "#": 122,
+          "Code.Type": "Turn",
+          "Code": [
+            "IdToShip(base_id)"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 123,
+          "Code.Type": "Turn",
+          "Code": [
+            "!IdToShip(base_id)"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 450,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 125,
+          "Code.Type": "Global",
+          "Code": [
+            "GalaxyTechLevel() >= 7"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 470,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 126,
+          "Code.Type": "Global",
+          "Code": [
+            "ShipRank(Player()) >= 6 || GetShipPirateRank(Player()) >= 6"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 520,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 130,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "!PlayerBridge()"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 190,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 134,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipFindCustomShipInfoByType(Player(),'YamatoEgida_Info')"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 190,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 135,
+          "Code.Type": "Turn",
+          "Code": [
+            "!ShipFindCustomShipInfoByType(Player(),'YamatoEgida_Info')"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 290,
+          "Pos.y": 90,
+          "Parent": -1,
+          "#": 145,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipCustomShipInfoData(Player(),'YamatoShield_Info',1) != 0"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 290,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 146,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipCustomShipInfoData(Player(),'YamatoShield_Info',2) == 0 && ShipCustomShipInfoData(Player(),'YamatoShield_Info',1) >= 100"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 220,
+          "Pos.y": 100,
+          "Parent": -1,
+          "#": 152,
+          "Code.Type": "Turn",
+          "Code": [
+            "0 && ShipCustomShipInfoData(Player(),'YamatoSturmer_Info',1) >= 10 && !SturmersAlive && PlayerChameleonCurType() == -1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 260,
+          "Pos.y": 160,
+          "Parent": -1,
+          "#": 153,
+          "Code.Type": "Turn",
+          "Code": [
+            "0 && ShipCustomShipInfoData(Player(),'YamatoSturmer_Info',1) < 10"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 260,
+          "Pos.y": 190,
+          "Parent": -1,
+          "#": 159,
+          "Code.Type": "Turn",
+          "Code": [
+            "0 && SturmersAlive"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 290,
+          "Pos.y": 50,
+          "Parent": -1,
+          "#": 162,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipCustomShipInfoData(Player(),'YamatoShield_Info',1) < 100 && ShipCustomShipInfoData(Player(),'YamatoShield_Info',2) == 0"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 260,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 164,
+          "Code.Type": "Turn",
+          "Code": [
+            "0 && PlayerChameleonCurType()"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 460,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 166,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "GetShipRuins(Player()) && Costyl && EqSpecial(ShipEqInSlot(Player(),t_Hull)) == FindBonusByNameInCfg('Cat_Yamato_Upgraded') && SturmerLvL < 3"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 172,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -180,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 180,
+          "Code.Type": "Turn",
+          "Code": [
+            "!StateIs(GetTalkShip(),'FollowState')"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 181,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -140,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 186,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -100,
+          "Pos.y": 220,
+          "Parent": -1,
+          "#": 187,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 110,
+          "Pos.y": 420,
+          "Parent": -1,
+          "#": 201,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 420,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 202,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "PlayerBridge() == 3"
+          ]
+        }
+      ],
+      "States": [
+        {
+          "Type": "TState",
+          "Name": "StateNew",
+          "Pos.x": 420,
+          "Pos.y": 260,
+          "Parent": -1,
+          "#": 101,
+          "Move": 0,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 1,
+          "EUnique": "",
+          "EMsg": ""
+        },
+        {
+          "Type": "TState",
+          "Name": "FollowState",
+          "Pos.x": 110,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 183,
+          "Move": 2,
+          "MoveObj": 5,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 1,
+          "EUnique": "",
+          "EMsg": ""
+        },
+        {
+          "Type": "TState",
+          "Name": "AttackState",
+          "Pos.x": 20,
+          "Pos.y": 360,
+          "Parent": -1,
+          "#": 184,
+          "Move": 5,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 1,
+          "EUnique": "",
+          "EMsg": ""
+        }
+      ],
+      "Variables": [
+        {
+          "Type": "TVar",
+          "Name": "research_start_date",
+          "Pos.x": 790,
+          "Pos.y": -180,
+          "Parent": -1,
+          "#": 15,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "base_id",
+          "Pos.x": 790,
+          "Pos.y": -220,
+          "Parent": -1,
+          "#": 17,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "base_name",
+          "Pos.x": 790,
+          "Pos.y": -200,
+          "Parent": -1,
+          "#": 18,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time",
+          "Pos.x": 790,
+          "Pos.y": -160,
+          "Parent": -1,
+          "#": 20,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost",
+          "Pos.x": 980,
+          "Pos.y": -270,
+          "Parent": -1,
+          "#": 38,
+          "Var.Type": "Int",
+          "Init": "10000000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "state",
+          "Pos.x": 790,
+          "Pos.y": -250,
+          "Parent": -1,
+          "#": 44,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "upgrade_cost",
+          "Pos.x": 980,
+          "Pos.y": -250,
+          "Parent": -1,
+          "#": 93,
+          "Var.Type": "Int",
+          "Init": "25000000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "bad_special_name",
+          "Pos.x": 980,
+          "Pos.y": -300,
+          "Parent": -1,
+          "#": 96,
+          "Var.Type": "Str",
+          "Init": "Космический линкор Ямато v2199",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "good_special_name",
+          "Pos.x": 1100,
+          "Pos.y": -300,
+          "Parent": -1,
+          "#": 97,
+          "Var.Type": "Str",
+          "Init": "Космический линкор Ямато",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_cost_1",
+          "Pos.x": 1190,
+          "Pos.y": -270,
+          "Parent": -1,
+          "#": 98,
+          "Var.Type": "Int",
+          "Init": "165000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_cost_2",
+          "Pos.x": 1190,
+          "Pos.y": -250,
+          "Parent": -1,
+          "#": 99,
+          "Var.Type": "Int",
+          "Init": "42000000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost_sponsor",
+          "Pos.x": 1080,
+          "Pos.y": -270,
+          "Parent": -1,
+          "#": 106,
+          "Var.Type": "Int",
+          "Init": "6500000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost_museum",
+          "Pos.x": 1080,
+          "Pos.y": -250,
+          "Parent": -1,
+          "#": 107,
+          "Var.Type": "Int",
+          "Init": "1200000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time_fast",
+          "Pos.x": 980,
+          "Pos.y": -200,
+          "Parent": -1,
+          "#": 111,
+          "Var.Type": "Int",
+          "Init": "550",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time_slow",
+          "Pos.x": 980,
+          "Pos.y": -220,
+          "Parent": -1,
+          "#": 112,
+          "Var.Type": "Int",
+          "Init": "1300",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "item_size",
+          "Pos.x": 980,
+          "Pos.y": -170,
+          "Parent": -1,
+          "#": 115,
+          "Var.Type": "Int",
+          "Init": "800",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_size_bad",
+          "Pos.x": 980,
+          "Pos.y": -150,
+          "Parent": -1,
+          "#": 116,
+          "Var.Type": "Int",
+          "Init": "7280",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_size_good",
+          "Pos.x": 980,
+          "Pos.y": -130,
+          "Parent": -1,
+          "#": 117,
+          "Var.Type": "Int",
+          "Init": "7280",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull",
+          "Pos.x": 790,
+          "Pos.y": -270,
+          "Parent": -1,
+          "#": 129,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "Aegis",
+          "Pos.x": 50,
+          "Pos.y": -30,
+          "Parent": -1,
+          "#": 136,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "Shields",
+          "Pos.x": 50,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 137,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "Sturmers",
+          "Pos.x": 50,
+          "Pos.y": 30,
+          "Parent": -1,
+          "#": 138,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "WaveGun",
+          "Pos.x": 50,
+          "Pos.y": 60,
+          "Parent": -1,
+          "#": 139,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "SturmerState",
+          "Pos.x": -80,
+          "Pos.y": -30,
+          "Parent": -1,
+          "#": 156,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "SturmerCnt",
+          "Pos.x": -80,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 157,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "SturmersAlive",
+          "Pos.x": -80,
+          "Pos.y": 30,
+          "Parent": -1,
+          "#": 158,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "SturmerLvL",
+          "Pos.x": -80,
+          "Pos.y": 60,
+          "Parent": -1,
+          "#": 170,
+          "Var.Type": "Int",
+          "Init": "1",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "coun",
+          "Pos.x": 40,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 199,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "Costyl",
+          "Pos.x": 40,
+          "Pos.y": 150,
+          "Parent": -1,
+          "#": 203,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        }
+      ]
+    }
+  ],
+  "Visual.Links": [
+    {
+      "Type": "TGraphLink",
+      "Begin": 3,
+      "End": 2,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 7,
+      "End": 2,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 5,
+      "End": 3,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 9,
+      "End": 8,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 8,
+      "End": 11,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 9,
+      "End": 12,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 12,
+      "End": 13,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 6,
+      "End": 14,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 24,
+      "End": 25,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 26,
+      "End": 30,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 30,
+      "End": 31,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 27,
+      "End": 32,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 34,
+      "End": 35,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 37,
+      "End": 33,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 33,
+      "End": 39,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 35,
+      "End": 40,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 39,
+      "End": 41,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 41,
+      "End": 43,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 40,
+      "End": 42,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 10,
+      "End": 45,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 10,
+      "End": 46,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 10,
+      "End": 47,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 47,
+      "End": 24,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 47,
+      "End": 23,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 28,
+      "End": 49,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 50,
+      "End": 51,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 51,
+      "End": 52,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 49,
+      "End": 50,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 53,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 53,
+      "End": 48,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 10,
+      "End": 54,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 54,
+      "End": 55,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 55,
+      "End": 58,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 54,
+      "End": 56,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 29,
+      "End": 60,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 32,
+      "End": 61,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 61,
+      "End": 36,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 60,
+      "End": 37,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 60,
+      "End": 34,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 60,
+      "End": 62,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 63,
+      "End": 64,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 64,
+      "End": 65,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 65,
+      "End": 66,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 66,
+      "End": 67,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 56,
+      "End": 57,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 57,
+      "End": 59,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 46,
+      "End": 69,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 46,
+      "End": 70,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 70,
+      "End": 71,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 71,
+      "End": 73,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 69,
+      "End": 72,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 74,
+      "End": 76,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 76,
+      "End": 77,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 77,
+      "End": 78,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 78,
+      "End": 79,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 75,
+      "End": 80,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 80,
+      "End": 81,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 84,
+      "End": 83,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 85,
+      "End": 86,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 86,
+      "End": 87,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 87,
+      "End": 88,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 88,
+      "End": 89,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 88,
+      "End": 90,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 89,
+      "End": 91,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 91,
+      "End": 92,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 10,
+      "End": 82,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 92,
+      "End": 94,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 94,
+      "End": 95,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 21,
+      "End": 19,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 45,
+      "End": 100,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 100,
+      "End": 9,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 5,
+      "End": 101,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 14,
+      "End": 102,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 103,
+      "End": 105,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 103,
+      "End": 108,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 108,
+      "End": 104,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 103,
+      "End": 110,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 16,
+      "End": 109,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 109,
+      "End": 68,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 104,
+      "End": 113,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 105,
+      "End": 114,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 113,
+      "End": 16,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 114,
+      "End": 16,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 82,
+      "End": 120,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 120,
+      "End": 121,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 121,
+      "End": 84,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 19,
+      "End": 122,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 122,
+      "End": 22,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 123,
+      "End": 124,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 21,
+      "End": 123,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 125,
+      "End": 126,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 126,
+      "End": 0,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 102,
+      "End": 127,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 127,
+      "End": 128,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 128,
+      "End": 103,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 130,
+      "End": 10,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 135,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 134,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 134,
+      "End": 141,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 135,
+      "End": 142,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 144,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 143,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 142,
+      "End": 143,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 141,
+      "End": 144,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 132,
+      "End": 140,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 140,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 145,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 145,
+      "End": 148,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 148,
+      "End": 149,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 149,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 146,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 146,
+      "End": 147,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 147,
+      "End": 150,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 150,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 152,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 153,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 153,
+      "End": 154,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 152,
+      "End": 155,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 159,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 159,
+      "End": 160,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 155,
+      "End": 161,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 162,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 162,
+      "End": 163,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 164,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 164,
+      "End": 165,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 166,
+      "End": 167,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 168,
+      "End": 171,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 171,
+      "End": 169,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 169,
+      "End": 173,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 169,
+      "End": 172,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 172,
+      "End": 174,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 174,
+      "End": 175,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 175,
+      "End": 176,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 177,
+      "End": 3,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 178,
+      "End": 179,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 182,
+      "End": 181,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 179,
+      "End": 180,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 180,
+      "End": 185,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 179,
+      "End": 186,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 186,
+      "End": 188,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 179,
+      "End": 187,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 187,
+      "End": 189,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 185,
+      "End": 192,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 192,
+      "End": 193,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 193,
+      "End": 196,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 189,
+      "End": 190,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 190,
+      "End": 194,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 194,
+      "End": 195,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 195,
+      "End": 179,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 196,
+      "End": 179,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 188,
+      "End": 197,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 197,
+      "End": 198,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 198,
+      "End": 179,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 197,
+      "End": 191,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 181,
+      "End": 184,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 184,
+      "End": 200,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 177,
+      "End": 183,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 183,
+      "End": 182,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 200,
+      "End": 201,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 201,
+      "End": 183,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 202,
+      "End": 131,
+      "Nom": 0,
+      "Arrow": true
+    }
+  ],
+  "Rect.Text": [
+    {
+      "Type": "TGraphRectText",
+      "Rect.Left": 16,
+      "Rect.Top": -488,
+      "Rect.Right": 637,
+      "Rect.Bottom": -91,
+      "FStyle": 1,
+      "FColor": 10710818,
+      "BStyle": 0,
+      "BColor": 16777215,
+      "BSize": 1,
+      "BCoef": "1",
+      "AlignX": -1,
+      "AlignY": -1,
+      "AlignRect": false,
+      "Text": "state\r\n0 - init\r\n1 - обломок сдан на ТЦ\r\n2 - исследования завершены\r\n3 - выслушан рассказ про корпус\r\n4 - корпус куплен/сдан, его можно улучшить на тц\r\n5 - корпус улучшен\r\n\r\nСпрашиваешь на правильной базе:\r\nDialogWB1 - сдать обломок и приступить к исследованиям\r\nDialogWB1.5 - спрашиваешь про исследования до их завершения\r\nDialogWB2 - как прошли исследования?\r\nDialogWB3 - хочу купить/сдать в музей\r\n\r\nЭто диалоги, когда спрашиваешь не на той базе:\r\nWrongBase1 - сдаешь обломок не на ВБ\r\nWrongBase1.5 - спрашиваешь про результаты исследования не на той ВБ и до их завершения\r\nWrongBase2 - спрашиваешь про результаты исследования не на той ВБ\r\nWrongBase3 - хочешь купить корпус не на той ВБ\r\n",
+      "Color": 16777215,
+      "Font": "Consolas",
+      "FontSize": 10,
+      "fsBold": false,
+      "fsItalic": false,
+      "fsUnderline": false
+    },
+    {
+      "Type": "TGraphRectText",
+      "Rect.Left": 964,
+      "Rect.Top": -572,
+      "Rect.Right": 1518,
+      "Rect.Bottom": -108,
+      "FStyle": 1,
+      "FColor": 10710818,
+      "BStyle": 0,
+      "BColor": 16777215,
+      "BSize": 1,
+      "BCoef": "1",
+      "AlignX": -1,
+      "AlignY": -1,
+      "AlignRect": false,
+      "Text": "bad_special_name - название акрина до реконструкции\r\nbad_special_name - название акрина после реконструкции\r\n\r\ncost_sponsor - стоимость ускорения исследований\r\ncost - стоимость покупки корпуса с дебаффами\r\ncost_museum - награда за сдачу в музей\r\nupgrade_cost - стоимость улучшения на ТЦ\r\n\r\nhull_cost_1 - стоимость корпуса с дебаффами (именно самого корпуса как итема)\r\nhull_cost_2 - стоимость улучшенного корпуса\r\n\r\nresearch_time_slow - скорость реконструкции без спонсирования\r\nresearch_time_fast -  скорость реконструкции со спонсированием\r\n\r\nitem_size - размер итема на незаселенке\r\nhull_size_bad - размер корпуса с дебаффами\r\nhull_size_good - размер улучшенного корпуса\r\n",
+      "Color": 16777215,
+      "Font": "Consolas",
+      "FontSize": 10,
+      "fsBold": false,
+      "fsItalic": false,
+      "fsUnderline": false
+    }
+  ],
+  "BlockPar.EC.Total.Strings": 83,
+  "BlockPar.EC": [
+    {
+      "#": "112",
+      "String": "Хорошо"
+    },
+    {
+      "#": "114",
+      "String": "Не понимаю о чем вы"
+    },
+    {
+      "#": "118",
+      "String": "До свидания"
+    },
+    {
+      "#": "122",
+      "String": "На военной базе я приобрёл корпус, но его ТТХ меня не устраивают, можете мне помочь?"
+    },
+    {
+      "#": "128",
+      "String": "Корпус доставлен на склад."
+    },
+    {
+      "#": "138",
+      "String": "Приступаем к реконструкции"
+    },
+    {
+      "#": "141",
+      "String": "Эх, в детстве я любил ходить в музеи и смотреть на экспонаты, такой внушительный корабль точно придаст мотивации подросткам пойти в армию или в ряды рейнджеров."
+    },
+    {
+      "#": "142",
+      "String": "Отлично, пойду посмотрю на него."
+    },
+    {
+      "#": "143",
+      "String": "Мне нужно ещё подумать."
+    },
+    {
+      "#": "144",
+      "String": "Ямато, Линкор такой..."
+    },
+    {
+      "#": "145",
+      "String": "Ладно, видимо я ошибся..."
+    },
+    {
+      "#": "147",
+      "String": "А когда сможете закончить?"
+    },
+    {
+      "#": "148",
+      "String": "Как вы смеете?! Это вообще-то отреставрированный легендарный крейсер Ямато!"
+    },
+    {
+      "#": "149",
+      "String": "Я передумал."
+    },
+    {
+      "#": "150",
+      "String": "Глобальная модернизация всех систем корабля (<0> cr.)"
+    },
+    {
+      "#": "151",
+      "String": "Отлично! Наконец я получил его, Линкор Ямато!"
+    },
+    {
+      "#": "153",
+      "String": "Решено! Ждать столько времени я не могу, я проспонсирую этот проект."
+    },
+    {
+      "#": "154",
+      "String": "Ну нет, столько денег у меня нет, так что справляйтесь своими силами."
+    },
+    {
+      "#": "155",
+      "String": "Я подумаю"
+    },
+    {
+      "#": "157",
+      "String": "Корпус был в ужасном состоянии, а чертежи, по которым он был построен, было найти наверное столь же сложно, как и сам корабль, так что мы ещё не закончили ремонт."
+    },
+    {
+      "#": "159",
+      "String": "База <0> была уничтожена, корпус Ямато утерян навсегда..."
+    },
+    {
+      "#": "162",
+      "String": "А? Ты там совсем оборзел <0>? Очкарики уже отказываются брать хлам, так ты его нам решил сбагрить, давай проваливай и хлам свой забери!"
+    },
+    {
+      "#": "163",
+      "String": "Что это вы нам привезли? Вы бы еще консервных банок насобирали! Ну сколько можно, <0>? Вы, рейджеры, каждый день таскаете нам на базу сотни тонн хлама.<br>У нас тут не свалка между прочим, забирайте свой \"корабль\" и летите отсюда."
+    },
+    {
+      "#": "165",
+      "String": "Музейное содружесво всех рас, и человеческое в особенности, благодарят вас. Корпус немедленно доставят в ближайший музей космических кораблей. В благодарность Вам переводят <0> cr."
+    },
+    {
+      "#": "166",
+      "String": "Каким кораблем?"
+    },
+    {
+      "#": "167",
+      "String": "Ну вот туда и летите."
+    },
+    {
+      "#": "169",
+      "String": "Ни разу о таком не слышал."
+    },
+    {
+      "#": "170",
+      "String": "Работы закончатся приблизительно <0>."
+    },
+    {
+      "#": "171",
+      "String": "Да, это стандартная процедура. Сейчас мы оценим стоимость и... Что это за корыто, где вы его откопали?"
+    },
+    {
+      "#": "173",
+      "String": "Мы сделали всё что могли, это самые лучше механизмы и технологии доступные коалиции на данный момент."
+    },
+    {
+      "#": "174",
+      "String": "Агрхх! Молчать рядовой, тебе слова не давали! А ты, <0>, покажи-ка ещё раз свой хлам, где ты, говоришь, его нашел?<br>Сейчас сверюсь с документами... Ох, рабогамскую жабу мне в горло, а ведь и правда, ЯМАТО был подбит в том секторе!<br>Что же вы раньше не сказали?! Такс, <1> сейчас прикину сколько на это уйдет времени... Кхм, если вы проспонсируете реконструкцию, то мы сможем начать прямо сейчас и справимся примерно за полтора года, стоить это будет <2> cr. Если же вы не можете нас спонсировать, то придётся ждать помощи у правительства, а это дело не быстрое. Ориентеровочно в этом случае мы сможем завершить все работы только через три-четыре года, не раньше. Ну что же, решайте, какой вариант выбираем?"
+    },
+    {
+      "#": "175",
+      "String": "Ладно-ладно, уже взлетаю..."
+    },
+    {
+      "#": "176",
+      "String": "Купить корпус за <0> cr."
+    },
+    {
+      "#": "177",
+      "String": "Оставить в музей."
+    },
+    {
+      "#": "178",
+      "String": "Ямато. Я привозил его на <0> недавно."
+    },
+    {
+      "#": "179",
+      "String": "Ок."
+    },
+    {
+      "#": "180",
+      "String": "Ну, осталось только дождаться, когда вы закончите работу."
+    },
+    {
+      "#": "182",
+      "String": "Стойте капитан! Вы присмотритесь, это же похоже на корабль из человеческих сказок. Как же его, кхм.. ах, да, ЯМАТО!<br>"
+    },
+    {
+      "#": "183",
+      "String": "Слушать дальше"
+    },
+    {
+      "#": "184",
+      "String": "Да-да, мы вас ждали, нам удалось его восстановить, однако его ТТХ оставляет желать лучшего, как-никак его технологиям больше тысячи лет... Годится он сейчас разве что для музея, но если вы желаете его купить, мешать вам не станем. Решать вам, можете не спешить с ответом.<br>Стоимость покупки составляет <0> cr.<br>"
+    },
+    {
+      "#": "185",
+      "String": "Сдаём корпус в музей или вы желаете его купить?<br>Напоминаю вам что стоимость покупки составляет <0> cr.<br>"
+    },
+    {
+      "#": "186",
+      "String": "Да?! Ну извините просто такое оборудование... Я даже не могу представить насколько давно его использовали. Ладно, можем попробовать, но ничего не обещаю и стоить это будет вам очень не дёшево. (<0>) cr."
+    },
+    {
+      "#": "187",
+      "String": "База <0> заершила исследования корпуса. Можно возвращаться за результатом"
+    },
+    {
+      "#": "188",
+      "String": "Я вот тут вернулся узнать: что там с тем кораблем, который я привозил?"
+    },
+    {
+      "#": "189",
+      "String": "Я тут обломок корабля на планете нашёл; Может, он вам пригодится - для исследований."
+    },
+    {
+      "#": "190",
+      "String": "Я нашёл обломки какого-то корабля; за них никто не хочет браться, так, может, вы возьмётесь?"
+    },
+    {
+      "#": "191",
+      "String": "Управление работой систем Ямато"
+    },
+    {
+      "#": "192",
+      "String": "в активном режиме"
+    },
+    {
+      "#": "193",
+      "String": "отключены"
+    },
+    {
+      "#": "194",
+      "String": "отключена"
+    },
+    {
+      "#": "195",
+      "String": "активна"
+    },
+    {
+      "#": "196",
+      "String": "Великий пилот на мостике великого корабля.<br><br>Отсюда вы можете переменить ход... То есть режимы работы бортовых систем линкора.<br><br>Система противоракетной обороны <0><br>Активные щиты <1><br>Штурмовики (<2> ур.): <3> <4><br>"
+    },
+    {
+      "#": "197",
+      "String": "Ну, ладно"
+    },
+    {
+      "#": "198",
+      "String": "Отключить противоракетную систему \"Эгида\""
+    },
+    {
+      "#": "199",
+      "String": "Активировать противоракетную систему \"Эгида\""
+    },
+    {
+      "#": "200",
+      "String": "Поднять щиты"
+    },
+    {
+      "#": "201",
+      "String": "Убрать щиты"
+    },
+    {
+      "#": "202",
+      "String": "Я хочу улучшить автономные боевые единицы Ямато"
+    },
+    {
+      "#": "203",
+      "String": "Штурмовики не выпущены. Мы готовы запустить прямо сейчас"
+    },
+    {
+      "#": "204",
+      "String": "Штурмовики на вылете - в количестве"
+    },
+    {
+      "#": "205",
+      "String": "О, да проще некуда! это улучшение обойдётся вам в каких-то <0> cr.! Решайтесь!"
+    },
+    {
+      "#": "206",
+      "String": "Отлично! Ваша астронесущая платформа уже была переоборудована в соответствии с новыми возможностями ваших штурмовиков. Пользуйтесь!"
+    },
+    {
+      "#": "207",
+      "String": "На связи Штурмовой корабль.<br><br>Жду указаний от материнского корабля."
+    },
+    {
+      "#": "208",
+      "String": "Так точно! Следую за материнским кораблём!"
+    },
+    {
+      "#": "209",
+      "String": "Так точно!"
+    },
+    {
+      "#": "210",
+      "String": ""
+    },
+    {
+      "#": "211",
+      "String": "Выпустить штурмовиков (недостаточно ресурсов)"
+    },
+    {
+      "#": "212",
+      "String": "Выпустить штурмовиков"
+    },
+    {
+      "#": "213",
+      "String": "Штурмовики согласно приказу выпущены!"
+    },
+    {
+      "#": "214",
+      "String": "Выберите количество штурмовиков, которых хотите запустить"
+    },
+    {
+      "#": "215",
+      "String": "Выпустить штурмовиков (уже запущены)"
+    },
+    {
+      "#": "216",
+      "String": "Поднять щиты (недостаточно энергии)"
+    },
+    {
+      "#": "217",
+      "String": "Выпустить штурмовиков (активно камуфлирующее устройство)"
+    },
+    {
+      "#": "218",
+      "String": "Чуть позже, пожалуй"
+    },
+    {
+      "#": "219",
+      "String": "А давайте!"
+    },
+    {
+      "#": "220",
+      "String": "Следуй за мной"
+    },
+    {
+      "#": "221",
+      "String": "Немедленно атакуй корабль..."
+    },
+    {
+      "#": "222",
+      "String": "Прекратить любые действия!"
+    },
+    {
+      "#": "223",
+      "String": "Далее"
+    },
+    {
+      "#": "224",
+      "String": "Нет, пожалуй, не стоит"
+    },
+    {
+      "#": "79",
+      "String": "Я решил, что я сделаю с кораблем!"
+    },
+    {
+      "#": "92",
+      "String": "С каким кораблем?"
+    },
+    {
+      "#": "98",
+      "String": "Я подумаю..."
+    }
+  ]
+}

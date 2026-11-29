@@ -1,0 +1,976 @@
+{
+  "FileID": 573785173,
+  "FileVersion": 8,
+  "ViewPos.x": -75,
+  "ViewPos.y": -186,
+  "ScriptName": "Gollandec",
+  "ScriptFileOut": "DATA\\Script\\Gollandec.scr",
+  "ScriptTextOut": "DATA\\Script\\Gollandec.txt",
+  "LangDatIn": "CFG\\Rus\\Lang.txt",
+  "LangDatOut": "CFG\\Rus\\Lang.dat",
+  "MainDatIn": "CFG\\Main.txt",
+  "MainDatOut": "CFG\\Main.dat",
+  "CacheDatIn": "CFG\\CacheData.txt",
+  "CacheDatOut": "CFG\\CacheData.dat",
+  "ExportLangTxt": true,
+  "ExportLangDat": true,
+  "Visual.Objects": [
+    {
+      "ConstellationCount": 1,
+      "DialogAnswers": [
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 0,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 35,
+          "Msg": "",
+          "AMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 120,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 36,
+          "Msg": "",
+          "AMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 240,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 37,
+          "Msg": "",
+          "AMsg.Num": "2"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 360,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 38,
+          "Msg": "",
+          "AMsg.Num": "3"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 480,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 39,
+          "Msg": "",
+          "AMsg.Num": "4"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 40,
+          "Msg": "",
+          "AMsg.Num": "5"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 41,
+          "Msg": "",
+          "AMsg.Num": "6"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 840,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 42,
+          "Msg": "",
+          "AMsg.Num": "7"
+        }
+      ],
+      "DialogMessages": [
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 28,
+          "Msg": "",
+          "DMsg.Num": "0",
+          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str218\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 29,
+          "Msg": "",
+          "DMsg.Num": "1",
+          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str209\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 30,
+          "Msg": "",
+          "DMsg.Num": "2",
+          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str114\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 450,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 31,
+          "Msg": "",
+          "DMsg.Num": "3",
+          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str210\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 32,
+          "Msg": "",
+          "DMsg.Num": "4",
+          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str114\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 750,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 33,
+          "Msg": "",
+          "DMsg.Num": "5",
+          "_orig_dtext": "DText(Format(CT(\"Script.Gollandec.Str223\"),\"<0>\",cost_sponsor,\"<1>\",cost_sponsor_node))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 900,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 34,
+          "Msg": "",
+          "DMsg.Num": "6",
+          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str196\"))"
+        }
+      ],
+      "Dialogs": [
+        {
+          "Type": "TDialog",
+          "Name": "DialogCB1",
+          "Pos.x": 0,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 23
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogCB2",
+          "Pos.x": 150,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 24
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase2",
+          "Pos.x": 300,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 25
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogCB1.5",
+          "Pos.x": 450,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 26
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase1.5",
+          "Pos.x": 630,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 27
+        }
+      ],
+      "Groups": [
+        {
+          "Type": "TGroup",
+          "Name": "GroupNew",
+          "Pos.x": 0,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 17,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 1,
+          "CntShipMax": 1,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": false,
+          "StatusTraderMin": 100,
+          "StatusTraderMax": 10000,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 0,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 0,
+          "DistSearch": 2097184,
+          "Dialog": -1,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": "",
+          "+Planet": "PlanetNew",
+          "+State": 0
+        }
+      ],
+      "Items": [
+        {
+          "Type": "TItem",
+          "Name": "hull_good",
+          "Pos.x": 0,
+          "Pos.y": 205,
+          "Parent": -1,
+          "#": 16,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": "",
+          "+Place": ""
+        }
+      ],
+      "Operations": [
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 645,
+          "Parent": -1,
+          "#": 18,
+          "Code.Type": "Global",
+          "Code": [
+            "if(GetShipPirateRank(Player()) >= 5) {",
+            "  if(GalaxyTechLevel() >= 3) {",
+            "    GRun();",
+            "  }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 60,
+          "Pos.y": 645,
+          "Parent": -1,
+          "#": 19,
+          "Code.Type": "Init",
+          "Code": [
+            "good_special_name = CT('Script.Gollandec.Settings.good_special_name');",
+            "",
+            "hull_cost_1 = CT('Script.Gollandec.Settings.hull_cost_1');",
+            "",
+            "hull_size_good = CT('Script.Gollandec.Settings.hull_size_good');",
+            "",
+            "research_time_fast = CT('Script.Gollandec.Settings.research_time_fast');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 120,
+          "Pos.y": 645,
+          "Parent": -1,
+          "#": 20,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(state == 1) {",
+            "  if(CurTurn() >= research_start_date + research_time) {",
+            "    if(IdToShip(base_id)) {",
+            "      Ether(0, '', Format(CT('Script.Gollandec.Str205'),'<' + '0>',base_name));",
+            "      state = 2;",
+            "    }",
+            "  }",
+            "  if(!IdToShip(base_id)) {",
+            "    Ether(0, '', Format(CT('Script.Gollandec.Str187'),'<' + '0>',base_name));",
+            "    state = -1;",
+            "  }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 645,
+          "Parent": -1,
+          "#": 21,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "if(!PlayerBridge()) {",
+            "  if(GetShipRuins(Player())) {",
+            "    if(state == 0) {",
+            "      if(ShipType(GetShipRuins(Player())) == 'CB') {",
+            "        AddDialogInject('DialogCB1', '', CT('Script.Gollandec.Str217'), 1);",
+            "      }",
+            "    }",
+            "    if(state == 1) {",
+            "      if(Id(GetShipRuins(Player())) == base_id) {",
+            "        AddDialogInject('DialogCB1.5', '', CT('Script.Gollandec.Str206'), 1);",
+            "      }",
+            "      if(Id(GetShipRuins(Player())) != base_id) {",
+            "        if(ShipType(GetShipRuins(Player())) == 'CB') {",
+            "          AddDialogInject('WrongBase1.5', '', CT('Script.Gollandec.Str206'), 1);",
+            "        }",
+            "      }",
+            "    }",
+            "    if(state == 2) {",
+            "      if(Id(GetShipRuins(Player())) == base_id) {",
+            "        AddDialogInject('DialogCB2', '', CT('Script.Gollandec.Str206'), 1);",
+            "      }",
+            "      if(Id(GetShipRuins(Player())) != base_id) {",
+            "        if(ShipType(GetShipRuins(Player())) == 'CB') {",
+            "          AddDialogInject('WrongBase2', '', CT('Script.Gollandec.Str206'), 1);",
+            "        }",
+            "      }",
+            "    }",
+            "  }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 43,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(0);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 130,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 44,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(1);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 280,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 45,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(2);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 430,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 46,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(3);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 610,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 47,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(4);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 48,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(5);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 130,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 49,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "state = 4;",
+            "",
+            "hull = CreateHull(",
+            "    2,",
+            "    hull_size_good,",
+            "    8,",
+            "    PirateClan,",
+            "    -1,",
+            "    0",
+            ");",
+            "int bonus_num = FindBonusByName(good_special_name);",
+            "if (bonus_num > -1) {",
+            "    SpecialToEquipment(bonus_num, hull);",
+            "} else {",
+            "    SFT('[Cat_Gollandec] Акрин '+good_special_name+' не найден. Возможны дальнейшие проблемы');",
+            "}",
+            "",
+            "ItemSize(hull, hull_size_good);",
+            "ItemCost(hull, hull_cost_1);",
+            "HullHP(hull, ItemSize(hull));",
+            "AddItemToStorage(GetShipRuins(Player()), hull);",
+            "LinkItemToScript(hull, hull_good);",
+            "CanSellItem(hull_good, 1);",
+            "DAdd(0);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 280,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 50,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(1);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 430,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 51,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(3);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 52,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(4);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 730,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 53,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(ShipMoney(Player()) >= cost_sponsor && (GetNodesFromStorage(GetShipRuins(Player())) >= cost_sponsor_node || GetNodesFromShip(Player()) >= cost_sponsor_node)) {",
+            "  DAdd(6);",
+            "}",
+            "DAdd(7);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 880,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 54,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(2);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 55,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(5);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 700,
+          "Pos.y": 575,
+          "Parent": -1,
+          "#": 56,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - cost_sponsor);",
+            "if(GetNodesFromShip(Player())>=cost_sponsor_node) GetNodesFromShip(Player(), cost_sponsor_node);",
+            "else GetNodesFromStorage(GetShipRuins(Player()), cost_sponsor_node);",
+            "Sound('Sound.Buy');",
+            "research_time = Rnd(0.8 * research_time_fast, 1.2 * research_time_fast);",
+            "base_id = Id(GetShipRuins(Player()));",
+            "base_name = ShipName(GetShipRuins(Player()));",
+            "research_start_date = CurTurn();",
+            "",
+            "state = 1;",
+            "DChange(6);",
+            "exit;"
+          ]
+        }
+      ],
+      "Places": [],
+      "Planets": [
+        {
+          "Type": "TPlanet",
+          "Name": "PlanetNew",
+          "Pos.x": 0,
+          "Pos.y": 160,
+          "Parent": -1,
+          "#": 15,
+          "Race": 62,
+          "Owner": 62,
+          "Economy": 14,
+          "Goverment": 62,
+          "RangeMin": 0,
+          "RangeMax": 100,
+          "Dialog": -1,
+          "+Star": "StarNew"
+        }
+      ],
+      "Ships": [
+        {
+          "Type": "TStarShip",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 70,
+          "Parent": -1,
+          "#": 14,
+          "Count": 1,
+          "Owner": 62,
+          "Ship.Type": 126,
+          "Player": true,
+          "SpeedMin": 0,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": "",
+          "+Star": "StarNew"
+        }
+      ],
+      "Stars": [
+        {
+          "Type": "TStar",
+          "Name": "StarNew",
+          "Pos.x": 0,
+          "Pos.y": 115,
+          "Parent": -1,
+          "#": 13,
+          "Constellation": 1,
+          "Priority": 0,
+          "NoKling": false,
+          "NoComeKling": false
+        }
+      ],
+      "States": [
+        {
+          "Type": "TState",
+          "Name": "StateNew",
+          "Pos.x": 0,
+          "Pos.y": 275,
+          "Parent": -1,
+          "#": 22,
+          "Move": 0,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 0,
+          "EUnique": "",
+          "EMsg": ""
+        }
+      ],
+      "Variables": [
+        {
+          "Type": "TVar",
+          "Name": "research_start_date",
+          "Pos.x": 0,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 0,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "base_id",
+          "Pos.x": 270,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 1,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "base_name",
+          "Pos.x": 390,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 2,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time",
+          "Pos.x": 540,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 3,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "state",
+          "Pos.x": 750,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 4,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "good_special_name",
+          "Pos.x": 840,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 5,
+          "Var.Type": "Str",
+          "Init": "Летучий Голландец",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_cost_1",
+          "Pos.x": 1080,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 6,
+          "Var.Type": "Int",
+          "Init": "3200000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost_sponsor",
+          "Pos.x": 1260,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 7,
+          "Var.Type": "Int",
+          "Init": "3200000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time_fast",
+          "Pos.x": 1440,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 8,
+          "Var.Type": "Int",
+          "Init": "10",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_size_good",
+          "Pos.x": 0,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 9,
+          "Var.Type": "Int",
+          "Init": "900",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull",
+          "Pos.x": 210,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 10,
+          "Var.Type": "Dword",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost",
+          "Pos.x": 270,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 11,
+          "Var.Type": "Dword",
+          "Init": "1",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost_sponsor_node",
+          "Pos.x": 330,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 12,
+          "Var.Type": "Int",
+          "Init": "600",
+          "Global": false
+        }
+      ]
+    }
+  ],
+  "Visual.Links": [
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 43,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 24,
+      "End": 44,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 25,
+      "End": 45,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 26,
+      "End": 46,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 27,
+      "End": 47,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 28,
+      "End": 48,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 29,
+      "End": 49,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 30,
+      "End": 50,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 31,
+      "End": 51,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 32,
+      "End": 52,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 33,
+      "End": 53,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 34,
+      "End": 54,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 40,
+      "End": 55,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 41,
+      "End": 56,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 14,
+      "End": 13,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 15,
+      "End": 13,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 16,
+      "End": 14,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 17,
+      "End": 15,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 17,
+      "End": 22,
+      "Nom": 0,
+      "Arrow": true
+    }
+  ],
+  "BlockPar.EC.Total.Strings": 0,
+  "BlockPar.EC": [],
+  "Rect.Text": [
+    {
+      "Type": "TGraphRectText",
+      "Rect.Left": 632,
+      "Rect.Top": -268,
+      "Rect.Right": 1339,
+      "Rect.Bottom": -80,
+      "FStyle": 0,
+      "FColor": 10710818,
+      "BStyle": 0,
+      "BColor": 14474460,
+      "BSize": 1,
+      "BCoef": "0.300000011920929",
+      "AlignX": 0,
+      "AlignY": 0,
+      "AlignRect": false,
+      "Text": "SCR Decompiling Gollandec\r\n\r\nChangeState(...) -> Link to StateName\r\nDChange(...) -> Link to DMsg.Num\r\nDAdd(...) -> Link to AMsg.Num",
+      "Color": 16777215,
+      "Font": "Segoe UI",
+      "FontSize": 10,
+      "fsBold": true,
+      "fsItalic": false,
+      "fsUnderline": false
+    }
+  ]
+}

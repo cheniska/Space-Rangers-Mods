@@ -1,0 +1,1747 @@
+{
+  "FileID": 573785173,
+  "FileVersion": 8,
+  "ViewPos.x": -75,
+  "ViewPos.y": -186,
+  "ScriptName": "Dragon",
+  "ScriptFileOut": "DATA\\Script\\Dragon.scr",
+  "ScriptTextOut": "DATA\\Script\\Dragon.txt",
+  "LangDatIn": "CFG\\Rus\\Lang.txt",
+  "LangDatOut": "CFG\\Rus\\Lang.dat",
+  "MainDatIn": "CFG\\Main.txt",
+  "MainDatOut": "CFG\\Main.dat",
+  "CacheDatIn": "CFG\\CacheData.txt",
+  "CacheDatOut": "CFG\\CacheData.dat",
+  "ExportLangTxt": true,
+  "ExportLangDat": true,
+  "Visual.Objects": [
+    {
+      "ConstellationCount": 1,
+      "DialogAnswers": [
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 0,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 54,
+          "Msg": "Спасибо за наводку, всего доброго.",
+          "AMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 120,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 55,
+          "Msg": "Я согласен! Вот ваши <cost> cr.",
+          "AMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 240,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 56,
+          "Msg": "Это невероятно!",
+          "AMsg.Num": "2"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 360,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 57,
+          "Msg": "Отлично, пойду посмотрю.",
+          "AMsg.Num": "3"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 480,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 58,
+          "Msg": "До свидания\r\n",
+          "AMsg.Num": "4"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 600,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 59,
+          "Msg": "Подождите, у меня нет сейчас таких денег. Я прилечу к вам попозже.",
+          "AMsg.Num": "5"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 720,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 60,
+          "Msg": "Ой, извините я уже ухожу",
+          "AMsg.Num": "6"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 840,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 61,
+          "Msg": "Ну, осталось только дождаться, когда вы закончите работу.",
+          "AMsg.Num": "7"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 960,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 62,
+          "Msg": "А когда закончится?",
+          "AMsg.Num": "8"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 1080,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 63,
+          "Msg": "Хорошо",
+          "AMsg.Num": "9"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 1200,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 64,
+          "Msg": "До свидания",
+          "AMsg.Num": "10"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 1320,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 65,
+          "Msg": "Эээ, да всё именно так как вы и сказали.",
+          "AMsg.Num": "11"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 1440,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 66,
+          "Msg": "Я передумал.",
+          "AMsg.Num": "12"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 1560,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 67,
+          "Msg": "Новая аммуниция для дракона(<upgrade_cost> cr.)",
+          "AMsg.Num": "13"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 1680,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 68,
+          "Msg": "Отлично!",
+          "AMsg.Num": "14"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 625,
+          "Parent": -1,
+          "#": 69,
+          "Msg": "Вот держите, только осторожнее оно хрупкое.",
+          "AMsg.Num": "15"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 120,
+          "Pos.y": 625,
+          "Parent": -1,
+          "#": 70,
+          "Msg": "Укуси меня, штип. Это что-же получается, я нашёл яйцо дракона?",
+          "AMsg.Num": "16"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 240,
+          "Pos.y": 625,
+          "Parent": -1,
+          "#": 71,
+          "Msg": "Приступайте.",
+          "AMsg.Num": "17"
+        }
+      ],
+      "DialogMessages": [
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 38,
+          "Msg": "Что-что вы <ShipName(Player())> привезли? Хмм, ну ка дайте посмотреть.",
+          "DMsg.Num": "0",
+          "_orig_dtext": "DText(Format(CT(\"Script.Dragon.Str190\"),\"<0>\",ShipName(Player())))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 39,
+          "Msg": "Кхе-кхе, <ShipName(Player())>, ещё раз, ЧТО вы привезли? Яйцо??? Уж не знаю как вы додумались его привезти НАМ...\r\nНу ладно не тушуйтесь вы так, отвезите его на научную базу, я слышал они там, эээ занимаются такими вещами.",
+          "DMsg.Num": "1",
+          "_orig_dtext": "DText(Format(CT(\"Script.Dragon.Str191\"),\"<0>\",ShipName(Player())))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 40,
+          "Msg": "Да-да, мы вас ждали, нам удалось! Вы только посмотрите на это милейшее создание, да не удивляйтесь что он уже такой большой, мы не сразу вам сообщили что можно он вылупился и можно прилетать тк нужно было всё изучить и стабилизировать ситуацию, чтобы допускать не профессиональных лиц к работе. Как вы можете заметить хоть это и детёнышь, но он уже может летать в открытом космосе и даже переносить оборудование и экипировку космический кораблей.",
+          "DMsg.Num": "2",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str192\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 450,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 41,
+          "Msg": "Дракон будет ждать вас на складских помещениях.",
+          "DMsg.Num": "3",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str193\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 600,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 42,
+          "Msg": "Не понимаю о чем вы\r\n",
+          "DMsg.Num": "4",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str194\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 750,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 43,
+          "Msg": "Вы можете получить лицензию на управление драконом, и летать нанём в космосе, однако для этого вы должны подписать этот контракт на установку датчиков слежения за вашим и его здоровьем, а также местоположением и многими другими параметрами, прочитаете потом сами. И стоить это будет <cost> cr.\r\nНу что, согласны?\r\n",
+          "DMsg.Num": "5",
+          "_orig_dtext": "DText(Format(CT(\"Script.Dragon.Str195\"),\"<0>\",cost))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 900,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 44,
+          "Msg": "Что вы несёте, какие драконы?",
+          "DMsg.Num": "6",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str196\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 1050,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 45,
+          "Msg": "Процесс инкубации ещё не закончен.",
+          "DMsg.Num": "7",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str197\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 1200,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 46,
+          "Msg": "Ну приблизительно <GameDateTxtByTurn(1 + research_start_date + research_time)>.",
+          "DMsg.Num": "8",
+          "_orig_dtext": "DText(Format(CT(\"Script.Dragon.Str198\"),\"<0>\",GameDateTxtByTurn(1 + research_start_date + research_time)))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 1350,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 47,
+          "Msg": "Не понимаю о чем вы",
+          "DMsg.Num": "9",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str114\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 1500,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 48,
+          "Msg": "Да, мы следили за вами, мы знаем зачем вы прилетели. Дракон вырос и требуется переоснощение его аммуниции, для  его комфорта и следственно увеличение боевых характеристик.",
+          "DMsg.Num": "10",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str199\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 1650,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 49,
+          "Msg": "Ну тогда начнём? Это будет стоить (<upgrade_cost>) cr.",
+          "DMsg.Num": "11",
+          "_orig_dtext": "DText(Format(CT(\"Script.Dragon.Str200\"),\"<0>\",upgrade_cost))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 50,
+          "Msg": "Можете лететь, опробовать новые возможности.",
+          "DMsg.Num": "12",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str201\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 150,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 51,
+          "Msg": "Именно так, и мы сможем его пробудить и возможно даже приручить! За вами, как за нашедшим остаётся право на владение этим драконом если все государственные эксперименты пройдёт удачно, а если нет мы выплатим вам компенсацию.",
+          "DMsg.Num": "13",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str202\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 52,
+          "Msg": "Приступаем к инкубации.",
+          "DMsg.Num": "14",
+          "_orig_dtext": "DText(CT(\"Script.Dragon.Str203\"))"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 450,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 53,
+          "Msg": "Да-да знаю, не мешайтесь.\r\n*Устанавливает яйцо в спектральновакуумный гипер-анализатор*\r\nФеноменально! Этого не может быть! Рейнджер <ShipName(Player())> вы даже не представляете что, или даже кого вы нашли! Это яйцо древнего космического дракона, последнее задокументированное свидетельство в галапедии датируется примерно 8 миллиардов лет назад, все считали что их больше не осталось...\r\n",
+          "DMsg.Num": "15",
+          "_orig_dtext": "DText(Format(CT(\"Script.Dragon.Str204\"),\"<0>\",ShipName(Player())))"
+        }
+      ],
+      "Dialogs": [
+        {
+          "Type": "TDialog",
+          "Name": "DialogSB1",
+          "Pos.x": 0,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 29
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase1",
+          "Pos.x": 150,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 30
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogSB2",
+          "Pos.x": 300,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 31
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase2",
+          "Pos.x": 450,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 32
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogSB3",
+          "Pos.x": 600,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 33
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase3",
+          "Pos.x": 750,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 34
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogSB1.5",
+          "Pos.x": 900,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 35
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WrongBase1.5",
+          "Pos.x": 1080,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 36
+        },
+        {
+          "Type": "TDialog",
+          "Name": "DialogSB4",
+          "Pos.x": 1260,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 37
+        }
+      ],
+      "Groups": [
+        {
+          "Type": "TGroup",
+          "Name": "GroupNew",
+          "Pos.x": 0,
+          "Pos.y": 250,
+          "Parent": -1,
+          "#": 23,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 1,
+          "CntShipMax": 1,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": false,
+          "StatusTraderMin": 100,
+          "StatusTraderMax": 10000,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 0,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 0,
+          "DistSearch": 2097184,
+          "Dialog": -1,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": "",
+          "+Planet": "PlanetNew",
+          "+State": 0
+        }
+      ],
+      "Items": [
+        {
+          "Type": "TItem",
+          "Name": "Egg",
+          "Pos.x": 0,
+          "Pos.y": 205,
+          "Parent": -1,
+          "#": 20,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": "",
+          "+Place": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "hull_bad",
+          "Pos.x": 90,
+          "Pos.y": 205,
+          "Parent": -1,
+          "#": 21,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": "",
+          "+Place": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "hull_good",
+          "Pos.x": 180,
+          "Pos.y": 205,
+          "Parent": -1,
+          "#": 22,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": "",
+          "+Place": ""
+        }
+      ],
+      "Operations": [
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 695,
+          "Parent": -1,
+          "#": 24,
+          "Code.Type": "Global",
+          "Code": [
+            "if(GalaxyTechLevel() >= 6) {",
+            "  if(ShipRank(Player()) >= 7 || GetShipPirateRank(Player()) >= 5) {",
+            "    GRun();",
+            "  }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 60,
+          "Pos.y": 695,
+          "Parent": -1,
+          "#": 25,
+          "Code.Type": "Init",
+          "Code": [
+            "bad_special_name = CT('Settings.bad_special_name');",
+            "good_special_name = CT('Settings.good_special_name');",
+            "",
+            "cost = CT('Settings.cost');",
+            "upgrade_cost = CT('Settings.upgrade_cost');",
+            "hull_cost_1 = CT('Settings.hull_cost_1');",
+            "hull_cost_2 = CT('Settings.hull_cost_2');",
+            "",
+            "research_time = CT('Settings.research_time');",
+            "",
+            "item_size = CT('Settings.item_size');",
+            "hull_size_bad= CT('Settings.hull_size_bad');",
+            "hull_size_good = CT('Settings.hull_size_good');",
+            "",
+            "",
+            "dword quest_item = CreateQuestItem('Cat_Dragon_Egg', None);",
+            "ItemSize(quest_item, Rnd(0.5 * item_size, 1.5 * item_size));",
+            "LinkItemToScript(quest_item, Egg);",
+            "",
+            "dword star = StarNearbyStars(ShipStar(Player()), Rnd(25, 35));",
+            "int i = 0;",
+            "for (i = 0; i < StarPlanets(star); i = i + 1) {",
+            "    if (PlanetOwner(StarPlanets(star, i)) == None) {",
+            "        AddItemToPlanet(StarPlanets(star, i), quest_item);",
+            "        SFT(Name(StarPlanets(star, i)) + Name(star) + ' label');",
+            "        break;",
+            "    }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 120,
+          "Pos.y": 695,
+          "Parent": -1,
+          "#": 26,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(state == 1) {",
+            "  if(CurTurn() >= research_start_date + research_time) {",
+            "    if(Name(IdToShip(base_id)) != 'NameError') {",
+            "      Ether(0, '', Format(CT('Script.Dragon.Str185'),'<' + '0>',base_name));",
+            "      state = 2;",
+            "    }",
+            "  }",
+            "  if(Name(IdToShip(base_id)) == 'NameError') {",
+            "    Ether(0, '', Format(CT('Script.Dragon.Str184'),'<' + '0>',base_name));",
+            "    state = -1;",
+            "  }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 695,
+          "Parent": -1,
+          "#": 27,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "if(GetShipRuins(Player())) {",
+            "  if(!PlayerBridge()) {",
+            "    if(state >= 1 && state <= 3) {",
+            "      if(ShipType(GetShipRuins(Player())) == 'SB') {",
+            "        if(Id(GetShipRuins(Player())) != base_id) {",
+            "          SFT('[Cat_Dragon] state=' + state + ' ruins_id=' + Id(GetShipRuins(Player())) + ' base_id=' + base_id + ' ruins_name=' + ShipName(GetShipRuins(Player())) + ' base_name=' + base_name + ' base_now=' + Name(IdToShip(base_id)));",
+            "        }",
+            "      }",
+            "    }",
+            "    if(state == 0) {",
+            "      if(ItemExist(Egg)) {",
+            "        if(ItemIn(Egg, Player())) {",
+            "          if(ShipType(GetShipRuins(Player())) == 'SB') {",
+            "            AddDialogInject('DialogSB1', '', CT('Script.Dragon.Str230'), 1);",
+            "          }",
+            "          if(ShipType(GetShipRuins(Player())) != 'SB') {",
+            "            AddDialogInject('WrongBase1', '', CT('Script.Dragon.Str230'), 1);",
+            "          }",
+            "        }",
+            "      }",
+            "    }",
+            "    if(state == 1) {",
+            "      if(Id(GetShipRuins(Player())) == base_id) {",
+            "        AddDialogInject('DialogSB1.5', '', CT('Script.Dragon.Str229'), 1);",
+            "      }",
+            "      if(Id(GetShipRuins(Player())) != base_id) {",
+            "        if(ShipType(GetShipRuins(Player())) == 'SB') {",
+            "          AddDialogInject('WrongBase1.5', '', CT('Script.Dragon.Str229'), 1);",
+            "        }",
+            "      }",
+            "    }",
+            "    if(state == 2) {",
+            "      if(Id(GetShipRuins(Player())) == base_id) {",
+            "        AddDialogInject('DialogSB2', '', CT('Script.Dragon.Str229'), 1);",
+            "      }",
+            "      if(Id(GetShipRuins(Player())) != base_id) {",
+            "        if(ShipType(GetShipRuins(Player())) == 'SB') {",
+            "          AddDialogInject('WrongBase2', '', CT('Script.Dragon.Str229'), 1);",
+            "        }",
+            "      }",
+            "    }",
+            "    if(state == 3) {",
+            "      if(Id(GetShipRuins(Player())) == base_id) {",
+            "        AddDialogInject('DialogSB3', '', CT('Script.Dragon.Str228'), 1);",
+            "      }",
+            "      if(Id(GetShipRuins(Player())) != base_id) {",
+            "        if(ShipType(GetShipRuins(Player())) == 'SB') {",
+            "          AddDialogInject('WrongBase3', '', CT('Script.Dragon.Str228'), 1);",
+            "        }",
+            "      }",
+            "    }",
+            "    if(state == 4) {",
+            "      if(CurTurn() >= timer + 3 * 365) {",
+            "        if(ItemExist(hull_bad)) {",
+            "          if(ItemIn(hull_bad, Player())) {",
+            "            if(ShipType(GetShipRuins(Player())) == 'SB') {",
+            "              AddDialogInject('DialogSB4', '', CT('Script.Dragon.Str227'), 1);",
+            "            }",
+            "          }",
+            "        }",
+            "      }",
+            "    }",
+            "  }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 72,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(0);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 130,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 73,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(1);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 280,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 74,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(2);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 430,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 75,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(4);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 76,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(5);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 730,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 77,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(6);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 880,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 78,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(7);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1060,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 79,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(9);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1240,
+          "Pos.y": 435,
+          "Parent": -1,
+          "#": 80,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(10);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 81,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(15);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 130,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 82,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(0);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 280,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 83,
+          "Code.Type": "Turn",
+          "Code": [
+            "state = 3;",
+            "DAdd(2);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 430,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 84,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(3);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 580,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 85,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(4);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 730,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 86,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(ShipMoney(Player()) >= cost) {",
+            "  DAdd(1);",
+            "}",
+            "DAdd(5);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 880,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 87,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(6);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1030,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 88,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(8);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1180,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 89,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(9);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1330,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 90,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(10);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1480,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 91,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(11);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1630,
+          "Pos.y": 505,
+          "Parent": -1,
+          "#": 92,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(ShipMoney(Player()) >= upgrade_cost) {",
+            "  DAdd(13);",
+            "}",
+            "DAdd(12);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 93,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(14);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 130,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 94,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(17);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 280,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 95,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(7);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 430,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 96,
+          "Code.Type": "Turn",
+          "Code": [
+            "DAdd(16);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 100,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 97,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "state = 4;",
+            "",
+            "hull = CreateHull(",
+            "    2,",
+            "    hull_size_bad,",
+            "    GalaxyTechLevel(),",
+            "    None,",
+            "    -1,",
+            "    0",
+            ");",
+            "int bonus_num = FindBonusByName(bad_special_name);",
+            "if (bonus_num > -1) {",
+            "    SpecialToEquipment(bonus_num, hull);",
+            "} else {",
+            "    SFT('[Cat_Dragon] Акрин '+bad_special_name+' не найден. Возможны дальнейшие проблемы');",
+            "}",
+            "",
+            "ItemSize(hull, hull_size_bad);",
+            "ItemCost(hull, hull_cost_1);",
+            "HullHP(hull, ItemSize(hull));",
+            "AddItemToStorage(GetShipRuins(Player()), hull);",
+            "LinkItemToScript(hull, hull_bad);",
+            "CanSellItem(hull_bad, 0);",
+            "DChange(3);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 340,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 98,
+          "Code.Type": "Turn",
+          "Code": [
+            "timer = CurTurn();"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 940,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 99,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(8);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1300,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 100,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(11);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1540,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 101,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player(), ShipMoney(Player()) - upgrade_cost);",
+            "Sound('Sound.Buy');",
+            "state = 5;",
+            "",
+            "hull = ScriptItemToItem(hull_bad);",
+            "",
+            "int bonus_num = FindBonusByName(good_special_name);",
+            "if (bonus_num > -1) {",
+            "    SpecialToEquipment(bonus_num, hull);",
+            "} else {",
+            "    SFT('[Cat_Dragon] Акрин '+good_special_name+' не найден. Возможны дальнейшие проблемы');",
+            "}",
+            "",
+            "ItemCost(hull, hull_cost_2);",
+            "ItemSize(hull, hull_size_good);",
+            "HullHP(hull, ItemSize(hull));",
+            "Chameleon(Player());",
+            "",
+            "ReleaseItemFromScript(hull, hull_bad);",
+            "LinkItemToScript(hull, hull_good);",
+            "CanSellItem(hull_good, 0);",
+            "DChange(12);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 625,
+          "Parent": -1,
+          "#": 102,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(15);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 100,
+          "Pos.y": 625,
+          "Parent": -1,
+          "#": 103,
+          "Code.Type": "Turn",
+          "Code": [
+            "DChange(13);",
+            "exit;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 220,
+          "Pos.y": 625,
+          "Parent": -1,
+          "#": 104,
+          "Code.Type": "Turn",
+          "Code": [
+            "research_time_1 = Rnd(0.8 * research_time_1, 1.2 * research_time_1);",
+            "FreeItem(GetItemFromShip(Player(), FindItemInShip(Player(), Egg)));",
+            "",
+            "base_id = Id(GetShipRuins(Player()));",
+            "base_name = ShipName(GetShipRuins(Player()));",
+            "research_start_date = CurTurn();",
+            "",
+            "state = 1;",
+            "DChange(14);",
+            "exit;"
+          ]
+        }
+      ],
+      "Places": [],
+      "Planets": [
+        {
+          "Type": "TPlanet",
+          "Name": "PlanetNew",
+          "Pos.x": 0,
+          "Pos.y": 160,
+          "Parent": -1,
+          "#": 19,
+          "Race": 62,
+          "Owner": 62,
+          "Economy": 14,
+          "Goverment": 62,
+          "RangeMin": 0,
+          "RangeMax": 100,
+          "Dialog": -1,
+          "+Star": "StarNew"
+        }
+      ],
+      "Ships": [
+        {
+          "Type": "TStarShip",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 70,
+          "Parent": -1,
+          "#": 18,
+          "Count": 1,
+          "Owner": 62,
+          "Ship.Type": 126,
+          "Player": true,
+          "SpeedMin": 0,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": "",
+          "+Star": "StarNew"
+        }
+      ],
+      "Stars": [
+        {
+          "Type": "TStar",
+          "Name": "StarNew",
+          "Pos.x": 0,
+          "Pos.y": 115,
+          "Parent": -1,
+          "#": 17,
+          "Constellation": 1,
+          "Priority": 0,
+          "NoKling": false,
+          "NoComeKling": false
+        }
+      ],
+      "States": [
+        {
+          "Type": "TState",
+          "Name": "StateNew",
+          "Pos.x": 0,
+          "Pos.y": 275,
+          "Parent": -1,
+          "#": 28,
+          "Move": 0,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 0,
+          "EUnique": "",
+          "EMsg": ""
+        }
+      ],
+      "Variables": [
+        {
+          "Type": "TVar",
+          "Name": "base_id",
+          "Pos.x": 0,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 0,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "base_name",
+          "Pos.x": 120,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 1,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost",
+          "Pos.x": 270,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 2,
+          "Var.Type": "Int",
+          "Init": "50000000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "state",
+          "Pos.x": 330,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 3,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "upgrade_cost",
+          "Pos.x": 420,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 4,
+          "Var.Type": "Int",
+          "Init": "7500000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "bad_special_name",
+          "Pos.x": 600,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 5,
+          "Var.Type": "Str",
+          "Init": "Космический дракон (детёныш)",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "good_special_name",
+          "Pos.x": 840,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 6,
+          "Var.Type": "Str",
+          "Init": "Космический дракон",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_cost_1",
+          "Pos.x": 1080,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 7,
+          "Var.Type": "Int",
+          "Init": "50000000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_cost_2",
+          "Pos.x": 1260,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 8,
+          "Var.Type": "Int",
+          "Init": "15000000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "item_size",
+          "Pos.x": 1440,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 9,
+          "Var.Type": "Int",
+          "Init": "400",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_size_bad",
+          "Pos.x": 1590,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 10,
+          "Var.Type": "Int",
+          "Init": "1500",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull_size_good",
+          "Pos.x": 0,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 11,
+          "Var.Type": "Int",
+          "Init": "3500",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "hull",
+          "Pos.x": 210,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 12,
+          "Var.Type": "Dword",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time_1",
+          "Pos.x": 270,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 13,
+          "Var.Type": "Int",
+          "Init": "1000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_start_date",
+          "Pos.x": 480,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 14,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "research_time",
+          "Pos.x": 750,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 15,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "timer",
+          "Pos.x": 960,
+          "Pos.y": 25,
+          "Parent": -1,
+          "#": 16,
+          "Var.Type": "Dword",
+          "Init": "0",
+          "Global": false
+        }
+      ]
+    }
+  ],
+  "Visual.Links": [
+    {
+      "Type": "TGraphLink",
+      "Begin": 29,
+      "End": 72,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 30,
+      "End": 73,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 31,
+      "End": 74,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 32,
+      "End": 75,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 33,
+      "End": 76,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 34,
+      "End": 77,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 35,
+      "End": 78,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 36,
+      "End": 79,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 37,
+      "End": 80,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 38,
+      "End": 81,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 39,
+      "End": 82,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 40,
+      "End": 83,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 41,
+      "End": 84,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 42,
+      "End": 85,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 43,
+      "End": 86,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 44,
+      "End": 87,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 45,
+      "End": 88,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 46,
+      "End": 89,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 47,
+      "End": 90,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 48,
+      "End": 91,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 49,
+      "End": 92,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 50,
+      "End": 93,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 51,
+      "End": 94,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 52,
+      "End": 95,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 53,
+      "End": 96,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 55,
+      "End": 97,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 57,
+      "End": 98,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 62,
+      "End": 99,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 65,
+      "End": 100,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 67,
+      "End": 101,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 69,
+      "End": 102,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 70,
+      "End": 103,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 71,
+      "End": 104,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 18,
+      "End": 17,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 19,
+      "End": 17,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 20,
+      "End": 18,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 21,
+      "End": 18,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 22,
+      "End": 18,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 19,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 28,
+      "Nom": 0,
+      "Arrow": true
+    }
+  ],
+  "BlockPar.EC.Total.Strings": 0,
+  "BlockPar.EC": [],
+  "Rect.Text": [
+    {
+      "Type": "TGraphRectText",
+      "Rect.Left": 632,
+      "Rect.Top": -268,
+      "Rect.Right": 1339,
+      "Rect.Bottom": -80,
+      "FStyle": 0,
+      "FColor": 10710818,
+      "BStyle": 0,
+      "BColor": 14474460,
+      "BSize": 1,
+      "BCoef": "0.300000011920929",
+      "AlignX": 0,
+      "AlignY": 0,
+      "AlignRect": false,
+      "Text": "SCR Decompiling Dragon\r\n\r\nChangeState(...) -> Link to StateName\r\nDChange(...) -> Link to DMsg.Num\r\nDAdd(...) -> Link to AMsg.Num",
+      "Color": 16777215,
+      "Font": "Segoe UI",
+      "FontSize": 10,
+      "fsBold": true,
+      "fsItalic": false,
+      "fsUnderline": false
+    }
+  ]
+}

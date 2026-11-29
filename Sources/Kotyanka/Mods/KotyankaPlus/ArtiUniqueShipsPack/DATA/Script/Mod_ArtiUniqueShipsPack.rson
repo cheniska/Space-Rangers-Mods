@@ -1,0 +1,5190 @@
+{
+  "FileID": 573785173,
+  "FileVersion": 8,
+  "ViewPos.x": -351,
+  "ViewPos.y": -408,
+  "ScriptName": "Mod_ArtiUniqueShipsPack",
+  "ScriptFileOut": "DATA\\Script\\Mod_ArtiUniqueShipsPack.scr",
+  "ScriptTextOut": "DATA\\Script\\Mod_ArtiUniqueShipsPack.txt",
+  "LangDatIn": "CFG\\Rus\\Lang.txt",
+  "LangDatOut": "CFG\\Rus\\Lang.dat",
+  "MainDatIn": "CFG\\Main.txt",
+  "MainDatOut": "CFG\\Main.dat",
+  "CacheDatIn": "CFG\\CacheData.txt",
+  "CacheDatOut": "CFG\\CacheData.dat",
+  "ExportLangTxt": true,
+  "ExportLangDat": true,
+  "Visual.Objects": [
+    {
+      "DialogAnswers": [
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 24,
+          "#": 27,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 25,
+          "#": 28,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 26,
+          "#": 29,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "2"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 31,
+          "#": 32,
+          "Msg": "",
+          "AMsg.Num": "3"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 41,
+          "#": 42,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "4"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 40,
+          "#": 43,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "5"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 47,
+          "#": 45,
+          "Msg": "",
+          "AMsg.Num": "6"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 61,
+          "#": 63,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "7"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 62,
+          "#": 64,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "8"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 67,
+          "#": 68,
+          "Msg": "",
+          "AMsg.Num": "9"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 70,
+          "#": 71,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "10"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 85,
+          "#": 87,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "11"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 86,
+          "#": 88,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "12"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 84,
+          "#": 89,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "13"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 93,
+          "#": 92,
+          "Msg": "",
+          "AMsg.Num": "14"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 105,
+          "#": 109,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "15"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 106,
+          "#": 110,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "16"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 107,
+          "#": 111,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "17"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 114,
+          "#": 115,
+          "Msg": "",
+          "AMsg.Num": "18"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 123,
+          "#": 124,
+          "Msg": "",
+          "AMsg.Num": "19"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 40,
+          "Parent": 119,
+          "#": 125,
+          "Msg": "<tstr1>",
+          "AMsg.Num": "20"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 132,
+          "#": 134,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "25"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 131,
+          "#": 135,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "26"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 133,
+          "#": 136,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "27"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 139,
+          "#": 141,
+          "Msg": "",
+          "AMsg.Num": "28"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 148,
+          "#": 151,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "37"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 149,
+          "#": 152,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "38"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 150,
+          "#": 153,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "39"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 156,
+          "#": 158,
+          "Msg": "",
+          "AMsg.Num": "40"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 162,
+          "#": 169,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "41"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 163,
+          "#": 170,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "42"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 164,
+          "#": 171,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "43"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 165,
+          "#": 172,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "44"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 166,
+          "#": 173,
+          "Msg": "<tstr4>",
+          "AMsg.Num": "45"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 167,
+          "#": 174,
+          "Msg": "<tstr4>",
+          "AMsg.Num": "46"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 168,
+          "#": 175,
+          "Msg": "<tstr5>",
+          "AMsg.Num": "47"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 80,
+          "Pos.y": 0,
+          "Parent": 181,
+          "#": 182,
+          "Msg": "",
+          "AMsg.Num": "48"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 196,
+          "#": 197,
+          "Msg": "",
+          "AMsg.Num": "49"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 50,
+          "Parent": 191,
+          "#": 199,
+          "Msg": "<tstr1>",
+          "AMsg.Num": "50"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 210,
+          "#": 213,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "51"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "block",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 211,
+          "#": 214,
+          "Msg": "<tstr2>",
+          "AMsg.Num": "52"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 212,
+          "#": 215,
+          "Msg": "<tstr3>",
+          "AMsg.Num": "53"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "exit",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 218,
+          "#": 219,
+          "Msg": "",
+          "AMsg.Num": "54"
+        }
+      ],
+      "DialogMessages": [
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 22,
+          "#": 23,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 30,
+          "#": 31,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 48,
+          "#": 33,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "2"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 38,
+          "#": 39,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "3"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 49,
+          "#": 44,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "4"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 46,
+          "#": 47,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "5"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 59,
+          "#": 60,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "6"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 72,
+          "#": 66,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "7"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 65,
+          "#": 67,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "8"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 82,
+          "#": 83,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "9"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 90,
+          "#": 91,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "10"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 94,
+          "#": 93,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "11"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 103,
+          "#": 104,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "12"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 112,
+          "#": 114,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "13"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 113,
+          "#": 116,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "14"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 117,
+          "#": 118,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "15"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 122,
+          "#": 123,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "16"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 126,
+          "#": 127,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "17"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 129,
+          "#": 130,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "21"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 137,
+          "#": 139,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "22"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 138,
+          "#": 140,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "23"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 146,
+          "#": 147,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "30"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 154,
+          "#": 156,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "31"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 155,
+          "#": 157,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "32"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 160,
+          "#": 161,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "33"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 179,
+          "#": 180,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "34"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 176,
+          "#": 181,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "35"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 189,
+          "#": 190,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "36"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 195,
+          "#": 196,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "37"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 40,
+          "Parent": 199,
+          "#": 203,
+          "Msg": "<tstr2>",
+          "DMsg.Num": "38"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 208,
+          "#": 209,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "39"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 216,
+          "#": 218,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "40"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 217,
+          "#": 220,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "41"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 219,
+          "#": 224,
+          "Msg": "",
+          "DMsg.Num": "48"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 141,
+          "#": 227,
+          "Msg": "",
+          "DMsg.Num": "51"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 158,
+          "#": 230,
+          "Msg": "",
+          "DMsg.Num": "52"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 115,
+          "#": 233,
+          "Msg": "",
+          "DMsg.Num": "54"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 32,
+          "#": 236,
+          "Msg": "",
+          "DMsg.Num": "55"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 68,
+          "#": 239,
+          "Msg": "",
+          "DMsg.Num": "56"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 0,
+          "Parent": 92,
+          "#": 242,
+          "Msg": "",
+          "DMsg.Num": "57"
+        }
+      ],
+      "Dialogs": [
+        {
+          "Type": "TDialog",
+          "Name": "ArtimisBuyDialog",
+          "Pos.x": -50,
+          "Pos.y": -240,
+          "Parent": -1,
+          "#": 21
+        },
+        {
+          "Type": "TDialog",
+          "Name": "UnknownSphereFoundDialog",
+          "Pos.x": 70,
+          "Pos.y": -240,
+          "Parent": -1,
+          "#": 37
+        },
+        {
+          "Type": "TDialog",
+          "Name": "TornadoBuyDialog",
+          "Pos.x": -50,
+          "Pos.y": -80,
+          "Parent": -1,
+          "#": 58
+        },
+        {
+          "Type": "TDialog",
+          "Name": "FriendBuyDialog",
+          "Pos.x": 80,
+          "Pos.y": -80,
+          "Parent": -1,
+          "#": 81
+        },
+        {
+          "Type": "TDialog",
+          "Name": "BulwarkBuyDialog",
+          "Pos.x": 250,
+          "Pos.y": -240,
+          "Parent": -1,
+          "#": 102
+        },
+        {
+          "Type": "TDialog",
+          "Name": "BulwarkModsDialog",
+          "Pos.x": 0,
+          "Pos.y": 160,
+          "Parent": 102,
+          "#": 108
+        },
+        {
+          "Type": "TDialog",
+          "Name": "BulwarkModsBuyDialog",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 120,
+          "#": 121
+        },
+        {
+          "Type": "TDialog",
+          "Name": "FistOfBroggBuyDialog",
+          "Pos.x": 530,
+          "Pos.y": -240,
+          "Parent": -1,
+          "#": 128
+        },
+        {
+          "Type": "TDialog",
+          "Name": "ZionBuyDialog",
+          "Pos.x": 100,
+          "Pos.y": 0,
+          "Parent": 188,
+          "#": 145
+        },
+        {
+          "Type": "TDialog",
+          "Name": "ZionModsBuyDialog",
+          "Pos.x": 0,
+          "Pos.y": 160,
+          "Parent": 145,
+          "#": 159
+        },
+        {
+          "Type": "TDialog",
+          "Name": "ZionUnlockDialog",
+          "Pos.x": 430,
+          "Pos.y": -80,
+          "Parent": -1,
+          "#": 188
+        },
+        {
+          "Type": "TDialog",
+          "Name": "ZionUnlockDoneDialog",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 192,
+          "#": 193
+        },
+        {
+          "Type": "TDialog",
+          "Name": "AscalonBuyDialog",
+          "Pos.x": 810,
+          "Pos.y": -240,
+          "Parent": -1,
+          "#": 207
+        },
+        {
+          "Type": "TDialog",
+          "Name": "AscalonGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 223,
+          "#": 222
+        },
+        {
+          "Type": "TDialog",
+          "Name": "FistOfBroggGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 226,
+          "#": 225
+        },
+        {
+          "Type": "TDialog",
+          "Name": "ZionGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 229,
+          "#": 228
+        },
+        {
+          "Type": "TDialog",
+          "Name": "BulwarkGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 232,
+          "#": 231
+        },
+        {
+          "Type": "TDialog",
+          "Name": "ArtimisGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 235,
+          "#": 234
+        },
+        {
+          "Type": "TDialog",
+          "Name": "TornadoGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 238,
+          "#": 237
+        },
+        {
+          "Type": "TDialog",
+          "Name": "FriendGetDialog",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 241,
+          "#": 240
+        }
+      ],
+      "Groups": [
+        {
+          "Type": "TGroup",
+          "Name": "PlayerGroup",
+          "Pos.x": 60,
+          "Pos.y": 200,
+          "Parent": -1,
+          "#": 3,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 1,
+          "CntShipMax": 1,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": true,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "DistSearch": 10000,
+          "Dialog": -1,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        },
+        {
+          "Type": "TGroup",
+          "Name": "TempPirateGroup",
+          "Pos.x": -60,
+          "Pos.y": 200,
+          "Parent": -1,
+          "#": 96,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 0,
+          "CntShipMax": 0,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": false,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "DistSearch": 10000,
+          "Dialog": -1,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        }
+      ],
+      "Items": [
+        {
+          "Type": "TItem",
+          "Name": "RailgunWeapon",
+          "Pos.x": 60,
+          "Pos.y": 310,
+          "Parent": -1,
+          "#": 8,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "ArtimisHull",
+          "Pos.x": 60,
+          "Pos.y": 270,
+          "Parent": -1,
+          "#": 9,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "UnknownSphere",
+          "Pos.x": 60,
+          "Pos.y": 290,
+          "Parent": -1,
+          "#": 20,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "TornadoHull",
+          "Pos.x": 200,
+          "Pos.y": 310,
+          "Parent": -1,
+          "#": 55,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "FriendHull",
+          "Pos.x": 380,
+          "Pos.y": 310,
+          "Parent": -1,
+          "#": 76,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "BulwarkHull",
+          "Pos.x": 530,
+          "Pos.y": 310,
+          "Parent": -1,
+          "#": 101,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "FistOfBroggHull",
+          "Pos.x": 380,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 142,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "ZionHull",
+          "Pos.x": 530,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 183,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        },
+        {
+          "Type": "TItem",
+          "Name": "AscalonHull",
+          "Pos.x": 830,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 204,
+          "Class": 5,
+          "Item.Type": 0,
+          "Size": 10,
+          "Level": 1,
+          "Radius": 150,
+          "Owner": 6,
+          "Useless": ""
+        }
+      ],
+      "Operations": [
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 140,
+          "Pos.y": 140,
+          "Parent": -1,
+          "#": 5,
+          "Code.Type": "Global",
+          "Code": [
+            "if(",
+            "    !IsScriptActive('Mod_ExpPilotBridge') ||",
+            "    !IsScriptActive('Mod_ExpArts') ||",
+            "    !IsScriptActive('Mod_ExpAcryn') ||",
+            "    !IsScriptActive('Mod_ExpTC') ||",
+            "    !IsScriptActive('Mod_ExpScienceRanks') ||",
+            "    !IsScriptActive('Mod_EvoSB')",
+            ") exit;",
+            "if(CurrentMods('KotyankaPlus\\ArtiUniqueShipsPack') && (!IsScriptActive('Mod_EvoArmada') || !IsScriptActive('Mod_EvoDreadnought'))) exit;",
+            "",
+            "GRun();"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 200,
+          "Pos.y": 140,
+          "Parent": -1,
+          "#": 11,
+          "Code.Type": "Turn",
+          "Code": [
+            "//Значения переменной ArtimisEventStatus:",
+            "//-3 - событие завершилось уничтожением сферы, получением корпуса, либо уничтожением ТЦ, на котором изучали сферу;",
+            "//-2 - стартовое значение переменной, скрипт запущен, но условия для закапывания сферы ещё не выполнены;",
+            "//-1 - игрок засел на какой-то планете, ждём пока взлетит;",
+            "//(5 или выше ГТУ, научное звание не ниже кандидата наук и 30 полностью исследованных незаселёнок, также необходимо находиться на расстоянии не ближе 50 парсек от родной системы)",
+            "// 0 - сфера была закопана и ждёт игрока на планете, либо уже раскопана игроком и должна быть доставлена в ТЦ;",
+            "// 1+ - сфера сдана на ЦР и начата постройка корпуса, значение переменной превращается в таймер (CurTurn() + N) вплоть до завершения постройки;",
+            "if(ArtimisEventStatus == -2 || ArtimisEventStatus == -1)",
+            "{",
+            "    if(ArtimisEventStatus == -2)",
+            "    {",
+            "        if(GalaxyTechLevel() >= 5)",
+            "        {",
+            "            if(holes > 99) {",
+            "                cur_planet = GetShipPlanet(Player());",
+            "                if(cur_planet)",
+            "                {",
+            "                    //Ставим маркер о посещении планеты игроком, чтобы не перепроверять её по 100500 раз, пока игрок сидит и скипает ходы",
+            "                    ArtimisEventStatus = -1;",
+            "    ",
+            "                    //Если игрок сел именно на незаселёнку",
+            "                    if(PlanetOwner(cur_planet) == 6)",
+            "                    {",
+            "                        //Научное звание не ниже кандидата наук",
+            "                        if(PlayerScienceRank['CurrentRank'] >= 5)",
+            "                        {",
+            "                            //Полностью исследовано не менее 30 незаселёнок",
+            "                            if(GetValueFromScript('Mod_EvoSB', 'UninhabitedPlanetsExplored') >= 20)",
+            "                            {",
+            "                                //Если расстояние до родной системы составляет не менее 50 парсек",
+            "                                if(sqrt(Dist2Star(PlanetToStar(cur_planet), PlanetToStar(GetShipHomePlanet(Player())))) >= 50)",
+            "                                {",
+            "                                    //Проверяем, полностью ли исследована незаселённая планета (должна быть не полностью)",
+            "                                    if(PlanetTerrain(cur_planet, 0) != PlanetTerrainExplored(cur_planet, 0) || PlanetTerrain(cur_planet, 1) != PlanetTerrainExplored(cur_planet, 1) || PlanetTerrain(cur_planet, 2) != PlanetTerrainExplored(cur_planet, 2))",
+            "                                    {",
+            "                                        //С некоторым шансом прячем сферу на планете",
+            "                                        if(Rnd(1, 100) <= 75)",
+            "                                        {",
+            "                                            cur_item = CreateQuestItem('ArtiUniqueShipsPack_UnknownSphere', 6);",
+            "                                            CanSellItem(cur_item, 1);",
+            "                                            AddItemToPlanet(cur_planet, cur_item);",
+            "                                            //Заносим сферу в скрипт",
+            "                                            LinkItemToScript(cur_item, UnknownSphere);",
+            "                                            //И вешаем на неё акткод, который завершит квест в случае уничтожения (в том числе и продажи) сферы",
+            "                                            ItemOnActCode(cur_item, 'if(ScriptItemActionType(t_OnItemDestroy)) ArtimisEventStatus = -3;');",
+            "    ",
+            "                                            //Обновляем статус квеста по поиску корпуса",
+            "                                            ArtimisEventStatus = 0;",
+            "                                        }",
+            "                                    }",
+            "                                }",
+            "                            }",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "        }",
+            "    }",
+            "    else if(ShipInNormalSpace(Player())) ArtimisEventStatus = -2;",
+            "}",
+            "//Завершаем квест если ТЦ, на который игрок стал сферу, был уничтожен",
+            "else if(ArtimisEventStatus > 0)",
+            "{",
+            "    cur_ruin = IdToShip(ArtimisStationId);",
+            "    if(!cur_ruin) ArtimisEventStatus = -2;",
+            "    else if(ArtimisEventStatus == CurTurn()) NewsAdd(Format(CT('Script.Mod_ArtiUniqueShipsPack.ArtimisHullReadyEther'), '<Base' + '>', ShipName(cur_ruin), '<Star' + '>', Name(ShipStar(cur_ruin))));",
+            "}",
+            "",
+            "//Перебираем все последние галактические эвенты, ловим события уничтожения дредноутов игроком",
+            "for(i = GalaxyEvents() - 1; i >= 0; i = i - 1)",
+            "{",
+            "    if(GalaxyEventDate(i) < CurTurn()) break;",
+            "",
+            "    tstr1 = GalaxyEventType(i);",
+            "    if(tstr1 == 'RuinsCreated')",
+            "    {",
+            "        tint1 = GalaxyEventData(i, 0);",
+            "        if(tint1 == t_PB)",
+            "        {",
+            "            if(GalaxyEventsTextData(i, 1) == '') TotalPBCount = TotalPBCount + 1;",
+            "        }",
+            "        else if(tint1 == t_CB)",
+            "        {",
+            "            if(GalaxyEventsTextData(i, 1) == '') TotalCBCount = TotalCBCount + 1;",
+            "        }",
+            "    }",
+            "    else if(tstr1 == 'RuinsDestroyed')",
+            "    {",
+            "        tint1 = GalaxyEventData(i, 0);",
+            "        if(tint1 == t_PB)",
+            "        {",
+            "            if(GalaxyEventsTextData(i, 1) == '') TotalPBCount = max(TotalPBCount - 1, 0);",
+            "        }",
+            "        else if(tint1 == t_CB)",
+            "        {",
+            "            if(GalaxyEventsTextData(i, 1) == '') TotalCBCount = max(TotalCBCount - 1, 0);",
+            "        }",
+            "    }",
+            "}",
+            "",
+            "//Отметка, что игрок первый раз попал в список рейнджеров как \"Отличившийся воин\"",
+            "if(!EminentWarrior)",
+            "{",
+            "    if(RangerStatus(Player(), 'EminentWarrior')) EminentWarrior = 1;",
+            "}",
+            "",
+            "//Считаем число дней подряд, когда торговый рейтинг игрока выше или равен 90",
+            "if(!AscalonWasBought)",
+            "{",
+            "    if(ShipStatus(Player(), 0) >= CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.TradeRatingToHold'))",
+            "    {",
+            "        AscalonDaysOfHighTrade = AscalonDaysOfHighTrade + 1;",
+            "    }",
+            "    else AscalonDaysOfHighTrade = 0;",
+            "}",
+            "",
+            "//Считаем дырки",
+            "        if(ShipInHole(Player()))",
+            "        {",
+            "            //Скипаем ЧД, которые проходятся без боя, но только не клисанские",
+            "            cur_hole = ShipOrderObj(Player());",
+            "            tstr1 = HoleMap(ShipOrderObj(Player()));",
+            "            if(tstr1 != 'SkipAB' || HoleStar1(cur_hole) == PlanetToStar(PlanetPirateClan()) || HoleStar2(cur_hole) == PlanetToStar(PlanetPirateClan()))",
+            "            {",
+            "                //Если игрок ещё не получил очко за посещение данной ЧД",
+            "                if(!add_complete)",
+            "                {",
+            "                    add_complete = 1;",
+            "                }",
+            "            }",
+            "            //Костыль, т.к. маркер 'SkipAB' после первого хода в ЧД сбрасывается на 'NoEntry'",
+            "            else add_complete = 1;",
+            "        }",
+            "",
+            "//Игрок вылетел из ЧД, сбрасывается маркер добавления очка за посещение",
+            "if(add_complete)",
+            "{",
+            "    if(ShipInNormalSpace(Player())) {",
+            "        add_complete = 0;",
+            "        holes = holes + 1;",
+            "    }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 140,
+          "Parent": -1,
+          "#": 17,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "cur_ruin = GetShipRuins(Player());",
+            "if(cur_ruin)",
+            "{",
+            "    tstr1 = Format(ShipType(cur_ruin), '_licensed', '', '');",
+            "    //Если игрок находится в технологическом центре",
+            "    if(tstr1 == 'WB')",
+            "    {",
+            "        if(!PlayerBridge())",
+            "        {",
+            "            //Если игрок ещё не покупал этот корпус",
+            "            if(!FistOfBroggWasBought)",
+            "            {",
+            "                if(ShipPilotRace(cur_ruin) == Maloc && ShipPilotRace(Player()) == Maloc && !ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    //Военное звание не ниже капитана",
+            "                    if(ShipRank(Player()) >= 3)",
+            "                    {",
+            "                        //Игрок уничтожил не менее 100 доминаторов",
+            "                        if(ShipStatistic(Player(), 2) >= 100)",
+            "                        {",
+            "                            //Если у игрока есть хоть один \"Калкитовый наконечник\", \"Убойный удар\" или \"Табель воина\"",
+            "                            if(CountRewardByNom(Player(), 1) || CountRewardByNom(Player(), 2) || CountRewardByNom(Player(), 3))",
+            "                            {",
+            "                                tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.BuyOffer');",
+            "                                tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.BuyStart');",
+            "                                AddDialogInject('FistOfBroggBuyDialog', tstr1, tstr2, 2);",
+            "                            }",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "        }",
+            "    }",
+            "    else if(tstr1 == 'TC')",
+            "    {",
+            "        if(ArtimisEventStatus >= 0)",
+            "        {",
+            "            //Если событие на поиск сферы и получение корпуса \"Артимида\" ещё не было завершено ни одним из способов",
+            "            if(!ArtimisEventStatus)",
+            "            {",
+            "                tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.SphereFoundStart');",
+            "                if(ItemIn(UnknownSphere, Player())) AddDialogInject('UnknownSphereFoundDialog', '', tstr1, 1);",
+            "            }",
+            "            else if(ArtimisEventStatus <= CurTurn() && Id(cur_ruin) == ArtimisStationId)",
+            "            {",
+            "                tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.ArtimisBuyStart');",
+            "                AddDialogInject('ArtimisBuyDialog', '', tstr1, 2);",
+            "            }",
+            "        }",
+            "",
+            "        //Если игрок ещё не изучил корпус \"Зион\" (надо сдавать на ТЦ пушки)",
+            "        if(!ZionWasBought)",
+            "        {",
+            "            if(GalaxyTechLevel() >= 6)",
+            "            {",
+            "                //Только для пеленгов",
+            "                if(ShipPilotRace(Player()) == Peleng && !ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    //Звание не ниже истребителя",
+            "                    if(ShipRank(Player()) >= 4)",
+            "                    {",
+            "                        //Игрок уничтожил не менее 150 доминаторов и 50 пиратов",
+            "                        if(ShipStatistic(Player(), 2) >= 150 && ShipStatistic(Player(), 1) >= 50)",
+            "                        {",
+            "                            tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.Zion.UnlockOffer');",
+            "                            tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.Zion.PlayerAskUnlock');",
+            "                            AddDialogInject('ZionUnlockDialog', tstr1, tstr2, 2);",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "        }",
+            "        //Если игрок ещё не приобрёл \"Зион\"",
+            "        else if(ZionWasBought == 1)",
+            "        {",
+            "            if(GalaxyTechLevel() >= 6)",
+            "            {",
+            "                if(ShipPilotRace(Player()) == Peleng && !ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.Zion.BuyOffer');",
+            "                    tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.Zion.BuyStart');",
+            "                    AddDialogInject('ZionBuyDialog', tstr1, tstr2, 2);",
+            "                }",
+            "            }",
+            "        }",
+            "        //Если игрок уже купил \"Зион\", но ещё не выбрал к нему модификацию",
+            "        else if(ZionWasBought > 0)",
+            "        {",
+            "            if(ShipPilotRace(Player()) == Peleng && !ShipOnSidePirateClan(Player()))",
+            "            {",
+            "                if(ItemIn(ZionHull, Player()))",
+            "                {",
+            "                    tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsOffer');",
+            "                    tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsStart');",
+            "                    AddDialogInject('ZionModsBuyDialog', tstr1, tstr2, 2);",
+            "                }",
+            "            }",
+            "        }",
+            "",
+            "        if(CurrentMods('KotyankaPlus\\ArtiUniqueShipsPack'))",
+            "        {",
+            "            //Если игрок ещё не изучил корпус \"Аскалон\"",
+            "            if(!AscalonWasBought)",
+            "            {",
+            "                if(GalaxyTechLevel() >= 5)",
+            "                {",
+            "                    //Только для пеленгов",
+            "                    if(ShipPilotRace(Player()) == Fei && !ShipOnSidePirateClan(Player()))",
+            "                    {",
+            "                        //Не менее 20 выполненных правительственных заданий",
+            "                        if(PlayerQuestsCompleted() >= 20)",
+            "                        {",
+            "                            //\"Торговец года\"",
+            "                            if(AscalonDaysOfHighTrade >= CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HowMuchToHoldTradeRating'))",
+            "                            {",
+            "                                tint1 = 0;",
+            "                                for(i = 0; i < StorageItems(); i = i + 1)",
+            "                                {",
+            "                                    if(StorageItemLocation(i) != cur_ruin) continue;",
+            "                                    cur_item = StorageItems(i);",
+            "                                    if(ItemType(cur_item) != t_Minerals) continue;",
+            "                                    tint1 = tint1 + ItemSize(cur_item);",
+            "                                }",
+            "",
+            "                                //Не менее 10.000 минералов на складе ТЦ",
+            "                                if(tint1 >= CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.MineralsOnStock'))",
+            "                                {",
+            "                                    tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.BuyOffer');",
+            "                                    tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.BuyStart');",
+            "                                    AddDialogInject('AscalonBuyDialog', tstr1, tstr2, 2);",
+            "                                }",
+            "                            }",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "        }",
+            "    }",
+            "    //Если игрок находится на научке",
+            "    else if(tstr1 == 'SB')",
+            "    {",
+            "        if(FindPlanet(ShipStar(Player()),'NotMaloc,NotFei,NotGaal,NotPeleng,NotKling,NotPirateClan,NotNone'))",
+            "        {",
+            "            //Если игрок ещё не покупал корпус \"Торнадо\"",
+            "            if(!TornadoWasBought)",
+            "            {",
+            "                //Игрок не должен состоять в пиратском клане, иметь звание командора, а также должен уничтожить не менее 5 дредноутов из EvoArmada",
+            "                if(!ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    if(ShipRank(Player()) > 5)",
+            "                    {",
+            "                        //Игрок уничтожил 3 бертора и 3 линкора, либо 3 фрегата",
+            "                        if(GDomBerStat >= 3 && GPirFrigStat >= 3)",
+            "                        {",
+            "                            tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.TornadoBuyOffer');",
+            "                            tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.TornadoBuyStart');",
+            "                            AddDialogInject('TornadoBuyDialog', tstr1, tstr2, 2);",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "        }",
+            "    }",
+            "    //Если игрок находится на доминионе",
+            "    else if(tstr1 == 'CB')",
+            "    {",
+            "        //Если игрок ещё не покупал корпус \"Друг\"",
+            "        if(!FriendWasBought)",
+            "        {",
+            "            if(GalaxyTechLevel() >= 7)",
+            "            {",
+            "                if(ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    //Звание не ниже барона",
+            "                    if(GetShipPirateRank(Player()) >= 7)",
+            "                    {",
+            "                        //Игрок освободил не менее 5 систем",
+            "                        if(ShipStatistic(Player(), 3) >= 5)",
+            "                        {",
+            "                            //Игрок уничтожил не менее 100 доминаторов и 20 военных",
+            "                            if(ShipStatistic(Player(), 2) >= 100 && ShipStatistic(Player(), 5) >= 20)",
+            "                            {",
+            "                                tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.FriendBuyOffer');",
+            "                                tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.FriendBuyStart');",
+            "                                AddDialogInject('FriendBuyDialog', tstr1, tstr2, 2);",
+            "                            }",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "        }",
+            "            //Значения сета в переменной BulwarkWasBought:",
+            "            //BulwarkWasBought == 0 - \"Оплот\" не куплен;",
+            "            //1 - \"Оплот\" куплен;",
+            "            //2 - куплен \"Оплот\" и дополнительный акрин к нему;",
+            "            //4 - куплен \"Оплот\" и первый апгрейд дополнительных выстрелов к нему;",
+            "            //5 - куплен \"Оплот\" и второй апгрейд дополнительных выстрелов к нему (суммируется к сету первого);",
+            "            //Максимальное значение переменной - 15;",
+            "            //Если игрок ещё не покупал корпус \"Оплот\"",
+            "            if(!BulwarkWasBought)",
+            "            {",
+            "                if(ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    //Звание не ниже хана",
+            "                    if(GetShipPirateRank(Player()) >= 6)",
+            "                    {",
+            "                        //Игрок уничтожил не менее 200 доминаторов и освободил не менее 10 систем",
+            "                        if(ShipStatistic(Player(), 2) >= 200 && ShipStatistic(Player(), 3) >= 10)",
+            "                        {",
+            "                            tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkBuyOffer');",
+            "                            tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkBuyStart');",
+            "                            AddDialogInject('BulwarkBuyDialog', tstr1, tstr2, 2);",
+            "                        }",
+            "                    }",
+            "                }",
+            "            }",
+            "            //Если игрок уже купил \"Оплот\", но ещё не скупил все модификации к нему",
+            "            else if(BulwarkWasBought < 15)",
+            "            {",
+            "                if(ShipOnSidePirateClan(Player()))",
+            "                {",
+            "                    //\"Оплот\" должен быть \"одет\" на игрока",
+            "                    if(ItemIn(BulwarkHull, Player()))",
+            "                    {",
+            "                        tstr1 = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkModsOffer');",
+            "                        tstr2 = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkModsStart');",
+            "                        AddDialogInject('BulwarkModsDialog', tstr1, tstr2, 2);",
+            "                    }",
+            "                }",
+            "            }",
+            "    }",
+            "    //Выдача корпусов в штабе в моде ShuMercsHQ",
+            "    else if(tstr1 == 'PlayerMercHQ' || tstr1 == 'PlayerMercHQ_licensed')",
+            "    {",
+            "        //Коалиционные корпуса",
+            "        if((PlayerMBHullsGiveAwaySet & 1))",
+            "        {",
+            "            PlayerMBHullsGiveAwaySet = PlayerMBHullsGiveAwaySet - 1;",
+            "            AddDialogOverride('AscalonGetDialog', 50000000);",
+            "        }",
+            "        if((PlayerMBHullsGiveAwaySet & 2))",
+            "        {",
+            "            PlayerMBHullsGiveAwaySet = PlayerMBHullsGiveAwaySet - 2;",
+            "            AddDialogOverride('ZionGetDialog', 50000000);",
+            "        }",
+            "        if((PlayerMBHullsGiveAwaySet & 4))",
+            "        {",
+            "            PlayerMBHullsGiveAwaySet = PlayerMBHullsGiveAwaySet - 4;",
+            "            AddDialogOverride('FistOfBroggGetDialog', 50000000);",
+            "        }",
+            "        if((PlayerMBHullsGiveAwaySet & 8))",
+            "        {",
+            "            PlayerMBHullsGiveAwaySet = PlayerMBHullsGiveAwaySet - 8;",
+            "            AddDialogOverride('TornadoGetDialog', 50000000);",
+            "        }",
+            "",
+            "        //Пиратские корпуса",
+            "        if((PlayerMBHullsGiveAwaySet & 16))",
+            "        {",
+            "            PlayerMBHullsGiveAwaySet = PlayerMBHullsGiveAwaySet - 16;",
+            "            AddDialogOverride('FriendGetDialog', 50000000);",
+            "        }",
+            "        if((PlayerMBHullsGiveAwaySet & 32))",
+            "        {",
+            "            PlayerMBHullsGiveAwaySet = PlayerMBHullsGiveAwaySet - 32;",
+            "            AddDialogOverride('BulwarkGetDialog', 50000000);",
+            "        }",
+            "    }",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 21,
+          "#": 22,
+          "Code.Type": "Turn",
+          "Code": [
+            "//Определяем цену корпуса \"Артимида\"",
+            "//Размер корпуса берём из Lang",
+            "tint1 = CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullSize');",
+            "tint2 = GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullRace'));",
+            "cur_item = CreateHull(6, tint1, 8, tint2, -1, CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_ArtimisHull');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Artimis.ArtimisBuy'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.ArtimisBuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.ArtimisBuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 27,
+          "#": 30,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, tint1, 8, tint2, -1, CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, ArtimisHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_ArtimisHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_ArtimisHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Создаём и заносим в хранилище ракетомёт, который будет имитировать реилган",
+            "cur_item = CreateEquipment(t_Weapon4, 1, GalaxyTechLevel(), tint2);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_Railgun'), cur_item);",
+            "LinkItemToScript(cur_item, RailgunWeapon);",
+            "PutItemInVault('ArtiUniqueShipsPack_RailgunWeapon', cur_item);",
+            "",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Завершаем событие с поиском сферы и получением корпуса \"Артимида\"",
+            "ArtimisEventStatus = -3;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.ArtimisBuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 37,
+          "#": 38,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.SphereFound');",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.SphereFoundPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.SphereFoundPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 43,
+          "#": 46,
+          "Code.Type": "Turn",
+          "Code": [
+            "//Игрок сдал сферу для постройки и дальнейшей покупки корпуса \"Артимида\"",
+            "//Заводим таймер до завершения постройки корпуса и запоминаем нужный ТЦ",
+            "ArtimisEventStatus = CurTurn() + 63 + round(32 / GalaxyTechLevel());",
+            "ArtimisStationId = Id(cur_ruin);",
+            "",
+            "//Удаляем из трюма сферу",
+            "cur_item = ScriptItemToItem(UnknownSphere);",
+            "//Сперва выводим сферу из скрипта, чтобы не сработало её событие",
+            "ReleaseItemFromScript(UnknownSphere);",
+            "FreeItem(GetItemFromShip(Player(), cur_item));",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.SphereFoundYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 29,
+          "#": 48,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.ArtimisBuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 42,
+          "#": 49,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Artimis.SphereFoundNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 58,
+          "#": 59,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_TornadoHullNormal');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//Запоминаем полученную цену",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Tornado.TornadoBuy'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Tornado.TornadoBuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Tornado.TornadoBuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 63,
+          "#": 65,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, TornadoHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_TornadoHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_TornadoHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "TornadoWasBought = 1;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Tornado.TornadoBuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 64,
+          "#": 72,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Tornado.TornadoBuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 160,
+          "Pos.y": 140,
+          "Parent": -1,
+          "#": 73,
+          "Code.Type": "Init",
+          "Code": [
+            "//Стартовый перебор с запоминанием числа доминионов в Галактике",
+            "for(i = 0; i < GalaxyStars(); i = i + 1)",
+            "{",
+            "    cur_star = GalaxyStar(i);",
+            "    if(StarRuins(cur_star, 'PB')) TotalPBCount = TotalPBCount + 1;",
+            "    if(StarRuins(cur_star, 'CB')) TotalCBCount = TotalCBCount + 1;",
+            "}",
+            "",
+            "function g_SpawnFriendPirate (int summ) {",
+            "    int j;",
+            "",
+            "    dword pirate = BuyWarrior(PlanetPirateClan(), 200 + 50 * summ);",
+            "    if(Rnd(0,2)) ShipSubType(pirate,1);",
+            "    else ShipSubType(pirate,2);",
+            "    for(j = 1; j <= (summ / 2); j = j + 1) ShipRefit(pirate);",
+            "    ShipImproveItems(pirate, max(summ - 4,0));",
+            "",
+            "    result = pirate;",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 81,
+          "#": 82,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_FriendHull');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//Маркер на запрет автоспавна пиратов из корпуса",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_FriendHullPirateSpawnIsOff'));",
+            "//Запоминаем полученную цену",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Friend.FriendBuy'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Friend.FriendBuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Friend.FriendBuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 88,
+          "#": 90,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Friend.FriendBuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 89,
+          "#": 94,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_FriendHullPirateSpawnIsOff'));",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, FriendHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_FriendHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_FriendHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "FriendWasBought = 1;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Friend.FriendBuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": -80,
+          "Pos.y": 230,
+          "Parent": -1,
+          "#": 98,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(GetData() <= CurTurn())",
+            "{",
+            "    ShipSpecialBonuses(CurShip, bonFuel, ShipSpecialBonuses(CurShip, bonFuel) + 10000);",
+            "    ShipOut(CurShip);",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 102,
+          "#": 103,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHull');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//Запоминаем полученную цену",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkBuy'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkBuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkBuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 109,
+          "#": 112,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт",
+            "LinkItemToScript(cur_item, BulwarkHull);",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "BulwarkWasBought = 1;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkBuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 111,
+          "#": 113,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkBuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 108,
+          "#": 117,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuy');",
+            "//Добавляем дополнительную информацию о модулях, если игрок ещё не выбрал себе один",
+            "if(!(BulwarkWasBought & 2))",
+            "{",
+            "    tstr1 = tstr1 + \"<br>\" + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyAcryn');",
+            "    tstr1 = tstr1 + \"<br>\" + \"<br>\" + BonusText(FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHullFearlessMod'));",
+            "    tstr1 = tstr1 + \"<br>\" + \"<br>\" + BonusText(FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHullProtectiveMod'));",
+            "    tstr1 = tstr1 + \"<br>\" + \"<br>\" + BonusText(FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHullAMLMod'));",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 118,
+          "#": 120,
+          "Code.Type": "Turn",
+          "Code": [
+            "//Если игрок ещё не установил дополнительный акрин",
+            "if(!(BulwarkWasBought & 2))",
+            "{",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAcrynsCost'));",
+            "    tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyAcrynInstall'), '<Acryn' + '>', CT('MicroModuls.ArtiUniqueShipsPack_BulwarkHullFearlessMod.AddName'), '<Cost' + '>', cost);",
+            "    tstr2 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyAcrynInstall'), '<Acryn' + '>', CT('MicroModuls.ArtiUniqueShipsPack_BulwarkHullProtectiveMod.AddName'), '<Cost' + '>', cost);",
+            "    tstr3 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyAcrynInstall'), '<Acryn' + '>', CT('MicroModuls.ArtiUniqueShipsPack_BulwarkHullAMLMod.AddName'), '<Cost' + '>', cost);",
+            "",
+            "    if(ShipMoney(Player()) < cost)",
+            "    {",
+            "        AddDialogBlock(tstr1, 1);",
+            "        AddDialogBlock(tstr2, 1);",
+            "        AddDialogBlock(tstr3, 1);",
+            "    }",
+            "",
+            "    InjectAnswer('BulwarkModsBuyDialog', tstr1, 1);",
+            "    InjectAnswer('BulwarkModsBuyDialog', tstr2, 2);",
+            "    InjectAnswer('BulwarkModsBuyDialog', tstr3, 3);",
+            "}",
+            "",
+            "//Если игрок ещё не установил первый апгрейд дополнительных выстрелов",
+            "if(!(BulwarkWasBought & 4))",
+            "{",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsFirstUpgradeCost'));",
+            "    tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.BulwarkModsBuyShotsInstall'), '<Count' + '>', CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsFirstUpgrade'), '<Cost' + '>', cost);",
+            "",
+            "    if(ShipMoney(Player()) < cost) AddDialogBlock(tstr1, 1);",
+            "    InjectAnswer('BulwarkModsBuyDialog', tstr1, 4);",
+            "}",
+            "//Если игрок ещё не установил второй апгрейд дополнительных выстрелов",
+            "else if(!(BulwarkWasBought & 8))",
+            "{",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsSecondUpgradeCost'));",
+            "    tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyShotsInstall'), '<Count' + '>', CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsSecondUpgrade'), '<Cost' + '>', cost);",
+            "",
+            "    if(ShipMoney(Player()) < cost) AddDialogBlock(tstr1, 1);",
+            "    InjectAnswer('BulwarkModsBuyDialog', tstr1, 5);",
+            "}",
+            "",
+            "//Для реплики выхода",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 121,
+          "#": 122,
+          "Code.Type": "Turn",
+          "Code": [
+            "tint1 = GAnswerData;",
+            "cur_item = ShipItems(Player(), 0);",
+            "",
+            "//Устанавливаем модуль \"Бесстрашный\"",
+            "if(tint1 == 1)",
+            "{",
+            "    ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHullFearlessMod'));",
+            "",
+            "    BulwarkWasBought = BulwarkWasBought + 2;",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAcrynsCost'));",
+            "}",
+            "//Устанавливаем модуль \"Защитный\"",
+            "else if(tint1 == 2)",
+            "{",
+            "    ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHullProtectiveMod'));",
+            "",
+            "    BulwarkWasBought = BulwarkWasBought + 2;",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAcrynsCost'));",
+            "}",
+            "//Устанавливаем модуль \"ПРК\"",
+            "else if(tint1 == 3)",
+            "{",
+            "    ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHullAMLMod'));",
+            "    ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_BulwarkHullAMLModActCode'));",
+            "    //Вешаем на игрока инфошку, имитирующую аЭгис",
+            "    ShipAddCustomShipInfo(Player(), 'ArtiUniqueShipsPack_kPDTurretInfos', 'NoShow', 5, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModPDTurretRange'));",
+            "",
+            "    BulwarkWasBought = BulwarkWasBought + 2;",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAcrynsCost'));",
+            "}",
+            "//Устанавливаем первый апгрейд с дополнительными выстрелами",
+            "else if(tint1 == 4)",
+            "{",
+            "    tint2 = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsFirstUpgrade');",
+            "    ShipSpecialBonuses(Player(), bonAttacks, tint2 - 1);",
+            "    if(ShipFindCustomShipInfoByType(Player(), 'EvoArmada_CapitalShipInfos') == -1) ShipAddCustomShipInfo(Player(), 'EvoArmada_CapitalShipInfos', 'NoShow', tint2 - 1);",
+            "    else ShipCustomShipInfoData(Player(), 'EvoArmada_CapitalShipInfos', 1, tint2 - 1);",
+            "    if(ItemOnActCode(cur_item) == '') ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_BulwarkHullExtraShotsActCode'));",
+            "",
+            "    BulwarkWasBought = BulwarkWasBought + 4;",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsFirstUpgradeCost'));",
+            "}",
+            "//Устанавливаем второй апгрейд с дополнительными выстрелами",
+            "else",
+            "{",
+            "    tint2 = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsSecondUpgrade');",
+            "    ShipSpecialBonuses(Player(), bonAttacks, tint2 - 1);",
+            "    if(ShipFindCustomShipInfoByType(Player(), 'EvoArmada_CapitalShipInfos') == -1) ShipAddCustomShipInfo(Player(), 'EvoArmada_CapitalShipInfos', 'NoShow', tint2 - 1);",
+            "    else ShipCustomShipInfoData(Player(), 'EvoArmada_CapitalShipInfos', 1, tint2 - 1);",
+            "    if(ItemOnActCode(cur_item) == '') ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_BulwarkHullExtraShotsActCode'));",
+            "",
+            "    BulwarkWasBought = BulwarkWasBought + 8;",
+            "    cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.ModAddShotsSecondUpgradeCost'));",
+            "}",
+            "",
+            "ItemCost(cur_item, ItemCost(cur_item) + cost);",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 125,
+          "#": 126,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Bulwark.BulwarkModsBuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 128,
+          "#": 129,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_FistOfBroggHull');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//Запоминаем полученную цену",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.Buy'), '<HullName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_FistOfBroggHull.ShortName'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.BuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.BuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 134,
+          "#": 137,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, FistOfBroggHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_FistOfBroggHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_FistOfBroggHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "FistOfBroggWasBought = 1;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.BuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 136,
+          "#": 138,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.FistOfBrogg.BuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 145,
+          "#": 146,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHull');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//\"Бонус\" с дебаффами, заменяется на другой при установке модификации",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullNoMods'));",
+            "//Запоминаем полученную цену",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.Buy'), '<HullName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_ZionHull.ShortName'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.BuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.BuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 151,
+          "#": 154,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//Добавляем первый базовый спецакрин улучшения (первый улучшением не считается)",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullNoMods'));",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, ZionHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_ZionHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_ZionHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "ZionWasBought = 2;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.BuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 153,
+          "#": 155,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.BuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 159,
+          "#": 160,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = ShipItems(Player(), 0);",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuy');",
+            "tstr1 = tstr1 + \"<br>\" + \"<br>\" + '1) ' + CT('MicroModuls.ArtiUniqueShipsPack_ZionHullMissileMod.DialogText');",
+            "tstr1 = tstr1 + \"<br>\" + \"<br>\" + '2) ' + CT('MicroModuls.ArtiUniqueShipsPack_ZionHullAntimaterialMod.DialogText');",
+            "tstr1 = tstr1 + \"<br>\" + \"<br>\" + '3) ' + CT('MicroModuls.ArtiUniqueShipsPack_ZionHullUnifiedMod.DialogText');",
+            "",
+            "tint1 = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.MissileModCost');",
+            "tint2 = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.AntimaterialModCost');",
+            "tint3 = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.UnifiedModCost');",
+            "tstr2 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyPlayerInstall'), '<ModName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_ZionHullMissileMod.AnswerModName'), '<Cost' + '>', tint1);",
+            "tstr3 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyPlayerInstall'), '<ModName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_ZionHullAntimaterialMod.AnswerModName'), '<Cost' + '>', tint2);",
+            "tstr4 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyPlayerInstall'), '<ModName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_ZionHullUnifiedMod.AnswerModName'), '<Cost' + '>', tint3);",
+            "tstr5 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 169,
+          "#": 176,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyYes');",
+            "ItemExtraSpecialsDeleteByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullNoMods'));",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullMissileMod'));",
+            "",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.MissileModCost');",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Repair');",
+            "",
+            "ZionWasBought = -1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 171,
+          "#": 177,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyYes');",
+            "ItemExtraSpecialsDeleteByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullNoMods'));",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullAntimaterialMod'));",
+            "",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.AntimaterialModCost');",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Repair');",
+            "",
+            "ZionWasBought = -2;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 173,
+          "#": 178,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyYes');",
+            "ItemExtraSpecialsDeleteByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullNoMods'));",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullUnifiedMod'));",
+            "",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.UnifiedModCost');",
+            "ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "Sound('Sound.Repair');",
+            "",
+            "ZionWasBought = -3;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 175,
+          "#": 179,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.ModsBuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 188,
+          "#": 189,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.Unlock'), '<PirateGunsCount' + '>', ZionPirateGuns, '<DomiksGunsCount' + '>', ZionDomikGuns);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 190,
+          "#": 192,
+          "Code.Type": "Turn",
+          "Code": [
+            "for(i = 0; i < ShipItems(Player()); i = i + 1)",
+            "{",
+            "    cur_item = ShipItems(Player(), i);",
+            "    if(ItemInScript(cur_item)) continue;",
+            "    if(ItemType(cur_item) < t_Weapon1 || ItemType(cur_item) > t_Protoplasm) continue;",
+            "    if((ItemOwner(cur_item) == PirateClan && !ZionPirateGuns) || (ItemOwner(cur_item) == Kling && !ZionDomikGuns)) continue;",
+            "    if(GetEquipmentStats(cur_item, 3) < 1) continue;",
+            "    cost = round(1.5 * ItemCost(cur_item));",
+            "    tstr1 = DeleteTags(ItemFullName(cur_item));",
+            "    tstr1 = Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.PlayerMaterialsGive'), '<GunName' + '>', tstr1, '<Cost' + '>', cost);",
+            "    InjectAnswer('ZionUnlockDoneDialog', tstr1, cur_item);",
+            "}",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.PlayerMaterialsNone');",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Zion.UnlockNone');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 193,
+          "#": 194,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = GAnswerData;",
+            "if(ItemOwner(cur_item) == PirateClan) ZionPirateGuns = max(ZionPirateGuns - 1, 0);",
+            "else ZionDomikGuns = max(ZionDomikGuns - 1, 0);",
+            "cost = round(1.5 * ItemCost(cur_item));",
+            "ShipMoney(Player(), ShipMoney(Player()) + cost);",
+            "Sound('Sound.Sell');",
+            "FreeItem(GetItemFromShip(Player(), cur_item));",
+            "",
+            "if(ZionPirateGuns < 1 && ZionDomikGuns < 1)",
+            "{",
+            "    ZionWasBought = 1;",
+            "    tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.UnlockDone'), '<HullName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_ZionHull.ShortName'));",
+            "}",
+            "else tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Zion.Unlock'), '<PirateGunsCount' + '>', ZionPirateGuns, '<DomiksGunsCount' + '>', ZionDomikGuns);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 207,
+          "#": 208,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullArmor'), 0);",
+            "bonus_num = FindBonusByNameInCfg('ArtiUniqueShipsPack_AscalonHull');",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//Запоминаем полученную цену",
+            "cost = ItemCost(cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "if(CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullCost') != '-1') cost = abs(0 + CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullCost'));",
+            "",
+            "//Удаляем \"расчётный\" корпус во избежание утечки памяти",
+            "FreeItem(cur_item);",
+            "",
+            "tstr1 = '</color>' + Format(CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.Buy'), '<HullName' + '>', CT('MicroModuls.ArtiUniqueShipsPack_AscalonHull.ShortName'), '<Cost' + '>', cost);",
+            "tstr2 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.BuyPlayerYes');",
+            "tstr3 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.BuyPlayerNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 213,
+          "#": 216,
+          "Code.Type": "Turn",
+          "Code": [
+            "//\"Списываем\" со склада минералы",
+            "tint1 = CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.MineralsOnStock');",
+            "for(i = 0; i < StorageItems(); i = i + 1)",
+            "{",
+            "    if(StorageItemLocation(i) != GetShipRuins(Player())) continue;",
+            "    cur_item = StorageItems(i);",
+            "    if(ItemType(cur_item) != t_Minerals) continue;",
+            "",
+            "    if(ItemSize(cur_item) == tint1)",
+            "    {",
+            "        FreeItem(GetItemFromStorage(i));",
+            "        tint1 = 0;",
+            "    }",
+            "    else if(ItemSize(cur_item) > tint1)",
+            "    {",
+            "        ItemSize(cur_item, ItemSize(cur_item) - tint1);",
+            "        tint1 = 0;",
+            "    }",
+            "    else //if(ItemSize(cur_item) < tint1)",
+            "    {",
+            "        tint1 = tint1 - ItemSize(cur_item);",
+            "        FreeItem(GetItemFromStorage(i));",
+            "    }",
+            "",
+            "    if(!tint1) break;",
+            "}",
+            "//Типа отдают \"бесплатно\", только за минералы",
+            "//ShipMoney(Player(), ShipMoney(Player()) - cost);",
+            "",
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(bonus_num, cur_item);",
+            "//На всякий случай выставляем пересозданному корпусу уже подсчитанную ранее цену",
+            "ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, AscalonHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_AscalonHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_AscalonHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "Sound('Sound.Buy');",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "AscalonWasBought = 1;",
+            "",
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.BuyYes');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 215,
+          "#": 217,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ArtiUniqueShipsPack.Ascalon.BuyNo');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 224,
+          "#": 223,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_AscalonHull'), cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.AscalonParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, AscalonHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_AscalonHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_AscalonHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно получить не выйдет",
+            "AscalonWasBought = 1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 227,
+          "#": 226,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_FistOfBroggHull'), cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.FistOfBroggParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, FistOfBroggHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_FistOfBroggHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_FistOfBroggHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "FistOfBroggWasBought = 1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 230,
+          "#": 229,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHull'), cur_item);",
+            "//Добавляем первый базовый спецакрин улучшения (первый улучшением не считается)",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_ZionHullNoMods'));",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.ZionParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, ZionHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_ZionHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_ZionHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "ZionWasBought = 2;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 233,
+          "#": 232,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_BulwarkHull'), cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.BulwarkParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт",
+            "LinkItemToScript(cur_item, BulwarkHull);",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "BulwarkWasBought = 1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 236,
+          "#": 235,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, tint1, 8, tint2, -1, CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_ArtimisHull'), cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.ArtimisParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, ArtimisHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_ArtimisHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_ArtimisHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Создаём и заносим в хранилище ракетомёт, который будет имитировать реилган",
+            "cur_item = CreateEquipment(t_Weapon4, 1, GalaxyTechLevel(), tint2);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_Railgun'), cur_item);",
+            "LinkItemToScript(cur_item, RailgunWeapon);",
+            "PutItemInVault('ArtiUniqueShipsPack_RailgunWeapon', cur_item);",
+            "",
+            "//Завершаем событие с поиском сферы и получением корпуса \"Артимида\"",
+            "ArtimisEventStatus = -3;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 239,
+          "#": 238,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_TornadoHullNormal'), cur_item);",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.TornadoParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, TornadoHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_TornadoHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_TornadoHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "TornadoWasBought = 1;"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -20,
+          "Parent": 242,
+          "#": 241,
+          "Code.Type": "Turn",
+          "Code": [
+            "cur_item = CreateHull(6, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullSize'), 8, GetValueFromScript('', CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullRace')), -1, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.PirateClanAssembly'));",
+            "//Выставляем корпусу значение брони из Lang",
+            "SetEquipmentStats(cur_item, CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullArmor'), 0);",
+            "SpecialToEquipment(FindBonusByNameInCfg('ArtiUniqueShipsPack_FriendHull'), cur_item);",
+            "ItemExtraSpecialsAddByType(cur_item, FindBonusByNameInCfg('ArtiUniqueShipsPack_FriendHullPirateSpawnIsOff'));",
+            "//Если в Lang стоимость не задана \"по умолчанию\", то подгружаем её напрямую оттуда",
+            "cost = CT('Script.Mod_ArtiUniqueShipsPack.FriendParamsList.HullCost');",
+            "if(~cost) ItemCost(cur_item, cost);",
+            "//Заносим корпус в скрипт и вешаем на него необходимые обработчики",
+            "LinkItemToScript(cur_item, FriendHull);",
+            "ItemOnActCode(cur_item, GenerateCodeStringFromBlock('ActCodeBlocksList.ArtiUniqueShipsPack_FriendHullActCode'));",
+            "ItemOnUseCode(cur_item, GenerateCodeStringFromBlock('UseCodeBlocksList.ArtiUniqueShipsPack_FriendHullUseCode'));",
+            "CanSellItem(cur_item, 1);",
+            "",
+            "AddItemToStorage(cur_ruin, cur_item);",
+            "",
+            "//Ставим маркер, что данный корпус купить повторно уже не выйдет",
+            "FriendWasBought = 1;"
+          ]
+        }
+      ],
+      "Planets": [
+        {
+          "Type": "TPlanet",
+          "Name": "InitPlanet",
+          "Pos.x": 60,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 2,
+          "Race": 62,
+          "Owner": 62,
+          "Economy": 14,
+          "Goverment": 62,
+          "RangeMin": 0,
+          "RangeMax": 100,
+          "Dialog": -1
+        }
+      ],
+      "Ships": [
+        {
+          "Type": "TStarShip",
+          "Name": "",
+          "Pos.x": 60,
+          "Pos.y": 110,
+          "Parent": -1,
+          "#": 0,
+          "Count": 1,
+          "Owner": 62,
+          "Ship.Type": 126,
+          "Player": true,
+          "SpeedMin": 0,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        }
+      ],
+      "Stars": [
+        {
+          "Type": "TStar",
+          "Name": "InitStar",
+          "Pos.x": 60,
+          "Pos.y": 140,
+          "Parent": -1,
+          "#": 1,
+          "Constellation": 0,
+          "Priority": 0,
+          "NoKling": false,
+          "NoComeKling": false
+        }
+      ],
+      "Statements": [
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 200,
+          "Pos.y": 120,
+          "Parent": -1,
+          "#": 13,
+          "Code.Type": "Turn",
+          "Code": [
+            "!ShipIsTakeoff(Player())"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 23,
+          "#": 24,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 23,
+          "#": 25,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 23,
+          "#": 26,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -10,
+          "Pos.y": 30,
+          "Parent": 39,
+          "#": 40,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 10,
+          "Pos.y": 30,
+          "Parent": 39,
+          "#": 41,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 60,
+          "#": 61,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 60,
+          "#": 62,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 60,
+          "#": 70,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 83,
+          "#": 84,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 83,
+          "#": 85,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 83,
+          "#": 86,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 104,
+          "#": 105,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 104,
+          "#": 106,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 104,
+          "#": 107,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 30,
+          "Pos.y": 0,
+          "Parent": 120,
+          "#": 119,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 130,
+          "#": 131,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 130,
+          "#": 132,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 130,
+          "#": 133,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 147,
+          "#": 148,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 147,
+          "#": 149,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < cost"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 147,
+          "#": 150,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -60,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 162,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= tint1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -40,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 163,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < tint1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 164,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= tint2"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 165,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < tint2"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 166,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) >= tint3"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 40,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 167,
+          "Code.Type": "Turn",
+          "Code": [
+            "ShipMoney(Player()) < tint3"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 60,
+          "Pos.y": 30,
+          "Parent": 161,
+          "#": 168,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 0,
+          "Parent": 192,
+          "#": 191,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 194,
+          "#": 195,
+          "Code.Type": "Turn",
+          "Code": [
+            "!ZionPirateGuns && !ZionDomikGuns"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 0,
+          "Parent": 194,
+          "#": 198,
+          "Code.Type": "Turn",
+          "Code": [
+            "ZionPirateGuns || ZionDomikGuns"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": -70,
+          "Parent": 198,
+          "#": 200,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": -20,
+          "Pos.y": 30,
+          "Parent": 209,
+          "#": 210,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 0,
+          "Pos.y": 30,
+          "Parent": 209,
+          "#": 211,
+          "Code.Type": "Turn",
+          "Code": [
+            "0"
+          ]
+        },
+        {
+          "Type": "Tif",
+          "Name": "",
+          "Pos.x": 20,
+          "Pos.y": 30,
+          "Parent": 209,
+          "#": 212,
+          "Code.Type": "Turn",
+          "Code": [
+            "1"
+          ]
+        }
+      ],
+      "States": [
+        {
+          "Type": "TState",
+          "Name": "PlayerState",
+          "Pos.x": 60,
+          "Pos.y": 230,
+          "Parent": -1,
+          "#": 4,
+          "Move": 0,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 1,
+          "EUnique": "",
+          "EMsg": ""
+        },
+        {
+          "Type": "TState",
+          "Name": "PirateFree",
+          "Pos.x": -60,
+          "Pos.y": 230,
+          "Parent": -1,
+          "#": 97,
+          "Move": 5,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 1,
+          "EUnique": "",
+          "EMsg": ""
+        }
+      ],
+      "Variables": [
+        {
+          "Type": "TVar",
+          "Name": "RailgunTargetSet",
+          "Pos.x": 60,
+          "Pos.y": 370,
+          "Parent": -1,
+          "#": 6,
+          "Var.Type": "Dword",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "RailgunShotReload",
+          "Pos.x": 60,
+          "Pos.y": 390,
+          "Parent": -1,
+          "#": 7,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "cur_item",
+          "Pos.x": 230,
+          "Pos.y": 510,
+          "Parent": -1,
+          "#": 10,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ShieldRecharge",
+          "Pos.x": 60,
+          "Pos.y": 410,
+          "Parent": -1,
+          "#": 12,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "ArtimisEventStatus",
+          "Pos.x": 60,
+          "Pos.y": 330,
+          "Parent": -1,
+          "#": 14,
+          "Var.Type": "Int",
+          "Init": "-2",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "ArtimisStationId",
+          "Pos.x": 60,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 15,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "cost",
+          "Pos.x": 130,
+          "Pos.y": 590,
+          "Parent": -1,
+          "#": 16,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cur_ruin",
+          "Pos.x": 230,
+          "Pos.y": 490,
+          "Parent": -1,
+          "#": 18,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tstr1",
+          "Pos.x": 60,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 19,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tstr2",
+          "Pos.x": 60,
+          "Pos.y": 470,
+          "Parent": -1,
+          "#": 34,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "bonus_num",
+          "Pos.x": 130,
+          "Pos.y": 510,
+          "Parent": -1,
+          "#": 35,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tint1",
+          "Pos.x": 130,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 36,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tstr3",
+          "Pos.x": 60,
+          "Pos.y": 490,
+          "Parent": -1,
+          "#": 50,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cur_planet",
+          "Pos.x": 230,
+          "Pos.y": 470,
+          "Parent": -1,
+          "#": 51,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tint2",
+          "Pos.x": 130,
+          "Pos.y": 550,
+          "Parent": -1,
+          "#": 52,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "i",
+          "Pos.x": 130,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 53,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "TornadoDreadnoughtKills",
+          "Pos.x": 200,
+          "Pos.y": 330,
+          "Parent": -1,
+          "#": 54,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "GTornadoModeSelected",
+          "Pos.x": 200,
+          "Pos.y": 390,
+          "Parent": -1,
+          "#": 56,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "TornadoTeleportActivated",
+          "Pos.x": 200,
+          "Pos.y": 370,
+          "Parent": -1,
+          "#": 57,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "TornadoWasBought",
+          "Pos.x": 200,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 69,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "MissileCloakActivated",
+          "Pos.x": 380,
+          "Pos.y": 410,
+          "Parent": -1,
+          "#": 74,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "j",
+          "Pos.x": 160,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 75,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "PirateSpawnTimer",
+          "Pos.x": 380,
+          "Pos.y": 370,
+          "Parent": -1,
+          "#": 77,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "PirateSpawnIsActive",
+          "Pos.x": 380,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 78,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "cur_star",
+          "Pos.x": 230,
+          "Pos.y": 450,
+          "Parent": -1,
+          "#": 79,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "TotalCBCount",
+          "Pos.x": 130,
+          "Pos.y": 490,
+          "Parent": -1,
+          "#": 80,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "FriendWasBought",
+          "Pos.x": 380,
+          "Pos.y": 330,
+          "Parent": -1,
+          "#": 95,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "PirateSpawnDelay",
+          "Pos.x": 380,
+          "Pos.y": 390,
+          "Parent": -1,
+          "#": 99,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "BulwarkWasBought",
+          "Pos.x": 530,
+          "Pos.y": 330,
+          "Parent": -1,
+          "#": 100,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "FistOfBroggWasBought",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 142,
+          "#": 143,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "EminentWarrior",
+          "Pos.x": 0,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 144,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ZionWasBought",
+          "Pos.x": 0,
+          "Pos.y": 60,
+          "Parent": 183,
+          "#": 184,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "tint3",
+          "Pos.x": 130,
+          "Pos.y": 570,
+          "Parent": -1,
+          "#": 185,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tstr4",
+          "Pos.x": 60,
+          "Pos.y": 510,
+          "Parent": -1,
+          "#": 186,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "tstr5",
+          "Pos.x": 60,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 187,
+          "Var.Type": "Str",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ZionPirateGuns",
+          "Pos.x": 530,
+          "Pos.y": 470,
+          "Parent": -1,
+          "#": 201,
+          "Var.Type": "Int",
+          "Init": "10",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ZionDomikGuns",
+          "Pos.x": 530,
+          "Pos.y": 490,
+          "Parent": -1,
+          "#": 202,
+          "Var.Type": "Int",
+          "Init": "10",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "AscalonMineralsToUnlock",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 221,
+          "#": 205,
+          "Var.Type": "Int",
+          "Init": "10000",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "AscalonWasBought",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 205,
+          "#": 206,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "AscalonDaysOfHighTrade",
+          "Pos.x": 0,
+          "Pos.y": 20,
+          "Parent": 204,
+          "#": 221,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "TotalPBCount",
+          "Pos.x": 130,
+          "Pos.y": 470,
+          "Parent": -1,
+          "#": 243,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "PlayerMBHullsGiveAwaySet",
+          "Pos.x": 140,
+          "Pos.y": 170,
+          "Parent": -1,
+          "#": 244,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": true
+        },
+        {
+          "Type": "TVar",
+          "Name": "add_complete",
+          "Pos.x": 230,
+          "Pos.y": 560,
+          "Parent": -1,
+          "#": 245,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "cur_hole",
+          "Pos.x": 230,
+          "Pos.y": 530,
+          "Parent": -1,
+          "#": 246,
+          "Var.Type": "Dword",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "holes",
+          "Pos.x": 230,
+          "Pos.y": 580,
+          "Parent": -1,
+          "#": 247,
+          "Var.Type": "Int",
+          "Init": "0",
+          "Global": false
+        }
+      ]
+    }
+  ],
+  "Visual.Links": [
+    {
+      "Type": "TGraphLink",
+      "Begin": 3,
+      "End": 4,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 3,
+      "End": 2,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 2,
+      "End": 1,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 0,
+      "End": 1,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 13,
+      "End": 11,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 21,
+      "End": 22,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 22,
+      "End": 23,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 24,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 25,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 23,
+      "End": 26,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 27,
+      "End": 30,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 24,
+      "End": 27,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 25,
+      "End": 28,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 26,
+      "End": 29,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 31,
+      "End": 32,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 30,
+      "End": 31,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 33,
+      "End": 32,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 37,
+      "End": 38,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 38,
+      "End": 39,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 39,
+      "End": 40,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 39,
+      "End": 41,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 41,
+      "End": 42,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 40,
+      "End": 43,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 43,
+      "End": 46,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 46,
+      "End": 47,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 44,
+      "End": 45,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 47,
+      "End": 45,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 29,
+      "End": 48,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 48,
+      "End": 33,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 42,
+      "End": 49,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 49,
+      "End": 44,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 58,
+      "End": 59,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 59,
+      "End": 60,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 60,
+      "End": 61,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 60,
+      "End": 62,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 62,
+      "End": 64,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 61,
+      "End": 63,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 63,
+      "End": 65,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 66,
+      "End": 68,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 65,
+      "End": 67,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 67,
+      "End": 68,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 60,
+      "End": 70,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 70,
+      "End": 71,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 64,
+      "End": 72,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 72,
+      "End": 66,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 81,
+      "End": 82,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 82,
+      "End": 83,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 83,
+      "End": 84,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 83,
+      "End": 85,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 83,
+      "End": 86,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 84,
+      "End": 89,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 85,
+      "End": 87,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 86,
+      "End": 88,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 88,
+      "End": 90,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 89,
+      "End": 94,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 94,
+      "End": 93,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 93,
+      "End": 92,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 91,
+      "End": 92,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 90,
+      "End": 91,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 96,
+      "End": 2,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 96,
+      "End": 97,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 97,
+      "End": 98,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 102,
+      "End": 103,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 103,
+      "End": 104,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 104,
+      "End": 105,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 104,
+      "End": 106,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 104,
+      "End": 107,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 105,
+      "End": 109,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 106,
+      "End": 110,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 107,
+      "End": 111,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 109,
+      "End": 112,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 112,
+      "End": 114,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 111,
+      "End": 113,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 113,
+      "End": 116,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 114,
+      "End": 115,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 116,
+      "End": 115,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 108,
+      "End": 117,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 117,
+      "End": 118,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 118,
+      "End": 120,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 123,
+      "End": 124,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 122,
+      "End": 123,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 121,
+      "End": 122,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 119,
+      "End": 125,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 125,
+      "End": 126,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 126,
+      "End": 127,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 127,
+      "End": 124,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 120,
+      "End": 119,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 128,
+      "End": 129,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 129,
+      "End": 130,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 130,
+      "End": 132,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 130,
+      "End": 131,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 130,
+      "End": 133,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 133,
+      "End": 136,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 131,
+      "End": 135,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 132,
+      "End": 134,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 136,
+      "End": 138,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 134,
+      "End": 137,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 138,
+      "End": 140,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 137,
+      "End": 139,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 139,
+      "End": 141,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 140,
+      "End": 141,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 145,
+      "End": 146,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 146,
+      "End": 147,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 147,
+      "End": 148,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 147,
+      "End": 149,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 147,
+      "End": 150,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 150,
+      "End": 153,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 149,
+      "End": 152,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 148,
+      "End": 151,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 151,
+      "End": 154,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 154,
+      "End": 156,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 153,
+      "End": 155,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 155,
+      "End": 157,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 157,
+      "End": 158,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 156,
+      "End": 158,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 159,
+      "End": 160,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 160,
+      "End": 161,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 162,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 163,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 164,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 165,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 166,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 167,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 161,
+      "End": 168,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 162,
+      "End": 169,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 163,
+      "End": 170,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 164,
+      "End": 171,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 165,
+      "End": 172,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 166,
+      "End": 173,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 167,
+      "End": 174,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 168,
+      "End": 175,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 169,
+      "End": 176,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 176,
+      "End": 181,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 171,
+      "End": 177,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 173,
+      "End": 178,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 175,
+      "End": 179,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 179,
+      "End": 180,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 181,
+      "End": 182,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 180,
+      "End": 182,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 177,
+      "End": 181,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 178,
+      "End": 181,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 188,
+      "End": 189,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 189,
+      "End": 190,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 190,
+      "End": 192,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 192,
+      "End": 191,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 193,
+      "End": 194,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 194,
+      "End": 195,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 195,
+      "End": 196,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 196,
+      "End": 197,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 194,
+      "End": 198,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 198,
+      "End": 200,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 200,
+      "End": 190,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 191,
+      "End": 199,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 199,
+      "End": 203,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 203,
+      "End": 197,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 207,
+      "End": 208,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 208,
+      "End": 209,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 209,
+      "End": 210,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 209,
+      "End": 211,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 209,
+      "End": 212,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 210,
+      "End": 213,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 213,
+      "End": 216,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 216,
+      "End": 218,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 218,
+      "End": 219,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 212,
+      "End": 215,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 215,
+      "End": 217,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 217,
+      "End": 220,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 220,
+      "End": 219,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 211,
+      "End": 214,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 222,
+      "End": 223,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 223,
+      "End": 224,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 224,
+      "End": 219,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 225,
+      "End": 226,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 226,
+      "End": 227,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 227,
+      "End": 141,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 228,
+      "End": 229,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 229,
+      "End": 230,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 230,
+      "End": 158,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 231,
+      "End": 232,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 232,
+      "End": 233,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 233,
+      "End": 115,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 237,
+      "End": 238,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 238,
+      "End": 239,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 239,
+      "End": 68,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 234,
+      "End": 235,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 235,
+      "End": 236,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 236,
+      "End": 32,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 240,
+      "End": 241,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 241,
+      "End": 242,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 242,
+      "End": 92,
+      "Nom": 0,
+      "Arrow": true
+    }
+  ],
+  "BlockPar.EC.Total.Strings": 3,
+  "BlockPar.EC": [
+    {
+      "#": "0",
+      "String": "<0>"
+    },
+    {
+      "#": "2",
+      "String": "<br>"
+    },
+    {
+      "#": "3",
+      "String": ""
+    }
+  ]
+}

@@ -1,0 +1,1566 @@
+MicroModuls ^{	
+	SR1Equipment_DaredevilHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_DaredevilHull
+        Equipments=Hull
+        KindGraph=SRPeople
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Корпус "Смельчак"
+        OnPlanets=1
+        Owner=People
+        Priority=30
+        Size=100
+        Special=1
+        Text=<color=248,252,248>Серия корпусов внешне идентичных кораблям рейнджеров-людей, выполненная на заказ Сети Музеев Клисанской Войны Солнечной Системы. Несмотря на точное повторение дизайна трехсотлетней давности, корабль является в техническом смысле полностью современным. Броня судна дополнена акриновыми элементами, что повышает его стоимость. Известно, что люди любят роскошь, поэтому внутри корабль отделан материалом из красного дерева, также на борту имеется уютное джакузи, где пилот может расслабиться после своих космических приключений. Идеальный выбор для неравнодушного к истории человечества гуманоида.</color>
+        Text=Навык торговли: <bonSkill4> ед.
+		bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill4=1
+    }
+    SR1Equipment_WarriorHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_WarriorHull
+        Equipments=Hull
+        KindGraph=SRMaloc
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Корпус "Воитель"
+        OnPlanets=1
+        Owner=Maloc
+        Priority=30
+        Special=1
+        Text=<color=248,252,248>Выпущенная по приказу генерала Гарндыма линейка акриновых корпусов, точно повторяющих дизайном судна доблестных малоков-рейнджеров, вписавших свои имена в историю освобождения нашего рукава Галактики от клисанов три века назад. Грозный и величественный, внешний вид корабля заставляет каждого воина непроизвольно отдать честь при его виде.</color>
+        Text=Навык точности: <bonSkill1> ед.
+        bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill1=1
+    }
+    SR1Equipment_CunningHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_CunningHull
+        Equipments=Hull
+        KindGraph=SRPeleng
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Корпус "Хитрец"
+        OnPlanets=1
+        Owner=Peleng
+        Priority=30
+        Size=120
+        Special=1
+        Text=<color=248,252,248>В тридцать первом веке пеленгские рейнджерские корабли не только позволяли эффективно вести боевые действия, но и хорошо зарекомендовали себя при перевозке контрабандных товаров. Именно поэтому один из высокопоставленных лякуш заказал для себя корпус с именно таким же дизайном и функционалом, но доработанный, а также с внедрением акриновых технологий. Однако некто из его ближайшего окружения выкрал технологии создания подобных кораблей и пустил их в широкое производство. Теперь каждый может позволить себе такую модель.</color>
+        Text=Навык обаяния: <bonSkill5> ед.
+	    bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill5=1
+    }
+    SR1Equipment_RationalistHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_RationalistHull
+        Equipments=Hull
+        KindGraph=SRFei
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Корпус "Рационалист"
+        OnPlanets=1
+        Owner=Fei
+        Priority=30
+        Special=1
+        Text=<color=248,252,248>Дизайн фэянских рейнджерских кораблей мало изменился со времен клисанской войны, однако это не помешало ученым восстановить модели именно тех лет, но уже с применением акриновых технологий. Они объясняют это тем, что с технической точки зрения старые корпуса еще могут иметь не до конца раскрытый потенциал. После долгих научных диспутов, где уважаемые далани расписывали на голографических досках десятиэтажные формулы, в то время как их оппоненты шлепали себя по лицу, убедить удалось не всех, хотя ценители истории все равно были в восторге. От современных корпусов эти отличаются не только более светлым окрасом, но и внутренним убранством. В остальном же отличия минимальны, включая эффективность и прочность.</color>
+        Text=Навык манёвренности: <bonSkill2> ед.
+		bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill2=1
+    }
+    SR1Equipment_PeacemakerHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_PeacemakerHull
+        Equipments=Hull
+        KindGraph=SRGaal
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Корпус "Миротворец"
+        OnPlanets=1
+        Owner=Gaal
+        Priority=30
+        Special=1
+        Text=<color=248,252,248>Известный иике-баанист Ноо-А'тра в ходе длительных размышлений о судьбе Вселенной, Вечной Гармонии и смысле существования каждой расы пришел к заключению, что композицию космоса должны дополнить корабли подобные тем, что служили гаальцам во времена, когда была разрешена одна из величайших загадок в истории Коалиции - причина агрессии клисанов. Мудрый гаалец проинвестировал восстановление корпусов гаальских рейнджеров той эпохи, но также добавил и условие: в броню судов должны быть внедрены акриновые элементы, как символ Проекции Прошлого в Будущее.</color>
+        Text=Навык техники: <bonSkill3> ед.
+		bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill3=1
+    }
+    SR1Equipment_RemEngine1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine1
+        Equipments=Engine
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=10
+	}
+    SR1Equipment_RemEngine2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine2
+        Equipments=Engine
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=20
+	}
+    SR1Equipment_RemEngine3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine3
+        Equipments=Engine
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=30
+	}
+    SR1Equipment_RemEngine4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine4
+        Equipments=Engine
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=40
+	}
+    SR1Equipment_RemEngine5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine5
+        Equipments=Engine
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=50
+	}
+    SR1Equipment_RemEngine6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine6
+        Equipments=Engine
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=60
+	}
+    SR1Equipment_RemEngine7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine7
+        Equipments=Engine
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=70
+	}
+    SR1Equipment_RemEngine8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный двигатель I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine8
+        Equipments=Engine
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный двигатель VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Современные аналоги космических двигателей, восстановленных по чертежам эпохи противостояния клисанской оккупации. Массовое производство таких образцов было налажено после получения учеными теоретических выкладок, доказывающих, что, будучи подвергнутыми акриновой модернизации, подобные двигатели не будут уступать современным. Дешевизна изготовления поспособствовала экономичной цене, что устраивает многих покупателей.</color>
+        Text=Скорость двигателя: <bonSpeed> ед.
+		bonSpeed=80
+	}
+    SR1Equipment_RemFuelTank1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=90
+        CustomTag=SR1Equipment_RemFuelTank1
+        Equipments=FuelTank
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-10%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=85
+        CustomTag=SR1Equipment_RemFuelTank2
+        Equipments=FuelTank
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-15%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=80
+        CustomTag=SR1Equipment_RemFuelTank3
+        Equipments=FuelTank
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-20%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=75
+        CustomTag=SR1Equipment_RemFuelTank4
+        Equipments=FuelTank
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-25%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=70
+        CustomTag=SR1Equipment_RemFuelTank5
+        Equipments=FuelTank
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-30%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=65
+        CustomTag=SR1Equipment_RemFuelTank6
+        Equipments=FuelTank
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-35%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=60
+        CustomTag=SR1Equipment_RemFuelTank7
+        Equipments=FuelTank
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-40%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный топливный бак I-VIII
+        Cost=100
+		Size=50
+        CustomTag=SR1Equipment_RemFuelTank8
+        Equipments=FuelTank
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный топливный бак VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Исследования в области акриновых технологий позволили ученому сообществу пересмотреть свои взгляды в отношении устаревших принципов изготовления топливных баков, результатом чего стала данная линейка, представляющая модификацию изготовленных во времена Рачехана образцов. Конструкция этих моделей зарекомендовала себя достаточно надежной, а изготовление - недорогим, что делает возвращение старых образцов в производство вполне оправданным. Кроме того, использование акриновых технологий сделало эти емкости для горючего весьма популярными у рейнджеров. Такие топливные баки ничуть не уступают современным аналогам.</color>
+        Text=Снижение веса топливного бака: <clr>-50%<clrEnd>
+	}
+    SR1Equipment_RemDroid1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid1
+        Equipments=Droid
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=2
+	}
+    SR1Equipment_RemDroid2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid2
+        Equipments=Droid
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=4
+	}
+    SR1Equipment_RemDroid3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid3
+        Equipments=Droid
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=6
+	}
+    SR1Equipment_RemDroid4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid4
+        Equipments=Droid
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=8
+	}
+    SR1Equipment_RemDroid5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid5
+        Equipments=Droid
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=10
+	}
+    SR1Equipment_RemDroid6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid6
+        Equipments=Droid
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=12
+	}
+    SR1Equipment_RemDroid7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid7
+        Equipments=Droid
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=14
+	}
+    SR1Equipment_RemDroid8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный дроид I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid8
+        Equipments=Droid
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный дроид VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>Серия акриновых дроидов, изготовленных на основе образцов времен клисанской войны. По сравнению с предшественниками, они работают куда более эффективно благодаря улучшенным элементам конструкции и переработанному искусственному интеллекту, позволяющим этим дроидам стоять наравне с современными моделями.</color>
+        Text=Эффективность дроида: <bonDroid> ед.
+		bonDroid=16
+	}
+    SR1Equipment_RemHook1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook1
+        Equipments=Hook
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=10
+		bonHookRadius=10
+	}
+    SR1Equipment_RemHook2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook2
+        Equipments=Hook
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=15
+		bonHookRadius=15
+	}
+    SR1Equipment_RemHook3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook3
+        Equipments=Hook
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=20
+		bonHookRadius=20
+	}
+    SR1Equipment_RemHook4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook4
+        Equipments=Hook
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=25
+		bonHookRadius=25
+	}
+    SR1Equipment_RemHook5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook5
+        Equipments=Hook
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=30
+		bonHookRadius=30
+	}
+    SR1Equipment_RemHook6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook6
+        Equipments=Hook
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=35
+		bonHookRadius=35
+	}
+    SR1Equipment_RemHook7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook7
+        Equipments=Hook
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=40
+		bonHookRadius=40
+	}
+    SR1Equipment_RemHook8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный захват I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook8
+        Equipments=Hook
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный захват VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Три сотни лет назад захваты были куда более примитивными, чем сейчас: они даже не позволяли притягивать объекты во время движения корабля. Однако ученым удалось вдохнуть в старые модели новую жизнь, изменив большую часть деталей и тем самым значительно повысив мощность раритетных образцов. Внедрение акриновых технологий открыло еще больше возможностей для использования этой техники.</color>
+        Text=Мощность захвата: <bonHook> ед.
+        Text=Дальность захвата: <bonHookRadius> ед.
+		bonHook=50
+		bonHookRadius=50
+	}
+    SR1Equipment_RemDefGenerator1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator1
+        Equipments=DefGenerator
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=1
+	}
+    SR1Equipment_RemDefGenerator2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator2
+        Equipments=DefGenerator
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=2
+	}
+    SR1Equipment_RemDefGenerator3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator3
+        Equipments=DefGenerator
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=3
+	}
+    SR1Equipment_RemDefGenerator4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator4
+        Equipments=DefGenerator
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=4
+	}
+    SR1Equipment_RemDefGenerator5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator5
+        Equipments=DefGenerator
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=5
+	}
+    SR1Equipment_RemDefGenerator6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator6
+        Equipments=DefGenerator
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=6
+	}
+    SR1Equipment_RemDefGenerator7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator7
+        Equipments=DefGenerator
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=7
+	}
+    SR1Equipment_RemDefGenerator8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный генератор защиты I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator8
+        Equipments=DefGenerator
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный генератор защиты VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>Серия генераторов защитного поля, функционирующих по использовавшимся три века назад принципам. Эксперименты с акринированием привели к возвращению устаревшим технологиям конкурентоспособности, вдохнув в раритетные образцы новую жизнь. Весьма ценится гуманоидами, питающими страсть к истории.</color>
+        Text=Генератор поля: <bonDef> ед.
+		bonDef=8
+	}
+    SR1Equipment_RemScaner1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner1
+        Equipments=Scaner
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=1
+	}
+    SR1Equipment_RemScaner2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner2
+        Equipments=Scaner
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=2
+	}
+    SR1Equipment_RemScaner3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner3
+        Equipments=Scaner
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=3
+	}
+    SR1Equipment_RemScaner4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner4
+        Equipments=Scaner
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=4
+	}
+    SR1Equipment_RemScaner5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner5
+        Equipments=Scaner
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=5
+	}
+    SR1Equipment_RemScaner6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner6
+        Equipments=Scaner
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=6
+	}
+    SR1Equipment_RemScaner7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner7
+        Equipments=Scaner
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=7
+	}
+    SR1Equipment_RemScaner8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный сканер I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner8
+        Equipments=Scaner
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный сканер VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>Запущенные в серийное производство аналоги сканеров времен агрессии клисанов. Запросив в музее Гаалдока образцы, инженеры скопировали их конструкцию для экспериментов с наложением акрина. После нескольких лет упорных исследований ученым удалось модифицировать сканерные устройства таким образом, что их мощность повысилась многократно, позволяя этим моделям сканировать космические судна не хуже современных образцов. Экономичный аналог, подойдет малообеспеченным пилотам или ценителям стиля ретро.</color>
+        Text=Мощность сканера: <bonScan> ед.
+		bonScan=8
+	}
+    SR1Equipment_RemRadar1 ^{
+        AcrynLevel=1
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar1
+        Equipments=Radar
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=100
+	}
+    SR1Equipment_RemRadar2 ^{
+        AcrynLevel=2
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar2
+        Equipments=Radar
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=200
+	}
+    SR1Equipment_RemRadar3 ^{
+        AcrynLevel=3
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar3
+        Equipments=Radar
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=300
+	}
+    SR1Equipment_RemRadar4 ^{
+        AcrynLevel=4
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar4
+        Equipments=Radar
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=400
+	}
+    SR1Equipment_RemRadar5 ^{
+        AcrynLevel=5
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar5
+        Equipments=Radar
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=500
+	}
+    SR1Equipment_RemRadar6 ^{
+        AcrynLevel=6
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar6
+        Equipments=Radar
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=600
+	}
+    SR1Equipment_RemRadar7 ^{
+        AcrynLevel=7
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar7
+        Equipments=Radar
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=700
+	}
+    SR1Equipment_RemRadar8 ^{
+        AcrynLevel=8
+        AcrynSerie=Ремастивный радар I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar8
+        Equipments=Radar
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Ремастивный радар VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>Промышленная линейка радаров, разработанных инженерами на основе модификаций прошедших клисанскую войну образцов. Благодаря добавлению в структуру акриновых элементов, достигается высокий радиус охвата, что позволяет этим радарам занять свою нишу на рынке космических технологий.</color>
+        Text=Дальность радара: <bonRadar> ед.
+		bonRadar=800
+	}
+}

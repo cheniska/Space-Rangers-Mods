@@ -1,0 +1,73 @@
+==== Statements ====
+---- #10 Name='' CodeType=Turn Parent=-1
+    !ShipIsTakeoff(Player())
+---- #48 Name='' CodeType=Turn Parent=47
+    ShipMoney(Player()) >= cost
+---- #49 Name='' CodeType=Turn Parent=47
+    1
+---- #56 Name='' CodeType=Turn Parent=47
+    ShipMoney(Player()) < cost
+---- #61 Name='' CodeType=Turn Parent=60
+    tint1 >= cost
+---- #62 Name='' CodeType=Turn Parent=60
+    tint1 < cost
+---- #63 Name='' CodeType=Turn Parent=60
+    1
+---- #76 Name='' CodeType=Turn Parent=75
+    !RuinsAllowModernization(cur_ruin)
+---- #77 Name='' CodeType=Turn Parent=75
+    RuinsAllowModernization(cur_ruin)
+---- #81 Name='' CodeType=Turn Parent=80
+    ShipMoney(Player()) >= cost
+---- #82 Name='' CodeType=Turn Parent=80
+    ShipMoney(Player()) < cost
+---- #83 Name='' CodeType=Turn Parent=80
+    1
+---- #94 Name='' CodeType=Turn Parent=93
+    1
+---- #95 Name='' CodeType=Turn Parent=93
+    0
+---- #96 Name='' CodeType=Turn Parent=93
+    1
+---- #105 Name='' CodeType=Turn Parent=92
+    check2 == -1
+---- #110 Name='' CodeType=Turn Parent=109
+    1
+---- #111 Name='' CodeType=Turn Parent=109
+    check2
+---- #112 Name='' CodeType=Turn Parent=109
+    1
+---- #117 Name='' CodeType=Turn Parent=109
+    !check2
+---- #128 Name='' CodeType=Turn Parent=105
+    1
+---- #129 Name='' CodeType=Turn Parent=92
+    ~check2
+---- #133 Name='' CodeType=Turn Parent=60
+    tint2
+---- #136 Name='' CodeType=Turn Parent=135
+    1
+---- #137 Name='' CodeType=Turn Parent=-1
+    1
+---- #138 Name='' CodeType=Turn Parent=68
+    win_dialog != ''
+---- #139 Name='' CodeType=Turn Parent=68
+    win_dialog == ''
+---- #188 Name='' CodeType=Turn Parent=-1
+    GAnswerData==999
+---- #190 Name='' CodeType=Turn Parent=-1
+    GAnswerData==900
+---- #206 Name='' CodeType=Turn Parent=-1
+    GAnswerData==800
+---- #209 Name='' CodeType=Turn Parent=-1
+    GAnswerData==899
+---- #224 Name='' CodeType=Turn Parent=-1
+    GAnswerData==700
+---- #225 Name='' CodeType=Turn Parent=-1
+    GAnswerData==799
+---- #301 Name='' CodeType=Turn Parent=-1
+    tint3 <= tint2
+---- #302 Name='' CodeType=Turn Parent=-1
+    tint3 > tint2
+---- #309 Name='' CodeType=Turn Parent=-1
+    CurTurn() > 300

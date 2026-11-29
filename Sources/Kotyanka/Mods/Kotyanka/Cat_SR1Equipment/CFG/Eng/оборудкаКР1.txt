@@ -1,0 +1,1566 @@
+MicroModuls ^{	
+	SR1Equipment_DaredevilHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_DaredevilHull
+        Equipments=Hull
+        KindGraph=SRPeople
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Hull "Brave"
+        OnPlanets=1
+        Owner=People
+        Priority=30
+        Size=100
+        Special=1
+        Text=<color=248,252,248>A series of Hulls outwardly identical to human Ranger ships, custom-made by the Klisan War Museum Network of the Solar System. Despite the exact repetition of the design of three hundred years ago, the ship is technically completely modern. The ship's armor is supplemented with acrylic elements, which increases its cost. It is known that people love luxury, so inside the ship is decorated with mahogany material, there is also a cozy Jacuzzi on board, where the pilot can relax after his space adventures. An ideal choice for a humanoid who is not indifferent to the history of mankind.</color>
+        Text=Commerce skill: <bonSkill4>
+		bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill4=1
+    }
+    SR1Equipment_WarriorHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_WarriorHull
+        Equipments=Hull
+        KindGraph=SRMaloc
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Hull "Warrior"
+        OnPlanets=1
+        Owner=Maloc
+        Priority=30
+        Special=1
+        Text=<color=248,252,248>Released by order of General Garndym, a line of akrin Hulls, exactly repeating the design of the vessel of the valiant Malok rangers, who inscribed their names in the history of the liberation of our arm of the Galaxy from klisans three centuries ago. Formidable and majestic, the appearance of the ship makes every warrior involuntarily salute at the sight of it.</color>
+        Text=Attack skill: <bonSkill1>
+        bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill1=1
+    }
+    SR1Equipment_CunningHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_CunningHull
+        Equipments=Hull
+        KindGraph=SRPeleng
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Hull "Trickster"
+        OnPlanets=1
+        Owner=Peleng
+        Priority=30
+        Size=120
+        Special=1
+        Text=<color=248,252,248>In the thirty-first century, the Peleng ranger ships not only allowed for effective combat operations, but also proved themselves well when transporting contraband goods. That is why one of the high-ranking lyakush ordered for himself a Hull with exactly the same design and functionality, but modified, as well as with the introduction of acrylic technologies. However, someone from his inner circle stole the technology to create such ships and put them into widespread production. Now everyone can afford such a model.</color>
+        Text=Charisma skill: <bonSkill5>
+	    bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill5=1
+    }
+    SR1Equipment_RationalistHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_RationalistHull
+        Equipments=Hull
+        KindGraph=SRFei
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Hull "Rationalist"
+        OnPlanets=1
+        Owner=Fei
+        Priority=30
+        Special=1
+        Text=<color=248,252,248>The design of the Feiyan ranger ships has changed little since the Klisan war, but this did not prevent scientists from restoring models of those years, but with the use of akrin technologies. They explain this by the fact that, from a technical point of view, the old Hulls may still have an incomplete potential. After long scientific debates, where respected Dalani painted ten-story formulas on holographic boards, while their opponents slapped themselves in the face, not everyone was convinced, although history connoisseurs were still delighted. From modern Hulls, these differ not only in lighter color, but also in interior decoration. Otherwise, the differences are minimal, including efficiency and durability.</color>
+        Text=Mobility skill: <bonSkill2>
+		bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill2=1
+    }
+    SR1Equipment_PeacemakerHull ^{
+        Cost=120
+        CustomTag=SR1Equipment_PeacemakerHull
+        Equipments=Hull
+        KindGraph=SRGaal
+        LockedAcryn=3
+		RacialRestriction=1
+        Name=Hull "Peacemaker"
+        OnPlanets=1
+        Owner=Gaal
+        Priority=30
+        Special=1
+        Text=<color=248,252,248>The well-known ike-baanist Noo-A'tra, in the course of long reflections on the fate of the Universe, Eternal Harmony and the meaning of the existence of each race, came to the conclusion that the composition of the cosmos should be supplemented by ships like those that served the Gaal at the time when one of the greatest mysteries in the history of the Coalition was solved - the reason for the aggression of the Klisans. The wise Gaal invested in the restoration of the Hulls of the Gaal Rangers of that era, but also added a condition: acrylic elements should be embedded in the armor of ships, as a symbol of the Projection of the Past into the Future.</color>
+        Text=Technology skill: <bonSkill3>
+		bonSlotArt=4
+        bonSlotWeapon=-2
+		bonSkill3=1
+    }
+    SR1Equipment_RemEngine1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine1
+        Equipments=Engine
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=10
+	}
+    SR1Equipment_RemEngine2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine2
+        Equipments=Engine
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=20
+	}
+    SR1Equipment_RemEngine3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine3
+        Equipments=Engine
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=30
+	}
+    SR1Equipment_RemEngine4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine4
+        Equipments=Engine
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=40
+	}
+    SR1Equipment_RemEngine5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine5
+        Equipments=Engine
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=50
+	}
+    SR1Equipment_RemEngine6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine6
+        Equipments=Engine
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=60
+	}
+    SR1Equipment_RemEngine7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine7
+        Equipments=Engine
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=70
+	}
+    SR1Equipment_RemEngine8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive engine I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemEngine8
+        Equipments=Engine
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive engine VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemEngine1
+        SerieLevel2=SR1Equipment_RemEngine2
+        SerieLevel3=SR1Equipment_RemEngine3
+        SerieLevel4=SR1Equipment_RemEngine4
+        SerieLevel5=SR1Equipment_RemEngine5
+        SerieLevel6=SR1Equipment_RemEngine6
+        SerieLevel7=SR1Equipment_RemEngine7
+        SerieLevel8=SR1Equipment_RemEngine8
+        Special=1
+        Text=<color=248,252,248>Modern analogues of space engines restored according to the drawings of the era of opposition to the Klisan occupation. Mass production of such samples was established after scientists received theoretical calculations proving that, having been subjected to akrin modernization, such engines will not be inferior to modern ones. The cheapness of manufacturing has contributed to an economical price, which suits many buyers.</color>
+        Text=Engine speed: <bonSpeed>
+		bonSpeed=80
+	}
+    SR1Equipment_RemFuelTank1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=90
+        CustomTag=SR1Equipment_RemFuelTank1
+        Equipments=FuelTank
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-10%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=85
+        CustomTag=SR1Equipment_RemFuelTank2
+        Equipments=FuelTank
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-15%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=80
+        CustomTag=SR1Equipment_RemFuelTank3
+        Equipments=FuelTank
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-20%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=75
+        CustomTag=SR1Equipment_RemFuelTank4
+        Equipments=FuelTank
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-25%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=70
+        CustomTag=SR1Equipment_RemFuelTank5
+        Equipments=FuelTank
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-30%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=65
+        CustomTag=SR1Equipment_RemFuelTank6
+        Equipments=FuelTank
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-35%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=60
+        CustomTag=SR1Equipment_RemFuelTank7
+        Equipments=FuelTank
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-40%<clrEnd>
+	}
+    SR1Equipment_RemFuelTank8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive fuel tank I-VIII
+        Cost=100
+		Size=50
+        CustomTag=SR1Equipment_RemFuelTank8
+        Equipments=FuelTank
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive fuel tank VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemFuelTank1
+        SerieLevel2=SR1Equipment_RemFuelTank2
+        SerieLevel3=SR1Equipment_RemFuelTank3
+        SerieLevel4=SR1Equipment_RemFuelTank4
+        SerieLevel5=SR1Equipment_RemFuelTank5
+        SerieLevel6=SR1Equipment_RemFuelTank6
+        SerieLevel7=SR1Equipment_RemFuelTank7
+        SerieLevel8=SR1Equipment_RemFuelTank8
+        Special=1
+        Text=<color=248,252,248>Research in the field of acrin technologies allowed the scientific community to reconsider its views on the outdated principles of manufacturing fuel tanks, which resulted in this line, representing a modification of the samples made during the time of Rachehan. The design of these models has proven to be quite reliable, and the manufacture is inexpensive, which makes the return of old samples to production quite justified. In addition, the use of acrin technology has made these fuel tanks very popular with rangers. Such fuel tanks are in no way inferior to modern analogues.</color>
+        Text=Weight: <clr>-50%<clrEnd>
+	}
+    SR1Equipment_RemDroid1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid1
+        Equipments=Droid
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=2
+	}
+    SR1Equipment_RemDroid2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid2
+        Equipments=Droid
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=4
+	}
+    SR1Equipment_RemDroid3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid3
+        Equipments=Droid
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=6
+	}
+    SR1Equipment_RemDroid4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid4
+        Equipments=Droid
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=8
+	}
+    SR1Equipment_RemDroid5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid5
+        Equipments=Droid
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=10
+	}
+    SR1Equipment_RemDroid6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid6
+        Equipments=Droid
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=12
+	}
+    SR1Equipment_RemDroid7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid7
+        Equipments=Droid
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=14
+	}
+    SR1Equipment_RemDroid8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive droid I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDroid8
+        Equipments=Droid
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive droid VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemDroid1
+        SerieLevel2=SR1Equipment_RemDroid2
+        SerieLevel3=SR1Equipment_RemDroid3
+        SerieLevel4=SR1Equipment_RemDroid4
+        SerieLevel5=SR1Equipment_RemDroid5
+        SerieLevel6=SR1Equipment_RemDroid6
+        SerieLevel7=SR1Equipment_RemDroid7
+        SerieLevel8=SR1Equipment_RemDroid8
+        Special=1
+        Text=<color=248,252,248>A series of akrin droids made on the basis of samples from the Klissan War. Compared to their predecessors, they work much more efficiently thanks to improved design elements and redesigned artificial intelligence, allowing these droids to stand on a par with modern models.</color>
+        Text=Droid effectiveness: <bonDroid>
+		bonDroid=16
+	}
+    SR1Equipment_RemHook1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook1
+        Equipments=Hook
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=10
+		bonHookRadius=10
+	}
+    SR1Equipment_RemHook2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook2
+        Equipments=Hook
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=15
+		bonHookRadius=15
+	}
+    SR1Equipment_RemHook3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook3
+        Equipments=Hook
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=20
+		bonHookRadius=20
+	}
+    SR1Equipment_RemHook4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook4
+        Equipments=Hook
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=25
+		bonHookRadius=25
+	}
+    SR1Equipment_RemHook5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook5
+        Equipments=Hook
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=30
+		bonHookRadius=30
+	}
+    SR1Equipment_RemHook6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook6
+        Equipments=Hook
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=35
+		bonHookRadius=35
+	}
+    SR1Equipment_RemHook7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook7
+        Equipments=Hook
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=40
+		bonHookRadius=40
+	}
+    SR1Equipment_RemHook8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive gripper I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemHook8
+        Equipments=Hook
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive gripper VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemHook1
+        SerieLevel2=SR1Equipment_RemHook2
+        SerieLevel3=SR1Equipment_RemHook3
+        SerieLevel4=SR1Equipment_RemHook4
+        SerieLevel5=SR1Equipment_RemHook5
+        SerieLevel6=SR1Equipment_RemHook6
+        SerieLevel7=SR1Equipment_RemHook7
+        SerieLevel8=SR1Equipment_RemHook8
+        Special=1
+        Text=<color=248,252,248>Three hundred years ago, the grapples were much more primitive than they are now: they did not even allow objects to be attracted while the ship was moving. However, scientists managed to breathe new life into the old models by changing most of the details and thereby significantly increasing the power of rare samples. The introduction of acrylic technologies has opened up even more opportunities for using this technique.</color>
+        Text=Gripper power: <bonHook>
+        Text=Gripper range: <bonHookRadius>
+		bonHook=50
+		bonHookRadius=50
+	}
+    SR1Equipment_RemDefGenerator1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator1
+        Equipments=DefGenerator
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=1
+	}
+    SR1Equipment_RemDefGenerator2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator2
+        Equipments=DefGenerator
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=2
+	}
+    SR1Equipment_RemDefGenerator3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator3
+        Equipments=DefGenerator
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=3
+	}
+    SR1Equipment_RemDefGenerator4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator4
+        Equipments=DefGenerator
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=4
+	}
+    SR1Equipment_RemDefGenerator5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator5
+        Equipments=DefGenerator
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=5
+	}
+    SR1Equipment_RemDefGenerator6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator6
+        Equipments=DefGenerator
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=6
+	}
+    SR1Equipment_RemDefGenerator7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator7
+        Equipments=DefGenerator
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=7
+	}
+    SR1Equipment_RemDefGenerator8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive shield generator I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemDefGenerator8
+        Equipments=DefGenerator
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive shield generator VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemDefGenerator1
+        SerieLevel2=SR1Equipment_RemDefGenerator2
+        SerieLevel3=SR1Equipment_RemDefGenerator3
+        SerieLevel4=SR1Equipment_RemDefGenerator4
+        SerieLevel5=SR1Equipment_RemDefGenerator5
+        SerieLevel6=SR1Equipment_RemDefGenerator6
+        SerieLevel7=SR1Equipment_RemDefGenerator7
+        SerieLevel8=SR1Equipment_RemDefGenerator8
+        Special=1
+        Text=<color=248,252,248>A series of shield generators operating according to the principles used three centuries ago. Experiments with akrining have led to the return of outdated technologies to competitiveness, breathing new life into rare samples. Highly appreciated by humanoids who have a passion for history.</color>
+        Text=Power of Shield Generator: <bonDef>%
+		bonDef=8
+	}
+    SR1Equipment_RemScaner1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner1
+        Equipments=Scaner
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=1
+	}
+    SR1Equipment_RemScaner2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner2
+        Equipments=Scaner
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=2
+	}
+    SR1Equipment_RemScaner3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner3
+        Equipments=Scaner
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=3
+	}
+    SR1Equipment_RemScaner4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner4
+        Equipments=Scaner
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=4
+	}
+    SR1Equipment_RemScaner5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner5
+        Equipments=Scaner
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=5
+	}
+    SR1Equipment_RemScaner6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner6
+        Equipments=Scaner
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=6
+	}
+    SR1Equipment_RemScaner7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner7
+        Equipments=Scaner
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=7
+	}
+    SR1Equipment_RemScaner8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive scaner I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemScaner8
+        Equipments=Scaner
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive scaner VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemScaner1
+        SerieLevel2=SR1Equipment_RemScaner2
+        SerieLevel3=SR1Equipment_RemScaner3
+        SerieLevel4=SR1Equipment_RemScaner4
+        SerieLevel5=SR1Equipment_RemScaner5
+        SerieLevel6=SR1Equipment_RemScaner6
+        SerieLevel7=SR1Equipment_RemScaner7
+        SerieLevel8=SR1Equipment_RemScaner8
+        Special=1
+        Text=<color=248,252,248>The analogues of the Klissans aggression scanners launched into mass production. After requesting samples from the Gaaldock Museum, the engineers copied their design for experiments with the application of acrin. After several years of hard research, scientists managed to modify the scanner devices in such a way that their power increased many times, allowing these models to scan spacecraft no worse than modern samples. An economical analogue, suitable for low-income pilots or connoisseurs of retro style.</color>
+        Text=Scanner power: <bonScan>%
+		bonScan=8
+	}
+    SR1Equipment_RemRadar1 ^{
+        AcrynLevel=1
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar1
+        Equipments=Radar
+        KindGraph=SR0
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar I
+        OnPlanets=1
+        Owner=Any
+        Priority=0
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=100
+	}
+    SR1Equipment_RemRadar2 ^{
+        AcrynLevel=2
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar2
+        Equipments=Radar
+        KindGraph=SR1
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar II
+        OnPlanets=1
+        Owner=Any
+        Priority=20
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=200
+	}
+    SR1Equipment_RemRadar3 ^{
+        AcrynLevel=3
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar3
+        Equipments=Radar
+        KindGraph=SR2
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar III
+        OnPlanets=1
+        Owner=Any
+        Priority=30
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=300
+	}
+    SR1Equipment_RemRadar4 ^{
+        AcrynLevel=4
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar4
+        Equipments=Radar
+        KindGraph=SR3
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar IV
+        OnPlanets=1
+        Owner=Any
+        Priority=40
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=400
+	}
+    SR1Equipment_RemRadar5 ^{
+        AcrynLevel=5
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar5
+        Equipments=Radar
+        KindGraph=SR4
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar V
+        OnPlanets=1
+        Owner=Any
+        Priority=60
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=500
+	}
+    SR1Equipment_RemRadar6 ^{
+        AcrynLevel=6
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar6
+        Equipments=Radar
+        KindGraph=SR5
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar VI
+        OnPlanets=1
+        Owner=Any
+        Priority=70
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=600
+	}
+    SR1Equipment_RemRadar7 ^{
+        AcrynLevel=7
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar7
+        Equipments=Radar
+        KindGraph=SR6
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar VII
+        OnPlanets=1
+        Owner=Any
+        Priority=80
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=700
+	}
+    SR1Equipment_RemRadar8 ^{
+        AcrynLevel=8
+        AcrynSerie=Remastive radar I-VIII
+        Cost=100
+        CustomTag=SR1Equipment_RemRadar8
+        Equipments=Radar
+        KindGraph=SR7
+        LevelsCount=8
+        LockedAcryn=3
+        Name=Remastive radar VIII
+        OnPlanets=1
+        Owner=Any
+        Priority=90
+        SerieLevel1=SR1Equipment_RemRadar1
+        SerieLevel2=SR1Equipment_RemRadar2
+        SerieLevel3=SR1Equipment_RemRadar3
+        SerieLevel4=SR1Equipment_RemRadar4
+        SerieLevel5=SR1Equipment_RemRadar5
+        SerieLevel6=SR1Equipment_RemRadar6
+        SerieLevel7=SR1Equipment_RemRadar7
+        SerieLevel8=SR1Equipment_RemRadar8
+        Special=1
+        Text=<color=248,252,248>An industrial line of radars developed by engineers based on modifications of the samples that passed the Klissan war. Thanks to the addition of acrylic elements to the structure, a high coverage radius is achieved, which allows these radars to occupy their niche in the space technology market.</color>
+        Text=Radar range: <bonRadar>
+		bonRadar=800
+	}
+}

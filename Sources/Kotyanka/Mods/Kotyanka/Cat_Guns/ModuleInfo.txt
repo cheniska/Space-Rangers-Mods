@@ -1,0 +1,12 @@
+Name=Cat_Guns
+Author=MLGcat, Lorki
+Dependence=UtilityFunctionsPack
+Section=КОТянка
+Languages=Rus
+Priority=98
+SmallDescription=Новые пушки
+FullDescription=Добавлено несколько новых уникальных пушек
+FullDescription=<clr>Плазменный коливратор<clrEnd> - позволяет концентрировать огонь на одной цели, уничтожая её огнём сразу из трёх стволов
+FullDescription=<clr>Автопушка Палач<clrEnd> - Наш Ответ Доминаторским Вертиксам!
+FullDescription=<clr>СЗО Торнадо<clrEnd> - мощный коалиционный аналог торпедного аппарата
+FullDescription=<clr>БСО<clrEnd> - особо большое орудие для линкоров и станций
