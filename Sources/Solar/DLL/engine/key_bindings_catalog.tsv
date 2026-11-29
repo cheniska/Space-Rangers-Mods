@@ -1,0 +1,174 @@
+# id|category|VK|modifiers|Russian caption|English caption
+Space_Save|0|113|0|Сохранить игру|Save game
+Space_Load|0|114|0|Загрузить игру|Load game
+Space_QuickSave|0|116|0|Быстрое сохранение|Quick save
+Space_QuickLoad3|0|117|0|Быстрая загрузка 3|Quick load 3
+Space_QuickLoad2|0|118|0|Быстрая загрузка 2|Quick load 2
+Space_QuickLoad1|0|119|0|Быстрая загрузка 1|Quick load 1
+Space_EndTurn|0|32|0|Завершить / прервать ход|End / interrupt turn
+Space_Galaxy|0|77|0|Карта галактики|Galaxy map
+Space_Ship|0|83|0|Корабль|Ship
+Space_Quests|0|82|0|Квесты|Quests
+Space_Journal|0|112|0|Журнал|Journal
+Space_Menu|0|27|0|Игровое меню|Game menu
+Space_Messages|0|122|0|Убрать сообщения|Dismiss messages
+Space_Left|0|37|0|Прокрутка влево|Pan left
+Space_Right|0|39|0|Прокрутка вправо|Pan right
+Space_Up|0|38|0|Прокрутка вверх|Pan up
+Space_Down|0|40|0|Прокрутка вниз|Pan down
+Space_Center|0|67|0|Центр на игроке|Center on player
+Space_Dominator1|0|88|0|Центр на доминаторе 1|Center on dominator 1
+Space_Dominator2|0|90|0|Центр на доминаторе 2|Center on dominator 2
+Space_Scan|0|73|0|Сканирование|Scan
+Space_Talk|0|84|0|Переговоры|Talk
+Space_Weapon1|0|49|0|Орудие 1|Weapon 1
+Space_Weapon2|0|50|0|Орудие 2|Weapon 2
+Space_Weapon3|0|51|0|Орудие 3|Weapon 3
+Space_Weapon4|0|52|0|Орудие 4|Weapon 4
+Space_Weapon5|0|53|0|Орудие 5|Weapon 5
+Space_WeaponAll|0|192|0|Все орудия|All weapons
+Space_WeaponPlus|0|187|0|Орудия без цели (+)|Untargeted weapons (+)
+Space_WeaponNumPlus|0|107|0|Орудия без цели (Num+)|Untargeted weapons (Num+)
+Space_WeaponClear|0|109|0|Снять выбор орудий|Clear weapon selection
+Space_Interceptor|0|78|0|Цель перехватчиков|Interceptor target
+Space_Ruins|0|66|0|Режим руин|Ruins mode
+Space_Afterburner|0|70|0|Форсаж|Afterburner
+Space_FilmHistory|0|72|0|История хода|Turn history
+Space_WeaponPanel|0|87|0|Панель оружия|Weapon panel
+Space_PickupOff|0|96|0|Отключить подбор|Disable pickup targets
+Space_PickupOn|0|110|0|Включить подбор|Enable pickup targets
+Space_PriceSnapshot|0|45|0|Снимок цен|Price snapshot
+Space_MusicNext|0|107|2|Сменить музыку|Next music track
+Ship_Config1|1|49|0|Конфигурация 1|Equipment preset 1
+Ship_Config2|1|50|0|Конфигурация 2|Equipment preset 2
+Ship_Config3|1|51|0|Конфигурация 3|Equipment preset 3
+Ship_Config4|1|52|0|Конфигурация 4|Equipment preset 4
+Ship_Config5|1|53|0|Конфигурация 5|Equipment preset 5
+Ship_Config6|1|54|0|Конфигурация 6|Equipment preset 6
+Ship_Config7|1|55|0|Конфигурация 7|Equipment preset 7
+Ship_Config8|1|56|0|Конфигурация 8|Equipment preset 8
+Ship_Config9|1|57|0|Конфигурация 9|Equipment preset 9
+Ship_Save1|1|49|2|Сохранить конфигурацию 1|Save preset 1
+Ship_Save2|1|50|2|Сохранить конфигурацию 2|Save preset 2
+Ship_Save3|1|51|2|Сохранить конфигурацию 3|Save preset 3
+Ship_Save4|1|52|2|Сохранить конфигурацию 4|Save preset 4
+Ship_Save5|1|53|2|Сохранить конфигурацию 5|Save preset 5
+Ship_Save6|1|54|2|Сохранить конфигурацию 6|Save preset 6
+Ship_Save7|1|55|2|Сохранить конфигурацию 7|Save preset 7
+Ship_Save8|1|56|2|Сохранить конфигурацию 8|Save preset 8
+Ship_Save9|1|57|2|Сохранить конфигурацию 9|Save preset 9
+Ship_ToStorage|1|73|2|Переложить на склад|Move to storage
+Ship_FromStorage|1|79|2|Взять со склада|Take from storage
+Ship_Chameleon|1|75|0|Настроить хамелеон|Configure chameleon
+Ship_CloseS|1|83|0|Закрыть корабль (S)|Close ship (S)
+Ship_CloseEsc|1|27|0|Закрыть / отменить (Esc)|Close / cancel (Esc)
+Ship_CloseEnter|1|13|0|Закрыть / отменить (Enter)|Close / cancel (Enter)
+Ship_Ruins|1|66|0|Режим руин|Ruins mode
+Ship_Afterburner|1|70|0|Форсаж|Afterburner
+Ship_Left|1|37|0|Склад влево|Storage left
+Ship_Right|1|39|0|Склад вправо|Storage right
+Ship_Up|1|38|0|Склад вверх|Storage up
+Ship_Down|1|40|0|Склад вниз|Storage down
+Ship_Messages|1|122|0|Убрать сообщения|Dismiss messages
+Ship_Rewards|1|82|0|Награды|Rewards
+Ship_RocketsLoad|1|85|0|Загрузить ракеты|Load rockets
+Ship_RocketsUnload|1|89|0|Выгрузить ракеты|Unload rockets
+Planet_Save|2|113|0|Сохранить игру|Save game
+Planet_Load|2|114|0|Загрузить игру|Load game
+Planet_QuickSave|2|116|0|Быстрое сохранение|Quick save
+Planet_QuickLoad3|2|117|0|Быстрая загрузка 3|Quick load 3
+Planet_QuickLoad2|2|118|0|Быстрая загрузка 2|Quick load 2
+Planet_QuickLoad1|2|119|0|Быстрая загрузка 1|Quick load 1
+Planet_Messages|2|122|0|Убрать сообщения|Dismiss messages
+Planet_EndTurn|2|32|0|Завершить ход|End turn
+Planet_Galaxy|2|77|0|Карта галактики|Galaxy map
+Planet_Ship|2|83|0|Корабль|Ship
+Planet_Quests|2|82|0|Квесты|Quests
+Planet_Journal|2|112|0|Журнал|Journal
+Planet_Menu|2|27|0|Игровое меню / отмена|Game menu / cancel
+Planet_Takeoff|2|70|0|Взлететь|Take off
+Planet_Repair|2|65|0|Починить корпус|Repair hull
+Planet_Refuel|2|66|0|Заправиться|Refuel
+Planet_ResearchOrEquip|2|69|0|Исследования / оборудование|Research / equipment
+Planet_Hangar|2|72|0|Ангар|Hangar
+Planet_Goods|2|84|0|Торговля товарами|Goods shop
+Planet_Government|2|71|0|Правительство / услуги|Government / services
+Planet_Info|2|73|0|Информационный центр|Information center
+Planet_Planet|2|80|0|Планета|Planet
+Planet_TextQuest|2|81|0|Текстовый квест|Text quest
+Planet_Left|2|37|0|Листать влево|Page left
+Planet_Right|2|39|0|Листать вправо|Page right
+Planet_Up|2|38|0|Прокрутить вверх|Scroll up
+Planet_Down|2|40|0|Прокрутить вниз|Scroll down
+Planet_PageUp|2|33|0|Страница вверх|Page up
+Planet_PageDown|2|34|0|Страница вниз|Page down
+Planet_Insert|2|45|0|Добавить сообщение|Add note
+Arcade_ForwardUp|3|38|0|Тяга вперёд (Up)|Thrust forward (Up)
+Arcade_ForwardR|3|82|0|Тяга вперёд (R)|Thrust forward (R)
+Arcade_ReverseDown|3|40|0|Обратная тяга (Down)|Reverse thrust (Down)
+Arcade_ReverseF|3|70|0|Обратная тяга (F)|Reverse thrust (F)
+Arcade_LeftArrow|3|37|0|Поворот влево (Left)|Turn left (Left)
+Arcade_LeftD|3|68|0|Поворот влево (D)|Turn left (D)
+Arcade_RightArrow|3|39|0|Поворот вправо (Right)|Turn right (Right)
+Arcade_RightG|3|71|0|Поворот вправо (G)|Turn right (G)
+Arcade_Primary|3|17|0|Основной огонь|Primary fire
+Arcade_SecondarySpace|3|32|0|Дополнительный огонь / карта|Secondary fire / map
+Arcade_SecondaryShift|3|16|0|Дополнительный огонь (Shift)|Secondary fire (Shift)
+Arcade_Weapon1|3|49|0|Орудие 1|Weapon 1
+Arcade_Weapon2|3|50|0|Орудие 2|Weapon 2
+Arcade_Weapon3|3|51|0|Орудие 3|Weapon 3
+Arcade_Weapon4|3|52|0|Орудие 4|Weapon 4
+Arcade_Weapon5|3|53|0|Орудие 5|Weapon 5
+Arcade_Group1|3|49|1|Группа орудий 1|Weapon group 1
+Arcade_Group2|3|50|1|Группа орудий 2|Weapon group 2
+Arcade_Group3|3|51|1|Группа орудий 3|Weapon group 3
+Arcade_Group4|3|52|1|Группа орудий 4|Weapon group 4
+Arcade_Group5|3|53|1|Группа орудий 5|Weapon group 5
+Arcade_Autopilot|3|65|0|Автопилот|Autopilot
+Arcade_Ship|3|83|0|Открыть корабль|Open ship
+Arcade_PauseP|3|80|0|Пауза (P)|Pause (P)
+Arcade_PauseKey|3|19|0|Пауза (Pause)|Pause (Pause)
+Arcade_Exit|3|27|0|Выход / результат боя|Exit / battle result
+Arcade_Enter|3|13|0|Войти в область|Enter current area
+Arcade_Center|3|67|0|Центр карты|Center map
+Arcade_VictoryPanel|3|9|0|Панель победы|Victory panel
+Menu_Quest|4|81|0|Текстовые квесты|Text quests
+Menu_Robot|4|82|0|Планетарные бои|Planetary battles
+Menu_ArcadeA|4|65|0|Аркада (A)|Arcade (A)
+Menu_ArcadeF|4|70|0|Аркада (F)|Arcade (F)
+Menu_Mods|4|77|0|Моды|Mods
+Menu_LoadF3|4|114|0|Загрузка (F3)|Load (F3)
+Menu_LoadL|4|76|0|Загрузка (L)|Load (L)
+Menu_Escape|4|27|0|Выход / возврат|Exit / resume
+Menu_NewN|4|78|0|Новая игра (N)|New game (N)
+Menu_NewEnter|4|13|0|Новая игра (Enter)|New game (Enter)
+Menu_Settings|4|67|0|Настройки|Settings
+Menu_SaveS|4|83|0|Сохранение (S)|Save (S)
+Menu_SaveF2|4|113|0|Сохранение (F2)|Save (F2)
+Menu_ExitE|4|69|0|Выход из игры|Quit game
+Menu_Help|4|72|0|Справка|Help
+UI_Escape|5|27|0|Закрыть / отменить|Close / cancel
+UI_Enter|5|13|0|Принять / открыть|Accept / open
+UI_Up|5|38|0|Вверх / прокрутка|Up / scroll
+UI_Down|5|40|0|Вниз / прокрутка|Down / scroll
+UI_Left|5|37|0|Влево / уменьшить|Left / decrease
+UI_Right|5|39|0|Вправо / увеличить|Right / increase
+UI_PageUp|5|33|0|Страница вверх|Page up
+UI_PageDown|5|34|0|Страница вниз|Page down
+UI_Home|5|36|0|В начало|Home
+UI_End|5|35|0|В конец|End
+UI_Delete|5|46|0|Удалить|Delete
+UI_Insert|5|45|0|Закладка / заметка|Bookmark / note
+UI_Backspace|5|8|0|Очистить поле|Clear field
+UI_Tab|5|9|0|Переключить выбор|Switch selection
+UI_Search|5|70|0|Поиск|Search
+UI_Info|5|73|0|Сведения|Information
+UI_Rewards|5|82|0|Награды / закрыть|Rewards / close
+UI_Clear|5|67|0|Очистить таблицу|Clear table
+UI_Yes|5|89|0|Да|Yes
+UI_No|5|78|0|Нет|No
+UI_Copy|5|67|2|Копировать|Copy
+UI_Paste|5|86|2|Вставить|Paste
+UI_ClearInput|5|8|2|Очистить ввод|Clear input
+UI_ClearJournal|5|46|2|Очистить журнал|Clear journal
+UI_ExportJournal|5|45|2|Экспорт журнала|Export journal

@@ -1,0 +1,1937 @@
+# Solar symbol candidates for 6AC53B97
+func|F_SysReallocBstr|401388||__imp_SysReAllocStringLen        / STDCALL(pbstr,psz,charLen), ret 12
+func|F_FreeMem|402F20||System @FreeMem                  / EAX=ptr
+func|F_EngineRandom|403450||IDA: @RandInt; 1 use
+func|ScriptRuntime.Randomize|403428||Oct26 IDA Randomize; Delphi register ABI, updates the shared RTL seed
+global|ScriptRuntime.RandSeed|809008||Oct26 IDA @RandInt/@RandExt/Randomize read-write xrefs; direct signed 32-bit RTL state, not an import cell
+func|F_RandExt|40346C||@RandExt                           / -> ST0 in [0,1)
+func|F_Round|40355C||@ROUND                           / ST0 ->EAX (banker's round)
+func|F_TObjectCreate|40457C||TObject.Create                   / EAX=class,DL=1 ->EAX [also nextday_engine:F_TObject_Create]
+func|F_TObjectFree|4045AC||TObject.Free                       / EAX=self [also nextday_engine:F_ObjectFree]
+func|F_IsClass|404738||IsClass                          / EAX=obj,EDX=classref ->AL [also nextday_engine:F_EngineIsClass]
+func|F_EngineAsClass|40475C||IDA: @AsClass; 1 use
+func|F_WStrClr|405D18||@WStrClr                         / EAX=&var [also nextday_engine:F_EngineWStrClr]
+func|TfPopUpController.QueueNotification|4BF8F8||Oct26 NotifyLocalAchievement calls with EAX=controller, EDX=WideString text, ECX=WideString image path
+global|G_PopupControllerRef|81317C||Oct26 NotifyLocalAchievement reads [81317C] as pointer to PopupController global, then dereferences that global
+func|F_WStrAsg|405D54||@WStrAsg                         / EAX=&dstWStr,EDX=srcWStr [also nextday_engine:F_nd_WStrAsg]
+func|F_WStrCmp|406044||@WStrCmp                         / EAX=a,EDX=b ->ZF
+func|F_DynSetLen|406D70||@DynArraySetLength                 / EAX=@arr,EDX=typeinfo,ECX=dims,[stk]=len (caller-clea
+func|F_DynClear|406E70||@DynArrayClear                     / EAX=@arr,EDX=typeinfo
+func|F_Bounds|414EC8||Bounds                             / EAX,EDX,ECX,[hgt],[@res] ->TRect via hidden ptr
+func|F_TListAdd|4161C0||TList.Add                          / EAX=list,EDX=item [also nextday_engine:F_TEngineList_Add]
+func|F_TListClear|4161F4||TList.Clear (direct, non-virtual)/ EAX=list
+func|F_TListDelete|41620C||TList.Delete                     / EAX=list,EDX=index (compacts) [also nextday_engine:F_TEngineList_Delete]
+func|F_TListGet|416368||TList.Get                        / EAX=list,EDX=idx ->EAX
+func|F_TListIndexOf|4163C4||TList.IndexOf                    / EAX=list,EDX=item ->EAX [also nextday_engine:F_TEngineList_IndexOf]
+func|F_TEngineList_Insert|4163E4||IDA: TList.Insert; 1 use
+func|F_nd_power|41DEA4||IDA: Math.Power; 1 use
+func|F_VarGetStr|460A74||ScriptVM_VarGet_Str              / EAX=var ->EAX
+func|F_VarGetFloat|460B1C||ScriptVM_VarGet_Float            / EAX=var ->EAX (idx OR ptr)
+func|F_VarGetLibraryFun|460CE0||ScriptVM_VarGet_LibraryFun       / EAX=var,EDX=&outWStr
+func|F_VarGetRef|4610BC||ScriptVM_VarGet_Ref              / EAX=dst,EDX=val
+func|F_VarSetInt|4611D4||ScriptVM_VarSet_Int              / EAX=dst,EDX=val
+func|F_TVarSetExternFun|461510||TVarEC_SetVExternFun             / EAX=var,EDX=handler
+func|F_TVarArrayAdd|464FA4||TVarArrayEC_Add                  / EAX=registry,EDX=name,CL=type(5) ->EAX
+func|F_LoadBitmapRgba|4906DC||
+func|F_ImageSetPath|499014||TImageGI.SetImagePath EAX=self EDX=WideString (fields: GiCtl +12C, GraphBufCtl +138, Image
+func|F_SetText|49E0D0||TMLElement_SetText                / EAX=el,EDX=wstr
+func|ADDR_Sprite_FramePtr|4B8730||sub_495138: EAX=img obj, EDX=frame -> EAX=pixels/0 (register, no stack args)
+func|ADDR_Sprite_SetFrame|4B8EC8||sub_495A10: EAX=TRotateImage5GI, EDX=frame (writes obj+308)
+func|TRotateImage5GI.Draw|4B9B4C||Oct26 source GI_RotateImage5.pas; EAX=self EDX=@ClipRect; diagnostic render profile
+func|RenderAlpha.ImportThunk|7BF9A4||Oct26 import thunk for OKGR_AlphaSimpleBufPalAlpha_Draw_16; cdecl
+site|RenderAlpha.DrawCall|7C1A67||Oct26 Ex_OKGR_AlphaSimpleBufPalAlpha_Draw_16 call to import thunk
+alias|TRotateImage5GI.RotateCall|4BA0A4|TRotateImage5GI.Draw|558|software rotation call; profile begin
+alias|TRotateImage5GI.RotateReturn|4BA0A9|TRotateImage5GI.Draw|55D|software rotation return; profile end
+alias|TRotateImage5GI.AlphaCall|4BA15C|TRotateImage5GI.Draw|610|palette alpha draw call; profile begin
+alias|TRotateImage5GI.AlphaReturn|4BA161|TRotateImage5GI.Draw|615|palette alpha draw return; profile end
+func|F_GISetDisabled|4AD12C||TGraphButtonGI.SetDisabled EAX=btn, DL=flag
+func|F_AddParentLine|4854AC||
+func|F_FindObj|4C1894||Q_RecursiveFindObject            / EAX=obj,EDX=name,ECX=flag ->EAX/0
+func|VMT_GALMAP_WHEEL_ORIG|4C620C||EAX=Self EDX=KeyState ECX=@TPoint, stack Delta, retn 4
+func|F_CheckPlatformModules|7BFDA0||IDA: CheckPlatformModules; 1 use
+func|F_TamperDetected|7C0AB8||IDA: sub_4C7578; 1 use
+func|F_sub_4C75AC|7C0ADC||IDA: sub_4C75AC; 1 use
+func|ADDR_Sprite_Blit8to32|7CBDE8||sub_4D3758: 8bit+palette -> 32bit row copy (crash site $4D3797)
+func|ADDR_SFT|7CC2C8||engine log writer: EAX=AnsiString
+func|F_TPoly2DCreate|7CE940||TPolygon2D.Create                  / EAX=meta,DL=1 ->EAX
+func|F_CreateTriangle|7CE9E0||
+func|F_SetFromRect|7CEB6C||Polygon_SetFromRect                / EAX=poly,EDX=@rect
+func|F_Subdivide|7CEE38||Polygon_SubdivideRecursive         / EAX=dst,EDX=src
+func|F_AddVertex|7CF174||Polygon_AddVertex                  / EAX=poly,EDX=@a,ECX=@b
+func|F_FindContain|7CF328||Polygon_FindContaining             / EAX=tree,EDX=@pt ->EAX
+func|F_CalcArea|7CF838||Polygon_CalcArea                   / EAX=poly ->ST0
+func|F_IsDegenerate|7CF9B0||Polygon_IsDegenerate               / EAX=poly ->AL
+func|F_CheckOverlap|7CF9EC||Polygon_CheckOverlap               / EAX=a,EDX=b ->AL
+func|F_TSPathCreate|4D92B4||IDA: TSPath.Create; 1 use
+func|TSPath.AppendNode|4D95B4||EAX=path; appends one uninitialised node; verified current PE and decompiled aPath.pas
+func|F_SPathClear|4D95A4||IDA: sub_4DBD08; 1 use
+func|F_nd_spath_addpoint|4D95E0||IDA: sub_4DBD8C; 1 use
+func|F_NextDayTick|4D8F74||sub_4D765C: one settle-loop NextDay tick        / EAX? (no-arg passthrough)
+func|F_GroupNextDay|4FD4B8||IDA: TGroup.NextDay; 1 use
+func|F_TMissile_Create|5CD6E4||IDA: TMissile.Create; 2 uses
+func|F_TMissile_Init_FromOwner|5CD7AC||IDA: TMissile_Init_FromOwner; 1 use
+func|F_TMissile_InitTrajectory|5CDA78||IDA: TMissile_InitTrajectory; 1 use
+func|F_nd_missile_prepare|5CE528||IDA: TMissile_FirstFrameInit; 2 uses
+func|F_MissileStepDay|5CE9CC||IDA: TMissile_StepDay; 1 use
+func|F_MissileGetShotVisual|5D0198||IDA: TMissile_GetSEGraphParam; 1 use
+func|F_sub_4F35F0|4D9C1C||IDA: sub_4F35F0; 1 use
+func|F_Galaxy_AddEvent|4D9F04||IDA: Galaxy_AddEvent; 1 use
+func|ADDR_TPirate_NextDay|599D9C||
+func|F_NavigateToServicePlanet|59AC78||IDA: TPirate.NavigateToServicePlanet; 1 use
+func|F_TryJumpToNearbyBattle|59AF44||IDA: TPirate.TryJumpToNearbyBattle; 1 use
+func|F_TryDockAtStation|59B00C||IDA: TPirate.TryDockAtStation; 1 use
+func|F_PirateSellAllCargoGoods|59B47C||IDA: TPirate.SellAllCargoGoods; 1 use
+func|F_ProcessUnseenProgression|59B928||IDA: TPirate.ProcessUnseenProgression; 1 use
+func|F_PirateTryOfferRansomToPursuer|59C908||IDA: TPirate.TryOfferRansomToPursuer; 1 use
+func|F_PirateProcessImprisonment|59D0C8||IDA: TPirate.ProcessImprisonment; 1 use
+func|F_SelectIncidentalEnemy|59DFC8||IDA: TPirate.SelectIncidentalEnemy; 1 use
+func|F_ReviewPartnership|5A0590||IDA: TPirate.ReviewPartnership; 1 use
+func|F_MoveToRandomPlanetOrbit|5A0834||IDA: TPirate.MoveToRandomPlanetOrbit; 1 use
+func|F_TryRetreatFromSystem|5A08F8||IDA: TNormalShip.TryRetreatFromSystem; 1 use
+func|ADDR_TWarrior_NextDay|5A3744||
+func|F_NavigateToHomePlanet|5A4CD4||IDA: TWarrior.NavigateToHomePlanet; 1 use
+func|F_MoveToRandomPatrolPoint|5A4E18||IDA: TWarrior.MoveToRandomPatrolPoint; 1 use
+func|F_WarriorProcessUnseenProgression|5A51B0||IDA: TWarrior.ProcessUnseenProgression; 1 use
+func|F_ManeuverFlagship|5A827C||IDA: TWarrior.ManeuverFlagship; 1 use
+func|F_ReassignFlagshipHomePlanet|5A8868||IDA: TWarrior.ReassignFlagshipHomePlanet; 1 use
+func|F_WarriorMoveToRandomPlanetOrbit|5A9D88||IDA: TWarrior.MoveToRandomPlanetOrbit; 1 use
+func|F_IsHomePatrolTurn|5A9DE4||IDA: sub_51F408; 1 use
+func|F_ShipConsumeNodes|5A9E18||IDA: TWarrior.ConsumeNodes; 1 use
+func|F_FindPlayerBubbleByKey|7A5A20||IDA: sub_52D0E4; 1 use
+func|F_nd_post_bubble|7A5DC0||IDA: TGalaxy_PostMessage; 1 use
+func|F_ScoreScreenRecordPlayerResult|68C970||IDA: sub_57E358; 1 use
+func|F_Player|747300||Player()                         / ->EAX (player's TShip*) [also galaxy_gen:F_PlayerFn, nextday_engine:F_GetPlayer]
+func|ADDR_TPlayer_NextDay|74C674||original (EAX=Self:TPlayer); virtual
+func|F_TPlayer_RechargeTransmitters|74E04C||IDA: TPlayer_UpdateTransmitters; 1 use
+func|F_TPlayer_ApplyBioArtefactHealthEffects|74E098||IDA: TPlayer.ApplyBioArtefactHealthEffects; 1 use
+func|F_TPlayer_BeginStorageTurn|74FE40||IDA: sub_58D794; 1 use
+func|F_PlayerRefreshStorageBubbles|750DF8||IDA: TPlayer.RefreshStorageBubbles; 1 use
+func|F_TPlayer_RefreshNewsAtLocation|75327C||IDA: TPlayer.RefreshNewsAtLocation; 1 use
+func|F_CheckBomberAchievement|79CD34||IDA: sub_593634; 1 use
+func|F_sub_594038|79D5FC||IDA: sub_594038; 2 uses
+func|F_TAchievementStats_CheckTranclucatorFleetAchievement|79D83C||IDA: sub_5942CC; 1 use
+func|ADDR_TKling_NextDay|5B3038||
+func|F_KlingSelectBertorLeader|5B4A04||IDA: TKling.SelectBertorLeader; 1 use
+func|F_KlingShouldKamikaze|5B4BE8||IDA: TKling_ProcessLanding_Inner; 1 use
+func|F_KlingLandOnRandomFriendlyPlanet|5B4C8C||IDA: TKling.LandOnRandomFriendlyPlanet; 1 use
+func|F_KlingRetreatToReinforcedStar|5B4D74||IDA: TKling.RetreatToReinforcedStar; 1 use
+func|F_KlingRetreatIfHullCritical|5B4F0C||IDA: TKling.RetreatIfHullCritical; 1 use
+func|F_KlingSelectKellerMission|5B53D8||IDA: TKling.SelectKellerMission; 1 use
+func|F_KlingSelectKellerReinforcementMission|5B55F8||IDA: TKling.SelectKellerReinforcementMission; 1 use
+func|F_TShip_OpenKellerMissionHole|5B5790||IDA: TKling.OpenKellerMissionHole; 1 use
+func|F_KlingRelocateBertorWithinConstellation|5B5AA0||IDA: TKling.RelocateBertorWithinConstellation; 1 use
+func|F_KlingSpawnEscortShips|5B5CBC||IDA: TKling.SpawnEscortShips; 1 use
+func|F_KlingCoordinateSeriesInvasions|5B67BC||IDA: TKling.CoordinateSeriesInvasions; 1 use
+func|F_KlingMoveToRandomPatrolPoint|5B6C0C||IDA: TKling.MoveToRandomPatrolPoint; 1 use
+func|F_KlingMoveNearKellerMissionHole|5B6CB8||IDA: TKling.MoveNearKellerMissionHole; 1 use
+func|F_KlingIsProgramActive|5B6FE8||IDA: TShip.IsProgramActive; 1 use
+func|F_KlingHasNearbyBertorAura|5B7F2C||IDA: TKling_DrawOnStarMap; 1 use
+func|F_MB_TScriptObject_Process|649E8C||IDA: MB_TScriptObject_Process; 1 use
+func|F_ScriptRunTurnCode|64A0F0||IDA: TScript.RunTurnCode; 1 use
+func|F_ScriptUnbindShip|64B060||IDA: sub_65247C; 1 use
+func|F_TShip_AccumWeaponDamageFlags_A|652A6C||IDA: TShip_AccumWeaponDamageFlags_A; 1 use
+func|F_TShip_AccumWeaponDamageFlags_B|653344||IDA: TShip_AccumWeaponDamageFlags_B; 1 use
+func|ADDR_TTranclucator_NextDay|5B8BC0||
+func|F_TShip_CanFollowOwnerInCurrentStar|5B922C||IDA: TTranclucator.CanFollowOwnerInCurrentStar; 1 use
+func|F_TranclucatorTransferUnequippedCargo|5B935C||IDA: sub_65DB34; 1 use
+func|F_TranclucatorUnloadCargoForPlayerOwner|5B9598||IDA: TTranclucator.UnloadCargoForPlayerOwner; 1 use
+func|F_TranclucatorTryLandForStorage|5B962C||IDA: TTranclucator.TryLandForStorage; 1 use
+func|F_TranclucatorConvertToStoredArtefact|5B97DC||IDA: TTranclucator.ConvertToStoredArtefact; 1 use
+func|F_TranclucatorUpdateFreeFlightOrder|5B998C||IDA: TTranclucator.UpdateFreeFlightOrder; 1 use
+func|F_TranclucatorTryCollectPreferredFloatingLoot|5B9A74||IDA: TTranclucator.TryCollectPreferredFloatingLoot; 1 use
+func|F_TranclucatorEquipEssentialInventory|5B9CE4||IDA: TTranclucator.EquipEssentialInventory; 1 use
+func|F_FilmHistoryAddFilm|696424||IDA: sub_6602C4; 1 use
+func|F_RenderMap|674BB8||StarMap_RenderGalaxyMap          / EAX=form
+func|F_RebuildJumpPath|677AC4||TfGalaxy2.RebuildJumpPath  EAX=form
+func|F_ConfigJump|6785B4||
+func|VMT_GALMAP_TIMERS_ORIG|67D3F4||
+func|F_TWeaponSE_Create|787E54||IDA: TWeaponSE.Create; 1 use
+func|F_nd_weaponse_sethit|789F24||IDA: sub_69F5A8; 1 use
+func|F_sub_69F5E4|789F40||IDA: sub_69F5E4; 1 use
+func|F_sub_6A162C|785CF8||IDA: sub_6A162C; 1 use
+func|F_sub_6A16D0|785D74||IDA: sub_6A16D0; 1 use
+func|F_FilmObjectInfoLoadFromStar|501784||IDA: TEObjInfo.LoadFromSt; 1 use
+func|ADDR_TRuins_NextDay|69C134||
+func|F_RuinsRegenerateSatelliteOffer|69CD10||IDA: TRuins.RegenerateSatelliteOffer; 1 use
+site|SITE_STATIONS_GOV_SELECT|69A9EA||TRuins.CreateAndEquip: merge of the three PilotRace selection paths, before RaceToOwner; Self is [ebp-4], displaced mov eax,[ebp-4]; movzx eax,[eax+408h] (TDS 6ADF851C)
+func|F_RuinsReloadWeapons|69CEB0||IDA: TRuins.ReloadWeapons; 1 use
+func|F_RuinsRefreshShopInventory|69CF04||IDA: TRuins.RefreshShopInventory; 1 use
+func|F_RuinsTryStartAbductionCycle|69DFC0||IDA: TRuins.TryStartAbductionCycle; 1 use
+func|F_RuinsEvaluateLocalForceBalanceX|69E800||IDA: TRuins.EvaluateLocalForceBalance; 1 use
+func|F_RuinsTryRepositionInStar|69EC00||IDA: TRuins.TryRepositionInStar; 1 use
+func|F_RuinsTryRelocateToPirateStar|69EEB4||IDA: TRuins.TryRelocateToPirateStar; 1 use
+func|F_RuinsApplyInventoryMicroModulesToShopItems|69F050||IDA: TRuins.ApplyInventoryMicroModulesToShopItems; 1 use
+func|F_TRuins_SelectTeleportArrivalPoint|69FA40||IDA: TRuins.SelectTeleportArrivalPoint; 1 use
+func|F_RuinsUpdateGoodsMarketState|6A1570||IDA: TRuins.UpdateGoodsMarketState; 1 use
+func|ADDR_TTransport_NextDay|5AC02C||
+func|F_TransportSelectRepairOrTradePlanet|5AC84C||IDA: TTransport.SelectRepairOrTradePlanet; 1 use
+func|F_TransportProcessTrading|5ACAE4||IDA: TTransport.ProcessTrading; 1 use
+func|F_TransportOnLandingQuestBonus|5AD230||IDA: TTransport.ProcessUnseenProgression; 1 use
+func|F_TransportTryOfferRansomToPursuer|5AD96C||IDA: TTransport.TryOfferRansomToPursuer; 1 use
+func|ADDR_TRanger_NextDay|7123E4||
+func|F_ProcessPendingPlayerFollowTargeting|71349C||IDA: TPlayer.ProcessPendingPlayerFollowTargeting; 1 use
+func|F_CountWingmen|713E08||IDA: TRanger.CountWingmen; 1 use
+func|F_NeedsWealthCatchup|713ED0||IDA: TRanger.NeedsWealthCatchup; 1 use
+func|F_SimulateUnseenProgression|713F70||IDA: TRanger.SimulateUnseenProgression; 1 use
+func|F_RangerProcessCareerActivityAndEminentProgress|714CB4||IDA: TRanger.ProcessCareerActivityAndEminentProgress; 1 use
+func|F_OrderBestQueuedTradePlanet|7155BC||IDA: TRanger.OrderBestQueuedTradePlanet; 1 use
+func|F_SelectBestTradePlanetFromQueue|7155F0||IDA: TRanger.SelectBestTradePlanetFromQueue; 1 use
+func|F_SelectRandomPlanetFromQueue|7158A4||IDA: TRanger.SelectRandomPlanetFromQueue; 1 use
+func|F_SelectIdleFreeFlightDestination|715A34||IDA: TRanger.SelectIdleFreeFlightDestination; 1 use
+func|F_TryOrderTravelToShipTypeLocation|715E38||IDA: TRanger.TryOrderTravelToShipTypeLocation; 1 use
+func|F_SelectNearestReachableDestination|715FB4||IDA: TRanger.SelectNearestReachableDestination; 1 use
+func|F_SelectAlternateReachableDestination|716390||IDA: TRanger.SelectAlternateReachableDestination; 1 use
+func|F_RangerSellCargoGoods|7165D4||IDA: TRanger.SellCargoGoods; 1 use
+func|F_BuyProfitableGoods|716660||IDA: TRanger.BuyProfitableGoods; 1 use
+func|F_RangerTryOfferRansomToPursuer|7174A4||IDA: TRanger.TryOfferRansomToPursuer; 1 use
+func|F_TryRecruitWingman|717FF8||IDA: TRanger.TryRecruitWingman; 1 use
+func|F_CheckForPartnershipBreakup|7183EC||IDA: TRanger.CheckForPartnershipBreakup; 1 use
+func|F_RangerProcessPrisonAndHostileCheck|7189A8||IDA: TRanger.ProcessPrisonAndHostileCheck; 1 use
+func|F_RangerProcessQuestTimersAndOutcomes|71E4B4||IDA: TRanger.ProcessQuestTimersAndOutcomes; 1 use
+func|F_RangerTryTurnInQuests|71EDD0||IDA: TRanger.TryTurnInQuests; 1 use
+func|F_PlayerProcessShipDestructionQuests|726DD4||IDA: main_quests_new; 1 use
+func|F_NormalShipCollectLiberationRewards|73E510||IDA: TNormalShip.CollectLiberationRewards; 1 use
+func|F_PlayerProcessSystemLiberationRewards|741B4C||IDA: sub_7421CC; 1 use
+func|F_TNormalShip_UpdateRelationsForNearbyCombat|742888||IDA: TNormalShip.UpdateRelationsForNearbyCombat; 1 use
+func|F_TryPromoteRank|7432CC||IDA: TNormalShip.TryPromoteRank; 1 use
+func|F_CanPromoteRank|7432FC||IDA: TNormalShip.CanPromoteRank; 1 use
+func|F_NormalShipSelectSituationalMessage|7437E0||IDA: TNormalShip.SelectSituationalMessage; 1 use
+func|F_TShip_TrainSkillsAutomatically|746F3C||IDA: TShip.TrainSkillsAutomatically; 1 use
+func|TShip.TrainSkill|6F02C0||IDA TShip_SkillUp; current build 6ADF851C; EAX=Self EDX=Skill (byte); source TShip.TrainSkill
+func|TShip.CanTrainSkill|6F03BC||IDA TShip_CanSkillUp; current build 6ADF851C; EAX=Self EDX=Skill (byte); source TShip.CanTrainSkill
+func|SF_ShipSkill|61D650||IDA SE_ShipSkill; EAX=array pointer EDX=high index ECX=code; builtin directly writes BaseSkills up to 6
+func|TfShip2.ShowShipPropertyInfo|6A7E6C||IDA TfShip2.ShowShipPropertyInfo; EAX=Self EDX=Sender; tooltip next-level line
+func|TLabelGI.GetText|49E320||IDA TLabelGI.GetText; EAX=Self EDX=out WideString
+func|F_TShip_SetMoney|6C7938||IDA: TShip.SetMoney; 1 use
+func|F_TShip_ProcessBrokenFuelTankLeak|6C79E0||IDA: TShip_DailyFuelBurn; 1 use
+func|F_TShip_RefreshTechKnowledgeAtLocation|6C7CC8||IDA: TShip.RefreshTechKnowledgeAtLocation; 1 use
+func|ADDR_TShip_NextDay|6C8034||original (EAX=Self:TShip); virtual
+func|F_TShip_IsHullDestroyed|6C989C||IDA: TShip.IsHullDestroyed; 1 use
+func|F_TShip_HasCargoGoods|6C99CC||IDA: TShip.HasCargoGoods; 1 use
+func|F_GetCarriedNodeCount|6C9A08||IDA: TShip.GetCarriedNodeCount; 1 use
+func|F_HasHullDamageOrBrokenEquippedItems|6C9A68||IDA: TShip.HasHullDamageOrBrokenEquippedItems; 1 use
+func|F_CanRefuel|6C9AC4||IDA: TShip.CanRefuel; 1 use
+func|ADDR_TShip_CalculateAttackStrength|6C9D78||
+func|F_KlingCalculateStrength|6CA0AC||IDA: TShip.CalculateStrength; 1 use
+func|F_ShipApplyFanatismVisual|6CAFD0||TShip_ApplyFanatismVisualOverride  / EAX=ship ->AL (vanilla hotkey refresh)
+func|F_ShipTryRelocateUnseenShip|6CBBC8||IDA: sub_7525B4; 1 use
+func|F_TShip_SynchronizeDockedLocation|6CBEC8||IDA: TShip.SynchronizeDockedLocation; 1 use
+func|F_TShip_InNormalSpace|6CBF48||IDA: TShip.InNormalSpace; 1 use
+func|F_ShipIsOutsideStarSpace|6CBFB0||TShip.IsOutsideStarSpace           / EAX=ship ->AL [also nextday_engine:F_TShip_IsOutsideStarSpace]
+func|F_TShip_IsOnPlanet|6CBFFC||IDA: MB_PlayerIsOnPlanet; 1 use
+func|F_TShip_IsDockedToShip|6CC004||IDA: TShip.IsDockedToShip; 1 use
+func|F_ShipIsDocked|6CC00C||IDA: TShip.IsDocked; 1 use
+func|F_TShip_CancelInvalidTravelOrder|6CC054||IDA: TShip.CancelInvalidTravelOrder; 1 use
+func|F_SelectNearestQueuedPlanet|6CC100||IDA: TShip.SelectNearestQueuedPlanet; 1 use
+func|F_FindNearestDockableStation|6CC1C8||IDA: TShip.FindNearestDockableStation; 1 use
+func|F_NavigateToQueuedPlanet|6CC2E0||IDA: TShip.NavigateToQueuedPlanet; 1 use
+func|F_NavigateToEscapePlanet|6CC344||IDA: TShip.NavigateToEscapePlanet; 1 use
+func|F_TryMirrorPartnerTravelOrders|6CC3E0||IDA: TShip.TryMirrorPartnerTravelOrders; 1 use
+func|F_ShipRandomFreeFlightMove|6CC900||TShip.OrderRandomFreeFlightMove -- in-system wander order (never [also nextday_engine:F_OrderRandomFreeFlightMove]
+func|F_TShip_EstimateOrderTravelTurns|6CCFA8||IDA: TShip.EstimateOrderTravelTurns; 1 use
+func|F_TShip_RollMissileDamage|6CFB10||IDA: TShip_RollMissileDamage; 1 use
+func|F_SE_FireWeapon_LaunchProjectile|6CFE04||IDA: SE_FireWeapon_LaunchProjectile; 1 use
+func|F_SE_FireWeapon_CalcTrajectory|6D08CC||IDA: SE_FireWeapon_CalcTrajectory; 1 use
+func|F_SE_FireWeapon_ProcessMissile|6D1B2C||IDA: SE_FireWeapon_ProcessMissile; 1 use
+func|F_TShip_OnHitAsteroid_Mine|6D2138||IDA: TShip_OnHitAsteroid_Mine; 1 use
+func|F_ShipApplyInterceptorDamage|6D2360||IDA: sub_759A40; 1 use
+func|F_ShipApplyShockStatusDamage|6D2464||IDA: TStar_ApplyWeaponDamage_Wrapper; 1 use
+func|F_nd_apply_asteroid_impact_damage|6D2498||IDA: sub_759BC0; 1 use
+func|F_nd_ApplyExplosionDamage|6D27F4||IDA: TShip_TakeWeaponDamage_ApplyHit; 1 use
+func|F_ShipApplyStarHeatDamage|6D2C58||IDA: sub_75A474; 1 use
+func|F_ShipClearUnequippedWeaponTargets|6D31F4||IDA: sub_75AAD4; 1 use
+func|F_ShipGetWeaponActionRange|6D36B4||IDA: TShip_WeaponFireRangeBase; 1 use
+func|F_ShipIsAttackingShip|6D38D4||IDA: TShip.IsAttackingShip; 1 use
+func|F_ShipGetRelationLevelToShip|6D42A4||IDA: TShip.GetRelationLevelToShip; 1 use
+func|F_TShip_IsInPrison|6D4CE4||IDA: TShip.IsInPrison; 1 use
+func|F_ProcessLiberationGroupRoute|6D5E78||IDA: TShip.ProcessLiberationGroupRoute; 1 use
+func|F_TShip_GetHull|6D6550||IDA: TShip.Hull; 1 use
+func|TShip.ApplyDamage|6CD5E0||EAX=Self EDX=Source ECX=Damage stack HitRange,DamageColor,DamageFlags; retn 0Ch; Keller space talk hook
+site|SITE_KELLER_LETHAL_CLAMP|6CDDF6||TShip.ApplyDamage+816h: rounded damage >= hull HP, EBX=Self, displaced mov eax,Keller_p; Keller space site signal preserves original clamp
+func|TShip.OpenPlayerConversation|6EBFAC||EAX=Self EDX=RespectChameleon; returns Boolean; worker-thread dialogue bridge; verified in IDA
+func|TfStarMap.RunTalkDialogs|76549C||EAX=Self; synchronous UI-thread dialogue, used by SE_Dialog immediate branch
+global|Keller.TalkShip|813360||pointer cell for TShip* TalkShip slot; dereference cell, then write slot
+global|Keller.TalkScripted|813AA0||pointer cell for Boolean TalkScripted slot; dereference cell, then write slot
+func|TBlockParEC.SaveTextFile|7B3C4C||EAX=Self EDX=FileName ECX=AnsiText stack Sorted; persists user cfg.txt; verified from TfGameSettings2.ApplyClicked call at 5B8F7E on build 6ADF851C
+func|F_GetGameUserDirectory|7CD4E4||EAX=out WideString; returns user directory with separator
+func|TfGameSettings2.AddExtendedOptionChoice|5CB138||EAX=Self EDX=Value ECX=Caption stack Selected,Disabled; current TDS 6ADF851C
+func|TfGameSettings2.GetExtendedOptionValue|5CBCD8||EAX=Self EDX=OptionName -> EAX=Value
+func|F_TShip_GetFuelTanks|6D6558||IDA: TShip.GetFuelTanks; 1 use
+func|F_TShip_GetEngine|6D6560||IDA: TShip.GetEngine; 1 use
+func|F_TShip_GetRadar|6D6568||IDA: TShip.GetRadar; 1 use
+func|F_TShip_GetScanner|6D6570||IDA: sub_75E69C; 1 use
+func|F_TShip_GetCargoHook|6D6580||IDA: TShip_GetCargoHook; 1 use
+func|F_TShip_GetDefGenerator|6D6588||IDA: sub_75E6F0; 1 use
+func|F_TShip_KnowsHowToUseItem|6D6604||CanUseEquipmentTech: EAX=Ship, EDX=Item -> AL
+func|F_ShipCanRepairEquipmentTech|6D66A8||IDA: TShip.CanRepairEquipmentTech; 1 use
+func|F_TShip_IsEquipmentUsable|6D6768||IDA: TShip.IsEquipmentUsable; 1 use
+func|F_TShip_CalculateMass|6D6920||IDA: TShip.CalculateMass; 1 use
+func|F_TShip_GetHullIntegrityPercent|6D6B64||IDA: TShip.GetHullIntegrityPercent; 1 use
+func|F_TShip_GetFuelLimitedJumpRange|6D6E00||IDA: TShip_GetGiperJumpRange; 1 use
+func|F_TShip_IsMicroModuleRaciallyRestricted|6D6ED4||EAX=Ship, EDX=ModuleIndex -> AL
+func|F_TShip_GetEquipmentStatBonus|6D7158||EAX=Ship, DL=Kind, ECX=Item -> EAX
+func|ADDR_TShip_GetTotalStatBonus|6D718C||EAX=Self, DL=BonusKind -> EAX; prologue 55 8B EC 83 C4 E4
+func|F_TShip_GetRadarRange|6D7288||IDA: TShip_RadarRange; 1 use
+func|F_TShip_ApplyRepairDroidHealing|6D73F8||IDA: TShip_TickHullRepair; 1 use
+func|F_ShipGetCargoHookMinPullSpeed|6D7614||IDA: sub_75FB54; 1 use
+func|F_ShipGetCargoHookMaxPullSpeed|6D76FC||IDA: sub_75FC30; 1 use
+func|F_ShipGetCargoHookRange|6D77E4||IDA: TShip_CargoHookRadius; 1 use
+func|F_TShip_GetAttackMultiplier|6D78C8||IDA: TShip.GetAttackMultiplier; 1 use
+func|F_TShip_RefreshDerivedStats|6D798C||IDA: TShip.RefreshDerivedStats; 1 use
+func|F_TPlayer_DailyUpdate|6D7F5C||IDA: TPlayer_DailyUpdate; 1 use
+func|F_GetCarriedItemWeight|6D80B4||IDA: TShip.GetCarriedItemWeight; 1 use
+func|F_TShip_CalculateFollowRadius|6D8128||IDA: TShip_CalcFollowRadius; 1 use
+func|F_TShip_GetEffectiveFollowMode|6D82E0||IDA: sub_760AB0; 1 use
+func|ADDR_TShip_SelectBestUnequippedWeapon|6D8500||
+func|F_TShip_AutoEquipArtefacts|6D902C||IDA: TShip.AutoEquipArtefacts; 1 use
+func|F_ShipGetWeaponRange|6D9F3C||IDA: TShip_WeaponEffectiveRange; 1 use
+func|F_TShip_UpdateSpeedTrackingMetrics|6DB3F4||IDA: TShip.UpdateSpeedTrackingMetrics; 1 use
+func|F_AutoApplyMicroModules|6DCD88||IDA: TShip.AutoApplyMicroModules; 1 use
+func|F_TShip_AutoEquipInventory|6DD014||IDA: TShip.AutoEquipInventory; 1 use
+func|F_TShip_DropCargoUntilNotOverloaded|6DD374||IDA: TShip.DropCargoUntilNotOverloaded; 1 use
+func|F_TShip_JettisonCargoGoodsTowardTargetValue|6DE85C||IDA: TShip.JettisonCargoGoodsTowardTargetValue; 1 use
+func|F_OptimizeInventory|6DEF7C||IDA: TShip.OptimizeInventory; 1 use
+func|F_TShip_RepairHullAtLocation|6DF418||IDA: TShip.RepairHullAtLocation; 1 use
+func|F_TShip_ReloadWeaponAmmo|6DF580||IDA: TShip.ReloadWeaponAmmo; 1 use
+func|F_nd_artefact_use_degradation|6DF824||IDA: TShip_TickArtefactDecay; 1 use
+func|F_TShip_ApplyAfterburnerItemDegradation|6DF8C8||IDA: sub_769068; 1 use
+func|F_nd_ApplyItemDegradation|6DF93C||IDA: TShip_DamageItem; 1 use
+func|F_TShip_ImproveRandomEquipment|6DFF04||IDA: TShip.ImproveRandomEquipment; 1 use
+func|F_TShip_GenerateExtraWeapon|6E03D8||IDA: sub_769CD0; 1 use
+func|F_TShip_RestoreEssentialEquipment|6E07BC||IDA: TShip.RestoreEssentialEquipment; 1 use
+func|F_TShip_BuyEquipmentAtLocation|6E09A4||IDA: TShip.BuyEquipmentAtLocation; 1 use
+func|F_ScanForCollectableItems|6E1720||IDA: TShip.ScanForCollectableItems; 1 use
+func|F_QueueItemsWithinPickupRange|6E17D0||IDA: TShip.QueueItemsWithinPickupRange; 1 use
+func|F_TryCollectBestFloatingItem|6E1860||IDA: TShip.TryCollectBestFloatingItem; 1 use
+func|F_TShip_IsItemInPickupRange|6E1C44||IDA: TShip.IsItemInPickupRange; 1 use
+func|F_ShipRemovePickupTarget|6E2048||IDA: sub_76BDB8; 1 use
+func|F_TShip_ClearPickupTargets|6E2088||IDA: TShip.ClearPickupTargets; 1 use
+func|F_TShip_ClearRecentlyDroppedItems|6E24A8||IDA: sub_76C364; 1 use
+func|F_ShipChangeState|6E2534||real name (verified via IDA func_query on the current build): [also nextday_engine:F_TShip_OrderNone]
+func|F_TShip_OrderMove|6E2560||IDA: TShip.OrderMove; 1 use
+func|F_OrderApproach|6E27AC||real name: TShip.OrderJump (kr_addrs' old label is a misnomer) / EAX=ship,EDX=target,CL=fl [also nextday_engine:F_OrderJump]
+func|F_OrderJumpHole|6E2828||IDA: TShip.OrderJumpHole; 1 use
+func|F_TShip_OrderTeleport|6E28A0||IDA: TShip.OrderTeleport; 1 use
+func|F_OrderLanding|6E28F4||IDA: TShip.OrderLanding; 1 use
+func|F_BuildTrajectory|6E2968||real name: TShip.OrderTakeoff (kr_addrs' old label is a misnomer) / EAX=ship (== SITE_BUIL [also nextday_engine:F_TShip_OrderTakeoff]
+func|F_nd_order_follow_ship|6E2E30||IDA: TShip.OrderFollowShip; 1 use
+func|F_TShip_PrepareTurnMovement|6E2FD0||IDA: TShip.PrepareTurnMovement; 1 use
+func|F_nd_ship_process_movement|6E5C6C||IDA: TShip.ProcessMovementStep; 1 use
+func|F_ShipClearCompletedTakeoffOrHoleOrder|6E698C||IDA: sub_770FA0; 1 use
+func|ADDR_TShip_RepelFollowingShips|6E6B84||original (EAX=Self:TShip), static, 1 caller
+func|F_TShip_RebuildMovePath|6E7140||IDA: sub_77181C; 1 use
+func|F_TShip_BuildOrderMovementPath|6E72B4||IDA: TShip.BuildOrderMovementPath; 1 use
+func|F_nd_AppendTurningPath|6E836C||IDA: TShip.AppendTurningPath; 1 use
+func|F_nd_AppendHyperspaceTransitionPath|6E8E70||IDA: TShip.AppendHyperspaceTransitionPath; 1 use
+func|F_TShip_ClearMovementPath|6E9638||IDA: TShip.ClearMovementPath; 1 use
+func|F_TShip_GetSlotCount|6E9644||IDA: TShip.GetSlotCount; 1 use
+func|F_ShipCountActiveArtefacts|6EAB98||IDA: TShip.CountActiveArtefacts; 1 use
+func|F_nd_can_boost_artefact|6EAD84||IDA: TShip_ArtefactExBoost; 1 use
+func|F_TShip_ApplyNanoArtefactRepair|6EB7B8||IDA: TShip_NanoBot_RepairItem; 1 use
+func|F_NotifyFearCargoDrop|6EC628||IDA: TShip.NotifyFearCargoDrop; 1 use
+func|F_ShowMessageToPlayer|6EDB54||IDA: ShowMessageToPlayer; 1 use
+func|F_ScriptNextDay|6EFB4C||IDA: TShip.ScriptNextDay; 1 use
+func|F_TShip_GainExperience|6EFFFC||IDA: TShip.GainExperience; 1 use
+func|F_DepositCarriedNodes|6F01E0||IDA: TShip.DepositCarriedNodes; 1 use
+func|F_ShipGetEffectiveSkillLevel|6F0404||IDA: TShip.GetEffectiveSkillLevel; 1 use
+func|F_TPlayer_GetRangerRatingBand|6F0960||IDA: TShip.GetRangerRatingBand; 1 use
+func|F_TPlayer_CountActiveDiseases|6F0AB8||IDA: TPlayer_CountActiveIllnesses; 1 use
+func|F_TPlayer_CountActiveStimulants|6F0B78||IDA: TPlayer_CountActiveStimulants; 1 use
+func|F_TPlayer_HasDiseaseFromCurrentPlanet|6F0BC4||IDA: TPlayer_CheckIllnessAtCurrentPlanet; 1 use
+func|F_TPlayer_HasDiseaseFromCurrentDockedShip|6F0C6C||IDA: MB_TPlayer_CheckIllnessAtCurrentShip; 1 use
+func|F_TShip_IsHealthEffectActive|6F0D04||IDA: TShip_IsInfectionActive; 1 use
+func|F_TShip_SimulateNpcHealthEffects|6F0D24||IDA: TShip.SimulateNpcHealthEffects; 1 use
+func|F_IsFemaleHumanPilot|6F1728||IDA: TShip.IsFemaleHumanPilot; 1 use
+func|F_TShip_LaunchInterceptors|6F1B1C||IDA: sub_77D520; 1 use
+func|F_ShipClearIncomingInterceptors|6F1C4C||IDA: sub_77D680; 1 use
+func|F_TShip_GetHullEnergyRegeneration|6F1D00||IDA: sub_77D75C; 1 use
+func|F_TShip_HasScriptControl|6F1E24||IDA: TShip.HasScriptControl; 1 use
+func|F_TShip_GetOwnStatBonus|6F1EC8||EAX=Ship, DL=Kind -> EAX
+func|F_nd_add_combat_status_strength|6F204C||IDA: TShip.AddCombatStatusStrength; 1 use
+func|F_nd_reduce_combat_status|6F218C||IDA: TShip.ReduceCombatStatusStrength; 1 use
+func|F_TShip_ClearCombatStatusEffects|6F2200||IDA: TKling_ClearActiveEffects; 1 use
+func|F_TShip_DecayCombatStatusEffects|6F2244||IDA: TKling_TickActiveEffects; 1 use
+func|F_nd_combat_status_strength|6F2608||IDA: TShip.GetCombatStatusStrength; 2 uses
+func|F_ShipHasScriptStateText|6F2A20||IDA: sub_77E71C; 1 use
+func|F_ShipHasIndepScriptFaction|6F2A44||TShip.HasIndependentScriptFaction  / EAX=ship ->AL [also nextday_engine:F_HasIndependentScriptFaction]
+func|F_nd_ScriptItemsAct|6F2B98||IDA: TShip_ScriptItemsAct; 1 use
+func|F_ShipGetAttitude|6F3664||TShip_GetAttitude / EAX=subject, EDX=target -> AL 0..100 (SHIP_ATT hook inside)
+func|F_TPlanetCreate|728E2C||TPlanet.Create                   / EAX=class,DL=1 ->EAX
+func|F_PlanetInitAfter|72BEF0||TPlanet_InitAfterCreate          / EAX=planet,EDX=star
+func|F_TPlanet_TrySpawnDominator|73138C||IDA: TPlanet_NextDay_TrySpawnKling; 1 use
+func|ADDR_TPlanet_NextDay|7318BC||original (EAX=Self:TPlanet -> EAX)
+func|F_TPlanet_TryDispatchPirateAttacks|7336A8||IDA: TPlanet_ProcessPirateRaid; 1 use
+func|F_TPlanet_TrySpawnPirateBaseRaid|733C58||IDA: TPlanet_NextDay_PirateRaidGroup; 1 use
+func|F_TPlanet_InitializeFilmState|73417C||IDA: TPlanet.InitializeFilmState; 1 use
+func|F_PlanetAdvanceOrbitStep|7344C4||IDA: TPlanet_StepDayStart_new; 1 use
+func|F_TPlanet_PredictPosition|7345B0||IDA: TPlanet.PredictPosition; 1 use
+func|F_PlanetCalcParam|734674||TPlanet_CalcParam                / EAX=planet (sets +0x75)
+func|F_TPlanet_UpdateMarketState|734690||IDA: TPlanet_UpdateTradeGoods; 1 use
+site|SITE_ECOMARKET_SHORTAGE|734879||UpdateMarketState: shortage divisor on ST0, base price at [ESP], goods row in ESI
+site|SITE_ECOMARKET_STOCK|734C0E||UpdateMarketState: stock-change roll EAX=1..100, factor [ESP+08h], step [ESP+10h]
+func|F_TPlanet_TryTriggerEconomicEvent|735084||IDA: TPlanet.TryTriggerEconomicEvent; 1 use
+func|F_PlanetHandleAsteroidImpact|736268||IDA: sub_78EB64; 1 use
+func|F_MB_TObject_GetDisplayName|7367A4||IDA: MB_TObject_GetDisplayName; 1 use
+func|F_GetOrbitPos|73684C||TPlanet_GetCurrentOrbitPos       / EAX=planet,EDX=@out[2] [also nextday_engine:F_TPlanet_GetPosition]
+func|F_TPlanet_CalculateBasePopulation|73719C||IDA: TPlanet_CalcMaxPopulation; 1 use
+func|F_TPlanet_TryResetSurfaceLootAfterLongAbsence|737888||IDA: TPlanet.TryResetSurfaceLootAfterLongAbsence; 1 use
+func|F_TPlanet_AdvanceInventionProgress|737AE8||IDA: TPlanet_ApplyInventionBoost; 1 use
+func|F_TTransport_SelectEnemyShipInStar|5AE4B8||EAX=transport; push ebp;mov ebp,esp;add esp,-10h; EnemyShip=+3F4
+func|F_TRanger_ApplyAttackReputation|717848||TRanger.ApplyAttackReputationChanges EAX=killer EDX=victim [stack]Severity:double; push ebp;mov ebp,esp;add esp,-30h
+func|F_TPlanet_BuyRanger|737D2C||IDA: TPlanet_BuyRanger; 1 use
+func|F_TPlanet_SpawnTransport|737E60||IDA: TPlanet_BuyTransport; 1 use
+func|F_TPlanet_BuyPirate|737F40||IDA: TPlanet_BuyPirate; 1 use
+func|F_TPlanet_BuyWarrior|738034||IDA: TPlanet_BuyWarrior; 1 use
+func|F_TPlanet_BuyFlagship|738394||IDA: TPlanet_BuyBigWarrior; 1 use
+func|F_PlanetRelToRanger|738FA0||TPlanet's per-ranger AttitudeList/ EAX=planet,EDX=idx ->EAX (&0x7F)
+func|F_TPlanet_ChangeRelationToRanger|739430||IDA: TPlanet_AdjustRelationToRanger; 1 use
+func|F_PlanetGetAttitude|739578||TPlanet_GetAttitudeToShip / EAX=planet, EDX=ship -> AL (PLANET_ATT hook inside)
+func|F_TPlanet_HasHostileShipsInSystem|739D74||IDA: TPlanet_HasHostileShips; 1 use
+func|F_TPlanet_RefreshEquipmentShopInventory|73A370||IDA: TPlanet_UpdateEquipmentShop; 1 use
+func|F_AsteroidRespawnIfOutsideSystem|7281F8||IDA: TAsteroid.RespawnIfOutsideSystem; 1 use
+func|F_AsteroidPrepareTurnMovement|728228||IDA: sub_797248; 1 use
+func|F_AsteroidAdvanceOrbitStep|728278||IDA: sub_7972B4; 1 use
+func|F_AsteroidRespawn|7282C0||IDA: sub_797310; 1 use
+func|ADDR_TGalaxy_NextDay|7D63A8||original (EAX=Self:TGalaxy)
+func|ADDR_TGalaxy_TransferShipsInTransit|7D7780||EAX=Self:TGalaxy
+func|F_GalRebuildStarDist|7D78C4||TGalaxy.RebuildStarDistances (IDB name TGalaxy_RecalcShipsParams) / EAX=galaxy
+func|F_GalaxyIdToPlanet|7D7B34||IDA: TGalaxy_IdToPlanet; 1 use
+func|F_TGalaxy_FindHoleInStarByKind|7D8904||IDA: TGalaxy.FindHoleInStarByKind; 1 use
+func|F_TStarCreate|7DD268||TStar_Create                     / EAX=class,DL=1 ->EAX
+func|F_StarInitProps|7DD4C0||TStar_InitProperties             / EAX=star,DL=isStory
+func|F_StarPruneWeaponTargetsAfterTurn|7E0524||IDA: TStar_ProcessAITargets_0; 1 use
+func|F_nd_MarkConnectedCombatEvents|7E06CC||IDA: TStar.MarkConnectedCombatEvents; 1 use
+func|F_nd_DropMinerals|7E074C||IDA: TStar.DropMinerals; 1 use
+func|F_nd_ProcessPlayerAsteroidKill|7E0B54||IDA: TStar_AsteroidKill_HandleReward; 1 use
+func|F_TStar_ClearTargetReferences|7E0F68||IDA: TStar_CleanupShipReferences; 1 use
+func|F_StarClearShipReferences|7E11D8||IDA: TStar.ClearShipReferences; 1 use
+func|F_TStar_ClearItemReferences|7E145C||IDA: TStar.ClearItemReferences; 1 use
+func|F_StarHandleObjectLeavingStar|7E185C||IDA: TStar.HandleObjectLeavingStar; 1 use
+func|F_TStar_AvoidShipPathCollisions|7E1CF0||IDA: TStar.AvoidShipPathCollisions; 1 use
+func|F_TStar_ProcessItemScripts|7E2BBC||IDA: TStar.ProcessItemScripts; 1 use
+func|F_EstimatePlayerTravelTurns|7E317C||IDA: sub_7B2624; 1 use
+func|F_GalConTiers|7E34E8||TGalaxy.InitializeConstellationDistanceTiers (IDB: ..PropagateConstellationProximity_FromB
+func|F_BuildDistList|7E3660||TGalaxy_BuildStarDistLists         / EAX=gal
+func|F_BuildBoundary|7E3B10||TGalaxy_BuildSectorBoundary        / EAX=gal,EDX=idx
+func|F_ValidateAll|7E3D08||Galaxy_ValidateAllConstellations   / EAX=gal ->AL
+func|F_AssignStars|7E3D50||TGalaxy_AssignStarsToConstellations/ EAX=gal,EDX=tree
+func|ADDR_GenerateConstellationsAndStars|7E40B4||
+func|F_TConsCreate|7E8C40||TConstellation_Create_0            / EAX=meta,DL=1 ->EAX
+func|F_SetOutline|7E97A8||
+func|F_InitStars|7E9870||TConstellation_InitStars           / EAX=con,EDX=star
+func|F_AddNeighbor|7E988C||
+func|F_ClearLists|7E98FC||TConstellation_ClearLists          / EAX=con
+func|F_ClearStars|7E9944||TConstellation_ClearStarsList      / EAX=con
+func|F_RecalcRect|7E9964||TConstellation_RecalcRect          / EAX=con ->ST0 (area)
+func|F_BuildConLines|7E9DC4||TConstellation_BuildFigureLines  / EAX=con ->AL (con.Stars -> con+0x44)
+func|F_PointInSector|7EA070||TConstellation_PointInSector_0     / EAX=con,EDX=@pt ->AL
+func|F_PointNearBnd|7EA3F4||TConstellation_PointNearBoundary   / EAX=con,EDX=@pt ->AL
+func|F_ChainEdges|7EA474||TConstellation_ChainPBoundEdges    / EAX=con
+func|F_SectorToString|7EA554||Galaxy_SectorToString_new        / EAX=con,EDX=&outWStr (== SITE_SECTORNAME)
+func|F_TGalaxy_CountEligibleRangers|7EA7A8||IDA: TGalaxy.CountEligibleRangers; 1 use
+func|F_TGalaxy_RefreshRangerWealthStats|7EA7E0||IDA: TGalaxy.RefreshRangerWealthStats; 1 use
+func|F_TGalaxy_RefreshRangerStrengthStats|7EA988||IDA: TGalaxy_CalcRangersStrength; 1 use
+func|F_TGalaxy_RefreshRangerRatingPlaces|7EAB14||IDA: TGalaxy.RefreshRangerRatingPlaces; 1 use
+func|F_TGalaxy_CountFactionStars|7EAD18||IDA: TGalaxy.CountFactionStars; 1 use
+site|SITE_DOMSPAWN_COUNT|738552||TPlanet_BuyRandomKling: call TGalaxy.CountFactionStars(EAX=galaxy, DL=dominators); weighted subtype selector
+func|F_TGalaxy_GetFactionControlPercent|7EAD6C||IDA: TGalaxy_PercentOwnersSystem; 1 use
+func|F_FormatTurnDateInto|7EB374||IDA: MB_TGalaxy_FormatDate; 1 use
+func|F_TGalaxy_PrunePlanetNews|7EB6DC||IDA: sub_7BB748; 1 use
+func|F_TGalaxy_UpdateConstellationMilitaryStats|7EB764||IDA: sub_7BB7FC; 1 use
+func|F_TGalaxy_RefreshTechLevel|7EB83C||IDA: TGalaxy_RecalcTechLevel; 1 use
+func|F_TGalaxy_ComputeGlobalGoodsPriceBands|7EBC08||IDA: TGalaxy.ComputeGlobalGoodsPriceBands; 1 use
+func|F_GalaxyScaleIntByTechLevel|7EBE1C||IDA: Galaxy_ScaleByGTL; 1 use
+func|F_GalaxyIsDominatorSeriesUnresolved|7ECABC||IDA: TGalaxy.IsDominatorSeriesUnresolved; 1 use
+func|F_GalaxyHasUnresolvedDominatorSeries|7ECAF0||IDA: TGalaxy.HasUnresolvedDominatorSeries; 1 use
+func|F_ComputeScaledMiniMoney|7ECEF8||IDA: TGalaxy.ComputeScaledMiniMoney; 2 uses
+func|F_GalaxyMoney_Small|7ECF68||IDA: GalaxyMoney_Small; 1 use
+func|F_GalaxyMoney_Average|7ECFD8||IDA: GalaxyMoney_Average; 1 use
+func|F_GalaxyMoney_Big|7ED048||IDA: GalaxyMoney_Big; 1 use
+func|F_TGalaxy_ProcessStationSpawning|7ED78C||IDA: sub_7BDE78; 1 use
+func|F_TGalaxy_TryCreateLiberationGroup|7EF168||IDA: TGalaxy_SpawnWarriorLiberatorGroup_Build; 1 use
+func|F_TGalaxy_TryDispatchMilitaryBaseToEnemyStar|7EF7A8||IDA: TGalaxy.TryDispatchMilitaryBaseToEnemyStar; 1 use
+func|F_GalaxyFindMilitaryBaseInTransit|7EFDA4||IDA: TGalaxy.FindMilitaryBaseInTransit; 1 use
+func|F_TGalaxy_ApplyWingmanLeadershipPenalty|7F03AC||IDA: sub_7C0E6C; 1 use
+func|F_TGalaxy_ComputeRangerSpawnQuotas|7F0880||IDA: sub_7C13E0; 1 use
+func|F_TGalaxy_PruneExpiredGalaxyEvents|7F0B24||IDA: TGalaxy.PruneExpiredGalaxyEvents; 1 use
+func|F_TGalaxy_GetCoalitionToPirateSystemRatio|7F0B70||IDA: TGalaxy.GetCoalitionToPirateSystemRatio; 2 uses
+func|F_GalaxyGetEffectiveDifficultyLevel|7F0BBC||IDA: TGalaxy.GetEffectiveDifficultyLevel; 1 use
+func|F_TGalaxy_GetTurnsBetweenLiberationGroups|7F0DFC||IDA: TGalaxy.GetTurnsBetweenLiberationGroups; 1 use
+func|F_TGalaxy_GetExtraRangerCount|7F11B8||IDA: TGalaxy.GetExtraRangerCount; 1 use
+func|F_GalaxyIsStationShopUpdateEnabled|7F12F8||IDA: TGalaxy.IsStationShopUpdateEnabled; 1 use
+func|F_StarRefreshDerivedStats|7F1478||IDA: TStar.RefreshDerivedStats; 1 use
+func|F_StarPrepareDay|7F2E50||TStar_PrepareDayData_0           / EAX=star
+func|F_TStar_RefreshMovementStepParameters|7F2E68||IDA: TStar.RefreshMovementStepParameters; 1 use
+func|F_TStar_ComputeMapDiameter|7F2ED0||IDA: TStar.ComputeMapDiameter; 1 use
+func|F_StarFactionCnt|7F2F50||sub_861940 (divisor being guarded)         / EAX=star ->EAX
+func|F_TStar_CountEligibleRangersInSpace|7F3128||IDA: TStar.CountEligibleRangersInSpace; 1 use
+func|F_TStar_CntPowerPirate|7F3388||IDA: TStar_CntPowerPirate; 1 use
+func|F_StarVisible|7F3A84||sub_8626C0 (TStar faction-count-present predicate) / EAX=star ->AL
+func|F_StarCachedFactionStrengthX|7F3A90||IDA: TStar.GetCachedFactionStrength; 1 use
+func|F_TStar_TryGenerateSystemNews|7F4218||IDA: TStar.TryGenerateSystemNews; 1 use
+func|ADDR_TStar_NextDay|7F5698||original (EAX=Self:TStar, DL=RecordFilm)
+func|F_GoodsCreate|6F56F0||IDA: TGoods.Create; 1 use
+func|F_ItemGetGraphObject|6F6164||IDA: TItem.GetGraphObject; 1 use
+func|F_ItemReleaseGraphObject|6F6F2C||IDA: sub_7F0060; 1 use
+func|F_ItemCalculateRepairCost|6F8098||IDA: TItem.CalculateRepairCost; 1 use
+func|F_TEquipment_GetLevel|6F90C0||EAX=Item -> EAX (static)
+func|F_TEquipment_GetStatBonus|6F9CF0||EAX=Item, DL=Kind -> EAX (static)
+func|F_CalcStarThr|6FD98C||Galaxy_CalcStarDistThreshold       / EAX=size,EDX=1 ->EAX
+func|F_WeaponGetShotDelayFactor|7068C8||IDA: sub_801BB8; 1 use
+func|F_WeaponGetShotCount|706D1C||IDA: TWeapon_ShotCount; 1 use
+func|F_TWeaponAttackCount|706DC4||IDA: TWeapon_AttackCount; 1 use
+func|F_GoodsDrop_PlaceInSpace|706EE8||IDA: GoodsDrop_PlaceInSpace; 1 use
+func|F_CountableCanMerge|707954||IDA: sub_802FFC; 1 use
+func|F_CountableMerge|7079AC||IDA: sub_803078; 1 use
+func|F_UselessItemIsDominatorRemains|708B74||IDA: sub_804414; 1 use
+func|F_TArtefact_Create|70DC34||IDA: TArtefact.Create; 1 use
+func|F_nd_init_tranclucator|70EFF4||IDA: TArtefactTranclucator_PackShip; 1 use
+func|F_nd_film_camera|7832E8||IDA: sub_80D31C; 1 use
+func|F_FilmContainsObject|78363C||IDA: sub_80D7C4; 1 use
+func|F_nd_film_addobject|78388C||IDA: sub_80DC28; 1 use
+func|F_FilmSetObjectPosition|783904||IDA: TFilm_OrderMove; 1 use
+func|F_FilmSetObjectAlpha|783998||IDA: sub_80DD90; 1 use
+func|F_FilmSetObjectAngle|7839E0||IDA: TFilm_OrderGraphConnect; 1 use
+func|F_FilmAdvanceObjects|783A28||IDA: sub_80DE60; 1 use
+func|F_FilmSetWeaponHit|783B44||IDA: sub_80E004; 1 use
+func|F_FilmSetWeaponEndpoints|783BA4||IDA: sub_80E08C; 1 use
+func|F_FilmSetDestructionEffect|783BF4||IDA: sub_80E100; 1 use
+func|F_FilmAttachObject|783C68||IDA: sub_80E1C8; 1 use
+func|F_FilmDetachObject|783CA4||IDA: sub_80E228; 1 use
+func|F_FilmReleaseObject|783CE0||IDA: sub_80E288; 1 use
+func|F_FilmReleaseWeaponEffects|783CF4||IDA: sub_80E2BC; 1 use
+func|F_FilmCloseGate|783D98||IDA: sub_80E3E4; 1 use
+func|F_FilmSetGateState|783DAC||IDA: sub_80E418; 1 use
+func|F_FilmSetGateSize|783DCC||IDA: sub_80E454; 1 use
+func|F_FilmSetHoleState|783E0C||IDA: sub_80E4CC; 1 use
+func|F_FilmSetObjectText|783E2C||IDA: sub_80E508; 1 use
+func|F_FilmBeginTrailingEffects|783ED4||IDA: sub_80E604; 1 use
+func|F_FilmPlayPickupSound|783EE0||IDA: sub_80E62C; 1 use
+func|ADDR_SIM_TURNS_IMM|5BF3F5||the 12Dh(301) dword operand of the settle-loop bound cmp
+func|F_nd_race_to_owner|78F2D8||IDA: RaceToOwner; 1 use
+func|F_nd_owner_to_film_color|78F4C4||IDA: sub_82DFE4; 1 use
+func|F_nd_localized_text|7905DC||IDA: LocalizedText; 1 use
+func|F_MB_CT|790804||IDA: MB_CT; 1 use
+func|F_PostPickedVariant|790EA4||IDA: PickLocalizedTextVariant; 3 uses
+func|F_sub_838FD4|78674C||IDA: sub_838FD4; 2 uses
+func|F_ReleaseSpaceObject|786758||IDA: sub_838FF8; 1 use
+func|F_IsAttachedToSpace|786820||IDA: sub_839134; 1 use
+func|F_GetEl|7B1F08||GetEl (non-throwing)             / EAX=blk,EDX=path,CL=raise ->EAX/0
+func|F_ParGet|7B242C||Par_Get_0    / EAX=blockRoot,EDX=path,ECX=&outWStr
+func|F_ParCheck|7B258C||sub_828280   / EAX=blockRoot,EDX=path ->EAX (count>0?)
+func|F_BlockPathGet|7B2DEC||IDA: TBlockParEC.BlockPath_Get; 1 use
+func|F_BlockGet|7B2F2C||Block_Get                        / EAX=root,EDX=name ->EAX
+func|F_MB_TSoundManager_Play|4C9CC8||IDA: MB_TSoundManager_Play; 1 use
+func|F_ReleaseAllTextures|4CA130||sub_84F708: ReleaseAllTextureSurfaces (no args), called by ContinueClicked
+func|F_nd_pack_rgb|7B8D9C||IDA: sub_865340; 1 use
+func|F_CheckMemoryUsage|7B0A48||IDA: CheckMemoryUsage; 1 use
+func|F_AllocEC|7B0E74||IDA: sub_86E598; 1 use
+func|F_FreeEC|7B1314||IDA: sub_86EAA8; 1 use
+func|F_EtherIdsGetCount|799B20||IDA: sub_86F288; 1 use
+func|F_EtherIdsGetTextAt|799B34||IDA: sub_86F2C0; 1 use
+func|F_ParToInt|79A2CC||sub_7FBC9C -- THE VANILLA WideString->int converter (feature.cpp's
+func|F_RandInt|802014||Galaxy_RandInt                     / EAX=lo,EDX=hi ->EAX
+func|F_Rnd|80203C||IDA: Rnd; 1 use
+func|F_SeededRandomUnitFloatX|8020D4||IDA: RndFloat_0_1; 2 uses
+func|F_SeededRandomFloatRange|802160||IDA: RndFloat; 1 use
+func|F_RandRange|802210||RandRange                          / EAX=lo,EDX=hi,ECX=&seed ->EAX [also nextday_engine:F_RandRangeState]
+func|F_nd_rand_float_range|8022A0||IDA: MB_RandDouble; 2 uses
+func|F_NextRandomUnitFloat|80236C||IDA: NextRandomUnitFloat; 2 uses
+func|F_WrapHeadingDegrees|80276C||IDA: sub_872AE0; 1 use
+func|F_Dist2|80348C||IDA: Dist2 = PointDistance(A,B): EAX=&A, EDX=&B -> ST0 (double-rounded)
+func|F_RemapClamped|803544||IDA: RemapClamped; 2 uses
+site|SITE_ARCADE_PROGRESS_DAMAGE|65E5E0||6ADF851C TabHit.ApplyDamage calls F_RemapClamped for the 5..70 Keller encounter damage scale; call target verified in IDA
+func|F_nd_format_text1|80373C||IDA: sub_873B88; 1 use
+func|F_MB_WStr_FormatReplace2|8037F8||IDA: MB_WStr_FormatReplace2; 1 use
+func|F_MB_ShuffleIndex|803CCC||IDA: MB_ShuffleIndex; 1 use
+func|F_ShuffleIndex|803CE0||Galaxy_ShuffleIndex                / EAX=val,EDX=lo,ECX=hi ->EAX
+alias|ADDR_TShip_CalculateAttackStrength_Cont|6C9D7E|ADDR_TShip_CalculateAttackStrength|6|
+alias|ADDR_TShip_GetTotalStatBonus_Cont|6D7192|ADDR_TShip_GetTotalStatBonus|6|first instruction after that 6-byte prologue
+alias|ADDR_TShip_SelectBestUnequippedWeapon_Cont|6D8506|ADDR_TShip_SelectBestUnequippedWeapon|6|
+site|SITE_SPRITE_FP1|4B881C||call in sub_4951F8 (HW blit path -- the crashing one)
+site|SITE_SPRITE_FP2|4BA017||call in sub_496810 (TRotateImage5GI.Draw, SW path)
+site|SITE_SPRITE_FP3|4BA08E||call in sub_496810 (TRotateImage5GI.Draw, SW path)
+site|SITE_SPRITE_SF1|5CCE78||call in sub_4EF564
+site|SITE_SPRITE_SF2|5CD474||call in sub_4EFCB8
+site|SITE_SPRITE_SF3|5CD490||call in sub_4EFCB8
+site|SITE_SHIP1|5B30B4||TKling.NextDay -> inherited
+site|SITE_CHAMELEON_ADDR|5B78DC||
+site|SITE_MB_SCRIPTS_ADDR|63AB8F||
+site|SITE_SHIP2|5B8BC5||TTranclucator.NextDay -> inherited
+site|SITE_SIM_LAYOUT_ADDR|5BC104||
+site|SITE_SIM_REVEAL_ADDR|5BC894||
+site|CALL_HIDELOAD_AT|674D86||
+site|SITE_STARMAP_XFORM_ADDR|675062||
+site|SITE_HIDE_SECTOR_BODY_ADDR|6750FB||
+site|CALL_ADDPARENTLINE_AT|67542A||
+site|SITE_HIDE_SECTOR_NAME_ADDR|675490||
+site|SITE_HIDE_STAR_ADDR|6758F5||
+site|DIV_CALL_AT|675C3D||
+site|CALL_CFGJUMP_AT|676C7E||
+site|SITE_CANLAND_CLICK_ADDR|766C1A||
+site|SITE_CANLAND_ORDER_ADDR|768995||
+site|SITE_SHIP3|69C139||sub_715FD0
+site|SITE_LOOTDROP_NULLGUARD_ADDR|6A0F21||TRuins.GenerateEquipmentOffer, after the prologue pushes: mov [ebp-8],ecx; mov [ebp-4],edx (a3 = the source planet is still in ECX here; O+ build)
+site|SITE_CANLAND_ADDR|715A08||
+site|SITE_SHIP4|73E180||MB_TNormalShip_PreDaySetup
+site|SITE_ORDER_APPROACH_ADDR|6E27AC||
+site|SITE_BUILD_TRAJ_ADDR|6E2968||
+site|SITE_SHIP_ATT_ADDR|6F3664||
+site|SITE_RAIDGROUP_NULLGUARD_ADDR|733FEC||
+site|SITE_PLANET_ATT_ADDR|739578||
+site|SITE_STAR1|7D669F||call site in TGalaxy.NextDay
+site|SITE_STARBLK_A_ADDR|7DD500||
+site|SITE_STARBLK_B_ADDR|7DD51F||
+site|SITE_CALL_THREAD|7E1737||planet call site in TThreadCalc_ProcessPlanetShipStep
+site|SITE_SECTORNAME_ADDR|7EA554||
+site|SITE_CNTOWNERS_ADDR|7EAD18||
+site|SITE_PCTOWNERS_ADDR|7EAD6C||
+site|SITE_RUINS_CLUSTERGATE_ADDR|7EDA87||
+site|SITE_CUSTOM_BATTLE_ADDR|7F1EF9||
+site|CUSTOM_BATTLE_TAKE|7F1EFF||stock branch body (star-tag check, Battle:=1)
+site|CUSTOM_BATTLE_SKIP|7F1F14||stock "no custom present" continuation
+site|SITE_TAGGED_BATTLE_ADDR|7F1F20||
+site|TAGGED_BATTLE_STORE|7F1F35||
+site|SITE_REPEL|7F6C2D||its only call site: TStar.NextDay Stage 13 (film)
+site|SITE_CALL_STAR|7FDEF5||planet call site in TStar.NextDay
+site|SITE_STAR2|6F3A02||call site in sub_7E4970
+site|SITE_TRANSIT_PLAYER|6F3A3A||player-star job (sub_7E4970)
+site|SITE_GAL1|6F3C26||call sites in sub_7E4BC4
+site|SITE_GAL2|6F3D1F||
+site|SITE_TRANSIT_GALAXY|6F3D2B||galaxy job, right after TGalaxy.NextDay
+site|SITE_ENDGAME_TAG_ADDR|5BDE4B||
+site|SITE_INITPROPS_NEUTRAL_ADDR|5BDE54||
+site|SITE_ENDGAME_STAR_ADDR|5BE0DC||
+site|SITE_SIM_PRELOOP_ADDR|5BF3A0||
+site|SITE_SIM_TICK_ADDR|5BF3D6||
+site|SITE_SIM_SETDATE_ADDR|5BF3FB||
+site|SITE_SPRITE_SF4|65C537||call in TShip2SE_Connect
+site|SITE_SPRITE_SF5|65D73F||call in sub_82298C
+site|SITE_SPRITE_SF6|65D7E5||call in sub_82298C
+global|D_data_413F74|413F74||IDA: off_413F74; 2 uses
+global|P_META_POLY|7CDF94||dword: metaclass of TPolygon2D
+global|CR_TSPath|4D8FA4||IDA: off_4DB4E0; 1 use
+global|CR_TMissile|5CD610||IDA: off_4EFF88; 1 use
+global|CR_TCustomMissile|5CD678||IDA: off_4EFFF0; 1 use
+global|CR_TPirate|599264||IDA: off_50CB04; 1 use
+global|CR_TWarrior|5A2AC4||IDA: off_5175C8; 1 use
+global|K_Ext_0_002|5A4240||IDA: tbyte_518F30; 1 use
+global|K_Ext_0_0025|5A4508||IDA: tbyte_51923C; 1 use
+global|K_Ext0001|74DC70||IDA: tbyte_58B250; 1 use
+global|K_Ext095|74DD08||IDA: tbyte_58B2E8; 1 use
+global|K_Ext001|74DD2C||IDA: tbyte_58B30C; 1 use
+global|K_Ext04|74DE04||IDA: tbyte_58B3E4; 1 use
+global|K_Ext08_PlayerCopy|74DE10||IDA: tbyte_58B3F0; 1 use
+global|CR_TKling|5B1298||IDA: off_5E8168; 1 use
+global|CR_TScriptShip|645974||IDA: off_64C2B4; 1 use
+global|CR_TTranclucator|5B80D8||IDA: off_65C5FC; 1 use
+global|CR_TWeaponSE|787D88||IDA: off_69CDD0; 1 use
+global|CR_TEFilmEnd|785CA0||IDA: off_6A15D4; 1 use
+global|CR_TEObjInfo|501620||IDA: off_6A2128; 1 use
+global|CR_TRuins|69A35C||IDA: off_713DC8; 1 use
+global|K_Ext_0_001|69C9D8||IDA: tbyte_7169C4; 2 uses
+global|K_Ext_1_37|69C9F8||IDA: tbyte_7169E4; 1 use
+global|K_Ext_1_12|69CA10||IDA: tbyte_7169FC; 1 use
+global|P_TRangerClassRef|710C24||dword: TRanger classref slot (single deref -> classref) [also nextday_engine:CR_TRanger]
+global|CR_TNormalShip|73D74C||IDA: off_73D7BC; 1 use
+global|CR_TShip|6C26A0||IDA: off_747BC4; 1 use
+global|K_Ext03|6C8BA4||IDA: tbyte_74EFC8; 1 use
+global|K_Ext01|6C8BB0||IDA: tbyte_74EFD4; 1 use
+global|ADR_TPlanetCls|728C0C||dword: metaclass of TPlanet
+global|CR_TAsteroid|727F34||IDA: off_796E9C; 1 use
+global|P_META_CONS|7CFE0C||dword: metaclass of TConstellation
+global|CR_TStar|7CFF78||IDA: off_79C6A0; 1 use
+global|K_Ext08|7D6B4C||IDA: tbyte_7A4528; 2 uses
+global|K_Ext066|7D6B58||IDA: tbyte_7A4534; 1 use
+global|P_DYNARR_TI|7E4090||dword: dynamic-array typeinfo (byte-array of visited[])
+global|D_SWeaponNoGraph|7FE45C||IDA: aWeaponNograph_5; 1 use
+global|D_SWeaponAsteroid|7FE4B4||IDA: aWeaponAsteroid_2; 1 use
+global|D_SWeaponAuraEffect|7FE54C||IDA: aWeaponAuraeffe_2; 1 use
+alias|D_SWeaponStar|7FE584|D_SWeaponAuraEffect|38|string literal "Weapon.Star", the next literal of the same string pool (no unique code signature)
+alias|D_SWeaponShock|7FE5A0|D_SWeaponAuraEffect|54|string literal "Weapon.Shock" (same pool)
+alias|D_SWeaponKamikaze|7FE5C8|D_SWeaponAuraEffect|7C|string literal "Weapon.Kamikaze" (same pool)
+global|D_SWeaponRadialEffect|7FE5EC||IDA: aWeaponRadialef_0; 1 use
+global|D_SWeaponPDTurret|7FE628||IDA: aWeaponPdturret_0; 1 use
+global|D_aPlayerdeath_6|7FE65C||IDA: aPlayerdeath_6; 1 use
+global|D_aStationdestroy|7FE678||IDA: aStationdestroy; 1 use
+global|CR_TItem|6F4664||IDA: off_7ED600; 1 use
+global|CR_TEquipment|6F46F4||IDA: off_7ED690; 1 use
+global|CR_TEngine|6F48F8||IDA: off_7ED894; 1 use
+global|CR_TWeapon|6F4CCC||IDA: off_7EDC68; 1 use
+global|CR_TCustomWeapon|6F4D74||IDA: off_7EDD10; 1 use
+global|CR_TGoods|6F4E24||IDA: off_7EDDC0; 1 use
+global|CR_TCountableItem|6F4EA4||IDA: off_7EDE40; 1 use
+global|CR_TEquipmentWithActCode|6F4FF0||IDA: off_7EDF8C; 1 use
+global|CR_TUselessItem|6F50A0||IDA: off_7EE03C; 1 use
+global|CR_TCistern|6F5158||IDA: off_7EE0F4; 1 use
+global|CR_TArtefact|6F5410||IDA: off_7EE3AC; 1 use
+global|CR_TArtefactTranclucator|6F556C||IDA: off_7EE508; 1 use
+global|G_ClearPlayerEquipmentBrokenThisTurn|80FFA8||IDA: MB_g_RangerDayFlag; 1 use
+global|G_data_87CCE0|813090||IDA: dword_87CCE0; 1 use (ReservedMessageCounter; was mis-mapped to the ScriptTemplates slot 813AE4 in the O+ migration -> the port incremented that slot: 2026-10-14)
+global|G_data_87CCE4|813094||IDA: dword_87CCE4; 1 use
+global|G_CameraSpeed|8130A4||IDA: dword_87CCF4; 1 use
+global|G_FastCameraSpeed|8130A8||IDA: dword_87CCF8; 1 use
+global|P_GalCntStars|8101CC||int: GalaxyCountStars (defensive bump)
+global|P_LangMapY|8101D0||int: Lang Constellations.GalaxySizeY (direct; == **P_MAPY)
+global|P_LangMapX|8101D4||int: Lang Constellations.GalaxySizeX (direct; == **P_MAPX)
+global|G_PreviousFilmActivityPtr|8130E8||IDA: off_8830E8; 1 use
+global|G_FuelArtefactBase|8131C8||IDA: gvar_008821C8; 1 use
+global|G_data_8831E8|8131E8||IDA: gvar_008821E8; 1 use
+global|G_TamperObject|813218||IDA: gvar_00882218; 1 use
+global|ADR_ITEMSIZEMULT_FLD|813234||= ADR_ITEMSIZEMULT($883224) + 0x10: float mult4
+global|G_data_8832A0|8132A0||IDA: off_8832A0; 1 use
+global|G_WearMassMax|8132B0||IDA: gvar_008822B0; 1 use
+global|P_ScrollStepCell|8132BC||dword -> int ScrollStep  (UserSettings, space camera)
+global|P_FUELTANK|8132FC||dword: ptr to int (avg fuel tank size)
+global|P_GameHwndCell|813324||dword -> HWND variable (deref twice)
+global|G_WearMassMin|813338||IDA: gvar_00882338; 1 use
+global|P_MAPY|8133E4||dword: ptr to map height (Y)
+global|G_FilmHistoryObj|8133E8||IDA: off_8833E8; 1 use
+global|G_OwnerInfo|813460||owner table ptr; +owner*0x20+0x1C = colour WideString ptr
+global|G_TerronShip|813488||IDA: Terron_p; 1 use
+global|G_AutoBattleShip|8134AC||IDA: AutoBattleShip; 2 uses
+global|P_CamCenter|8134FC||float[2]: galaxy-map camera centre (units)
+global|G_ItemExplosionRadiusSquared|81351C||IDA: gvar_0088251C; 1 use
+global|G_FuelArtefactBoost|813534||IDA: gvar_00882534; 1 use
+global|PP_SCREENX|813584||ptr->int: intro/MCW layout vertical shift (full)   (names swapped vs role, see simstart.cp
+global|G_CaptainHealthDef|8135F4||IDA: mIllness; 1 use
+global|P_NGGalaxy|81363C||dword -> (dword -> TGalaxy); new-game path (endgame star pick)
+global|PP_SCREENY|8136C8||ptr->int: intro/MCW layout horizontal shift (/2)
+global|P_ScrollSenseCell|813718||dword -> int ScrollSense (edge-scroll margin, px)
+global|G_PointDefensePassCount|813784||IDA: gvar_00882784; 1 use
+global|G_DifficultyFactor34|8137EC||IDA: g_DifficultyTable; 3 uses
+global|G_BombDamageRadius|8137F4||IDA: gvar_008827F4; 1 use
+global|G_NonTargetableStationMaskPirates|8137FC||IDA: off_8837FC; 1 use
+global|G_PlayerAutomaticControl|813804||IDA: off_883804; 1 use
+global|G_OwnerInCoalitionMask|813840||IDA: g_PerOwnerBitmask; 2 uses
+global|G_SetSimulationContext|813884||IDA: off_883884; 1 use
+global|G_data_8838C0|8138C0||IDA: gvar_008828C0; 1 use
+global|P_MAPX|8138C4||dword: ptr to map width  (X)
+global|G_ProgramDuration|813908||IDA: off_883908; 1 use
+global|ADR_RaceAttitude|813938||g_RaceAttitudeMatrix, byte[8][8]
+global|G_PointDefenseBaseRange|81393C||IDA: gvar_0088293C; 1 use
+global|G_EngineArtefactBase|813A3C||IDA: gvar_00882A3C; 1 use
+global|G_PlanetRacePirateFactor|813A80||IDA: g_PerRace_GameParams_p; 1 use
+global|G_ScriptTemplates|813AE4||IDA: gvar_00882AE4; 1 use
+global|G_KellerShip|813AFC||IDA: Keller_p; [cell] points to aKling.KellerShip cell, [[cell]] is the ship; ApplyDamage @6BDB52 loads cell then compares EBX with [cell]
+global|G_ScoreScreenObj|813B5C||IDA: gvar_00882B5C; 1 use
+global|G_BlazerShip|813BAC||IDA: Blazer_p; 1 use
+global|P_CurScreenIdPtr|813BF4||-> byte CurrentScreenId (7 = planet quest screen) [also nextday_engine:G_CurrentScreenId]
+global|G_MB_medPolice_withPlayer_flag|813C50||IDA: MB_medPolice_withPlayer_flag; 1 use
+global|G_PointDefenseBonusRange|813CB0||IDA: gvar_00882CB0; 1 use
+global|G_CurrentPixelFormat|813D08||IDA: gvar_00882D08; 1 use
+global|G_PlayerStarDayPrepared|813D5C||IDA: off_883D5C; 1 use
+global|G_CurrentFilm|813D74||IDA: g_FilmList; 1 use
+global|G_EngineArtefactBoost|813D8C||IDA: gvar_00882D8C; 1 use
+global|BLK_PP|813EB0||[*]->[*]-> loaded Lang config root (Constellations etc.)
+global|G_TurnsSinceLastShipMessage|813EF0||IDA: off_883EF0; 1 use
+global|P_RANDINT_SEED|813F40||dword: ptr to Galaxy_RandInt's seed
+global|P_GFormNext|813FD0||dword -> byte RequestedScreenId (1 = main menu, as TfGameSettings2.CancelClicked)
+global|BLK_MAIN|813FF4||[*]->[*]-> loaded Main config root (Data etc.) [also nextday_engine:G_MainConfigRoot]
+global|G_ExtraMissileChance|8140AC||IDA: gvar_008830AC; 1 use
+global|P_NGStage|81B7E8||NewGameGenerationStage (int, 8 = the new-game thread is done)
+global|P_Galaxy|81D2A0||TGalaxy* (single deref; "Galaxy_") [also nextday_engine:G_Galaxy]
+global|P_PlayerStar|81D2A4||TStar*: player's current star (Pos @ +0x14) [also nextday_engine:G_PlayerStar]
+global|G_data_88B0F4|81D2A8||IDA: byte_88B0F4; 1 use
+global|G_WingmenPendingLeadershipPenaltyList|81D2AC||IDA: g_TempShipList; 4 uses
+vmt|VMT_TNormalShip|73D798||TNormalShip classref (InstanceSize $510)
+vmt|VMT_THole|7CFEB4||[off_79C590]
+vmt|VMT_TStar|7CFFC4||[CR_TStar 0x79C6A0]
+vslot|VMTSLOT_TPIRATE|5992C8||
+vslot|VMTSLOT_TWARRIOR|5A2B28||
+vslot|VMTSLOT_PLAYER|747130||TPlayer VMT slot (dd offset TPlayer.NextDay; only xref to 0x5898EC)
+vslot|VMTSLOT_TKLING|5B12FC||
+vslot|VMTSLOT_TTRANCLUCATOR|5B813C||
+vslot|VMT_GALMAP_TIMERS_SLOT|674654||+0x24 ProcessCallbackTimers (sub_67B288)
+vslot|VMT_GALMAP_WHEEL_SLOT|67465C||+0x2C ProcessMouseWheel (base empty stub)
+vslot|VMTSLOT_TRUINS|69A3C0||
+vslot|VMTSLOT_TTRANSPORT|5AB5A4||
+vslot|VMTSLOT_TRANGER|710C88||
+vslot|VMTSLOT_SHIP|6C2704||TShip VMT slot (dd offset TShip.NextDay)
+vmt|TfCount2|5001F0||CountBox dialog class (form 'Count'; TfCount1 = NumberBox is a different class)
+vslot|TfCount2.OnOpen.slot|50020C||VMT +0x1C
+vslot|TfCount2.ProcessCallbackTimers.slot|500214||VMT +0x24, per frame
+func|TfCount2.OnOpen|5003D4||EAX=Self
+func|TfCount2.ProcessCallbackTimers|5010F8||EAX=Self
+func|TfCount2.MainPanelKeyDown|501120||EAX=Self EDX=Sender ECX=VK
+func|TfCount2.RefreshValue|5008F8||EAX=Self; redraws slider/colours/Ok lock
+vmt|TfCount1|604A7C||NumberBox dialog class (form 'Number')
+vslot|TfCount1.OnOpen.slot|604A98||VMT +0x1C
+vslot|TfCount1.ProcessCallbackTimers.slot|604AA0||VMT +0x24, per frame
+vfunc|TfCount1.OnOpen|604A98||O+: own OnOpen 604C58
+vfunc|TfCount1.ProcessCallbackTimers|604AA0||O+: own handler 6058D4
+func|TfCount1.MainKeyDown|6058FC||EAX=Self EDX=Sender ECX=VK (stored in MainPanel.KeyDownCallback by OnOpen)
+func|TfCount1.RefreshValue|605004||EAX=Self; redraws slider/colours/Ok lock (last call of OnOpen)
+func|TLabelGI.SetText|49E0D0||EAX=label EDX=WideString
+func|TLabelGI.SetSize|49EB54||EAX=label EDX=TPoint(width,height); call after changing FontName to give the heading its full height
+func|TfStarMap.AddMapAnimation|7644C4||EAX=form EDX=@TPointF ECX=ImagePath(WideString) stack DelayMs; creates TgaiGI on MapControls and frees it at cycle end
+func|TfGameSettings2.ExtendedChoiceMouseDown|5CB52C||EAX=form EDX=Sender ECX=KeyState stack pointer to TPoint (retn 4); tracks SolUtilities Keller choice
+func|TKling.KellerNextDayLogic|5B42B4||EAX=Keller ship; optional space defeat suppresses the mission-hole retreat order while the player is in the same system
+func|TRuinsSE.SetAlpha|699C54||EAX=graphic DL=alpha; hides/restores the normal-space Keller boss while fragments play
+func|TgaiGI.SetOneCycleDuration|497980||EAX=gai EDX=duration milliseconds
+func|TgaiGI.RestartPlayback|496670||EAX=gai; restarts the sequence after selecting the arcade Keller frames
+func|TgaiGI.StopAutoPlayback|496648||EAX=gai; freeze Keller fragment playback for tick-synchronised frame control
+func|TgaiGI.SetSequenceFrame|49656C||EAX=gai EDX=frame in current sequence
+func|TObject.Free|4045AC||EAX=object; release a map animation owned by the current map panel
+func|TLabelGI.SetFontName|49DFE8||EAX=label EDX=WideString; verified in current IDB, used for Dominator series headings
+func|TObjectGI.FindByNameRecursive|4C1894||EAX=obj EDX=name ECX=0 -> obj or nil
+vmt|TfStarMap|75DEBC||in-system space view form
+vslot|TfStarMap.DrawFrame.slot|75DECC||VMT +0x10
+vslot|TfStarMap.ProcessMouseWheel.slot|75DEE8||VMT +0x2C
+func|TfStarMap.DrawFrame|76517C||EAX=Self
+func|TfStarMap.ProcessMouseWheel|774350||EAX=Self EDX=KeyState ECX=@TPoint, stack Delta, retn 4
+func|TfStarMap.IsMapPointBlocked|76613C||EAX=Self EDX=Sender ECX=@Point; prologue 55 8B EC 83 C4 EC
+func|TfStarMap.MapLeftButtonDown|76634C||EAX=Self EDX=Sender ECX=KeyState stack @TPoint; matched source @76634C and current TDS 6ADF851C, xrefs to TShip.OrderMove
+func|TfStarMap.BuildShipPathOverlay|76255C||EAX=Self EDX=Ship ECX=DelayEndImage stack WideString; matched source @76255C and current MapLeft/IsMapPointBlocked delta
+func|TfStarMap.ClearPathOverlay|7634B8||EAX=Self EDX=PlayerPath; matched source @7634B8 and current MapLeft/IsMapPointBlocked delta
+func|TMessageLoopGI.GetCursorPoint|4C5ECC||EAX=Self EDX=@Result TPoint (= CursorControl.LocalPosition); prologue 55 8B EC 83 C4 F8; world hit tests (TShip2SE.HitTestCursor, TfStarMap.Find*AtCursor) read the cursor through it, not from the mouse message
+site|TfStarMap.DrawFrame.CallRestorePixels|76525F||E8 call of RestoreSavedPixels16 in DrawFrame
+site|TfStarMap.DrawFrame.CallRestoreLines|76526D||E8 call of RestoreSavedLines in DrawFrame
+site|TfStarMap.DrawFrame.Stage1|7651D6||DrawFrame Stage := 1 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage2|7651FC||DrawFrame Stage := 2 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage3|76520A||DrawFrame Stage := 3 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage4|76521C||DrawFrame Stage := 4 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage5|765256||DrawFrame Stage := 5 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage6|765264||DrawFrame Stage := 6 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage7|765272||DrawFrame Stage := 7 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage8|765280||DrawFrame Stage := 8 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage9|7652A6||DrawFrame Stage := 9 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage10|7652BE||DrawFrame Stage := 10 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage11|7652CC||DrawFrame Stage := 11 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage12|765344||DrawFrame Stage := 12 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage13|765352||DrawFrame Stage := 13 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage14|765360||DrawFrame Stage := 14 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage15|76536E||DrawFrame Stage := 15 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage16|76537C||DrawFrame Stage := 16 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+site|TfStarMap.DrawFrame.Stage17|765388||DrawFrame Stage := 17 marker; current Oct26 build, 7-byte mov [ebp-4],imm32
+func|TMessageLoopGI.RestoreSavedPixels16|4C5FC4||EAX=Self
+func|TMessageLoopGI.RestoreSavedLines|4C6180||EAX=Self
+vmt|TPanelGI|4BE42C||shared by every panel: hooks must test Self
+vslot|TPanelGI.ProcessMouseMove.slot|4BE464||VMT +0x38
+vslot|TPanelGI.ProcessLeftDown.slot|4BE480||VMT +0x54
+vslot|TPanelGI.ProcessLeftUp.slot|4BE484||VMT +0x58
+vslot|TPanelGI.ProcessRightDown.slot|4BE488||VMT +0x5C
+vslot|TPanelGI.ProcessRightUp.slot|4BE48C||VMT +0x60
+vslot|TPanelGI.ProcessLeftDblClick.slot|4BE490||VMT +0x64
+vslot|TPanelGI.ProcessRightDblClick.slot|4BE494||VMT +0x68
+vslot|TPanelGI.DrawUpdateRects.slot|4BE4D0||VMT +0xA4
+vslot|TPanelGI.Commit.slot|4BE4D4||VMT +0xA8
+vslot|TPanelGI.Erase.slot|4BE4D8||VMT +0xAC
+vslot|TPanelGI.Prepare.slot|4BE4E0||VMT +0xB4
+func|TPanelGI.ProcessMouseMove|4BEA9C||EAX=Self EDX=KeyState ECX=@TPoint
+func|TPanelGI.ProcessLeftDown|4C1528||
+func|TPanelGI.ProcessLeftUp|4C1588||
+func|TPanelGI.ProcessRightDown|4BEC18||
+func|TPanelGI.ProcessRightUp|4BECA8||
+func|TPanelGI.ProcessLeftDblClick|4C16C0||
+func|TPanelGI.ProcessRightDblClick|4C1720||
+func|TPanelGI.DrawUpdateRects|4C1B78||EAX=Self EDX=@Rect
+func|TPanelGI.Commit|4C1EA4||
+func|TPanelGI.Erase|4C1EC8||
+func|TPanelGI.Prepare|4C1F10||
+func|TObjectGI.UpdateAbsolutePosition|4C0D34||EAX=Self
+func|TObjectGI.UpdateSubtreeHitBounds|4C0DF8||EAX=Self
+func|TObjectGI.IsOccludedAtPoint|4C1298||EAX=Self EDX=@Point
+global|Gfx.ScreenRenderBuffer|81CF3C||TGraphBufGR variable (direct)
+func|TGraphBufGR.LockTexture|7BD65C||2026-10-26 build: EAX=Self DL=ReadOnly; verifies IDirect3DTexture9.LockRect before publishing Pixels/PitchBytes
+global|Gfx.HardwareRenderingEnabledCell|8130F0||cell -> byte
+global|Gfx.FullFrameRedrawCell|813340||cell -> byte
+global|Gfx.D3DDeviceCell|813B18||cell -> IDirect3DDevice9 variable
+global|Gfx.HwndCell|813324||cell -> HWND variable
+global|Gfx.GameScreenWidthCell|813114||cell -> Integer GameScreenWidth (sprite cull in TRotateImage*.Draw; widened during a zoom pass)
+global|Gfx.GameScreenHeightCell|813FEC||cell -> Integer GameScreenHeight
+global|Gfx.ScrollInteriorRectCell|813968||cell -> TRect ScrollInteriorRect (edge-scroll interior; PtInRect arg in TfStarMap.MapMouseMove)
+func|TfStarMap.ScrollMap|765F7C||EAX=Self EDX=Timer ECX=UserData; edge-scroll timer, reads the cursor; prologue 55 8B EC 83 C4 D8
+func|TSpaceSE.DrawMinimap|787480||EAX=Self (TSpaceSE: MinimapScale +0x18 Double, MapPanel +0x20, MinimapViewportFrame +0x28); prologue 55 8B EC 83 C4 9C
+func|Par.Check|7B258C||EAX=blockRoot EDX=path -> count>0
+func|Par.Get|7B242C||EAX=blockRoot EDX=path ECX=&outWStr
+func|Par.ToInt|79A2CC||THE vanilla WideString->int converter (EAX=WideString)
+global|Cfg.LangRootCell|813EB0||[*]->[*]-> loaded Lang config root
+site|NG_SET_ADDR|5BD031||top of TThreadCreateNewGame_Execute_inner: mov [ebp-34h],eax ; xor edx,edx (Stage := 0; O+ build)
+site|NG_CLEAR_ADDR|5BFA8B||mov eax,off_813724 (NewGameGenerationStage := 8 prelude, 5 bytes)
+site|NG_LOOP_STAGE5_ADDR|5BE0D4||inc esi of the stage-5 outer loop (systems and planets)
+site|NG_LOOP_STAGE13_ADDR|5BF1A1||inc esi of the stage-13 outer loop (populating planets)
+site|NG_LOOP_STAGE15_ADDR|5BF34F||inc esi of the stage-15 outer loop (rangers development)
+site|CALL_LOOPFRAME_AT|4C37EB||in TMessageLoopGI.Run: call sub_4D25E0 (present-frame counter); form = [ebp-4]
+func|F_LoopFrameFn|7CAE98||increments the present counter, returns AL=1
+func|F_QueueUpdateRect|4C326C||TMessageLoopGI.QueueUpdateRect EAX=form EDX=@TRect
+vmt|VMT_GALMAP_VMT|674630||TfGalaxy2 (galaxy map form); first user-virtual = Run
+site|HIDE_SECTOR_BODY_SKIP|675442||jump target: skip the whole sector body (fill/grid/lines) of a hidden sector
+site|HIDE_SECTOR_NAME_SKIP|6755C8||jump target: skip the sector NAME of a hidden sector
+site|HIDE_STAR_CALL|6758F7||E8 call sub_8626C0 (star visible predicate) in the star-icon loop; star in EAX
+site|ENDGAME_TAG_SPECIAL|5BDE5B||jump target: endgame-star branch of the naming loop (FonImage=0x47 + InitProperties dl=1); the normal path is site+5
+site|RUINS_CLUSTERGATE_SKIP|7EDB55||jump target: epilogue of the station distributor, skips TRuins_Create
+site|LOOTDROP_NULL_EPILOGUE|6A1424||jump target: Loot_GenEquipmentDrop return-null epilogue (the guard goes here with EDI = 0, the return accumulator of this build)
+site|RAIDGROUP_SKIP|7340AE||jump target: skip this star raid (the guard skips here)
+site|CUSTOM_BATTLE_SKIP|7F1F14||jump target: UpdateControlFaction custom-ship Battle:=1 branch skipped (the branch itself = SITE_CUSTOM_BATTLE_ADDR+6)
+site|TAGGED_BATTLE_STORE|7F1F35||continue: UpdateControlFaction stock store of Battle for a tagged star
+site|CANLAND_CLICK_NEXT|766C24||continue: click land-vs-move decision, normal path (after the jz)
+site|CANLAND_CLICK_LAND|766C4F||jump target: click decision, land
+site|CANLAND_CLICK_MOVE|766CA5||jump target: click decision, move only (the original jz target)
+site|CANLAND_ORDER_LAND|7689C6||jump target: order handler decision, land
+site|CANLAND_ORDER_MOVE|768A05||jump target: order handler decision, move only (the original jz target)
+site|PIRNAME_SITE|599561||pirate unique-name scan: mov eax,Galaxy (5 bytes) in the nested SelectUniqueName
+site|PIRNAME_CONT_ORIG|599566||pirate name scan: resume after the displaced instruction
+site|PIRNAME_CONT_DONE|5995F7||pirate name scan: resume after the replaced scan
+func|PIRNAME_FN|5993CC||TPirate.InitGenerated nested SelectUniqueName
+site|AST_SITE|7F9358||TStar.NextDay stage 2910 asteroid-vs-ship scan start
+site|AST_CONT_ORIG|7F9366||asteroid scan: resume (original path)
+site|AST_CONT_DONE|7F93D5||asteroid scan: resume after the replaced scan
+func|AST_F_CALCD|80343C||distance helper used by the asteroid scan
+site|POS_CONT|73684D||TPlanet.GetPosition: resume after the displaced prologue
+func|POS_POLAR|802530||polar->cartesian helper used by the planet position cache
+site|EVEFF_SITE|6DB9D9||TShip.EvaluateItem: the second CalculateItemEffectiveness call
+func|EVEFF_CIE|6D938C||TShip.CalculateItemEffectiveness
+site|EVEFF_RET|6DB72D||EvaluateItem: return address of the first CalculateItemEffectiveness call
+site|SKL_CONT|6F0405||GetEffectiveSkillLevel: resume after the displaced prologue
+site|TRW_CONT|718000||TryRecruitWingman: resume after the displaced prologue
+global|TRW_C11|71831C||tbyte constant read by the TryRecruitWingman cheap-condition test (data after the function)
+site|FRD_CONT|6D812F||CalculateFollowRadius: resume after the displaced prologue
+site|FRD_RET11|7F661C||return address of the stage-11 CalculateFollowRadius call in TStar.NextDay
+func|EVC_SITE|6DB708||TShip.EvaluateItem
+site|EVC_CONT|6DB70B||EvaluateItem: resume after the displaced prologue
+site|EVC_RET1|6DD24A||return address of EvaluateItem call 1 (AutoEquipInventory)
+site|EVC_RET2|6DD2EF||return address of EvaluateItem call 2 (AutoEquipInventory)
+func|F_EvsChaos|7F0EF4||TGalaxy chaos predicate used by EvalItemSkip
+site|AEQ_CONT|6DD017||AutoEquipInventory: resume after the displaced prologue
+func|TfEquipmentShop.RefreshItemInfo|682150||EAX=Self EDX=TItem (nil = hide); builds the hover card; prologue 55 8B EC B9 18 00 00 00
+site|SHOPCMP_SETTEXT_CALL|68252A||E8 call TLabelGI.SetText(InfoText, GetInfoText(..)) inside TfEquipmentShop.RefreshItemInfo (non-hull path)
+func|TImageGI.SetImageKindX|4996A4||EAX=image DL=kind (4 = center)
+func|TImageGI.SetImageKindY|499728||EAX=image DL=kind (4 = center)
+func|TImageGI.GetVisualCenter|499A0C||EAX=image EDX=@TPoint out
+func|TfEquipmentShop.GetItemIconName|67E768||EAX=item EDX=@WideString out (icon resource base; the card appends 's')
+func|TItem.GetConditionAdjustedCost|6F5FB4||EAX=item ->EAX (Cost minus repair cost, min 1)
+func|TEquipment.GetStatBonus|6F9CF0||EAX=item DL=TEquipmentBonusKind ->EAX
+func|TfShip2.LayoutItemInfo|6B9D3C||EAX=ShipScreen EDX=window ECX=name label, stack: text label,True,True,minWidth (callee cleans)
+global|G_SHIPSCREEN|813D50||cell holding the TfShip2 instance (ShipScreen); card layout fields at +0x398..+0x3AC
+func|TfEquipmentShop.RefreshHullInfo|68323C||EAX=Self EDX=Target ECX=Hull, stack: Text, SuppressImage (callee cleans 8)
+site|SHOPCMP_HULL_CALL|6823DF||E8 call TfEquipmentShop.RefreshHullInfo(form, form, hull, text, 0) in the hull branch of RefreshItemInfo
+func|THull.GetSlotCount|6FCF08||EAX=hull DL=TShipSlotKind ->EAX
+func|TEquipment.CalculateRepairCost|6F8098||EAX=item ->EAX (full repair cost; 0 when undamaged; hulls included)
+func|TfPlanetNO.ResearchMapMouseMove|508A4C||EAX=Self EDX=Sender ECX=KeyState, stack: TPoint (callee cleans 8); reads Player.CurrentPlanet.SurfaceLootEntries without nil check; prologue 55 8B EC 51 B9 0E 00 00 00
+func|TfPlanet.OnOpen|5046C0||EAX=Self; enters planet screen and builds TemporaryShopSlots; current build 6ADF851C, fingerprint checked by SolHook
+vmt|TfGov|51C20C||planet government screen class (form 'Gov')
+vslot|TfGov.OnOpen.slot|51C228||VMT +0x1C
+func|TfGov.OnOpen|51CD1C||EAX=Self; picks Self+0x134 PortraitPanel (Gov<Race>), sets BG/Table/FirstFrameOnly, runs UpdatePortraitAnimation
+func|TfGov.UpdatePortraitAnimation|51EBD8||EAX=Self DL=Talking; Self+0x130 UseHd, +0x131 UseClassic; toggles Anim0/Anim1 of the panel
+func|TgaiGI.SetImagePath|496454||EAX=gai EDX=WideString resource key
+func|TgaiGI.SetFirstFrameImagePath|4964C4||EAX=gai EDX=WideString resource key
+func|TgaiGI.PrimeImageCaches|498D64||EAX=gai
+func|TgaiGI.LoadFrameSequenceFromText|496994||EAX=gai EDX=WideString spec like [75,0-99]
+func|TObjectGI.SetPosition|4C0EE4||EAX=obj EDX=@TPoint (pos +0x20/+0x24)
+func|TObjectGI.SetSize|4C1048||EAX=obj EDX=@TPoint (size +0x28/+0x2C)
+global|Cfg.MainDataCell|813454||[*]->[*]-> merged Main config root as used by GetMainData (mov eax,cell / mov eax,[eax]); BLK_MAIN is a different config
+func|TMessageLoopGI.FindControlByPath|4C5A08||EAX=form EDX=WideString path -> control or nil (no exception when absent); used by TfGov.OnOpen for the Gov<Owner> panels
+global|Cfg.AnimQuality|813734||[*]->[*]-> animation setting (0 = animations off -> GAI FirstFrameOnly); TfGov.OnOpen reads it as mov eax,cell / cmp [eax],0
+site|SITE_CAPTURE_GUARD_ADDR|75AF48||post-turn handler sub_814D70, start guard: cmp [planet+74h],5 / jz rel32 -> return (player on a planet already owned by dominators); 10 bytes
+site|CAPTURE_GUARD_NEXT|75AF52||continue: the turn handler proceeds (planet not a dominator one)
+site|CAPTURE_GUARD_SKIP|75B12D||jump target: the turn handler returns (the original jz target)
+site|SITE_CAPTURE_DEATH_ADDR|75B062||post-turn handler sub_814D70 after the turn: cmp [planet+74h],5 / jnz short -> alive; fallthrough = PlayerDeath 'PlanetCaptured' ending; 6 bytes
+site|CAPTURE_DEATH_FALL|75B068||continue: the PlayerDeath / PlanetCaptured event + ending form
+site|CAPTURE_DEATH_ALIVE|75B0A0||jump target: player survives (the original jnz target)
+site|SITE_PLANETOPEN_DEATH_ADDR|504800||TfPlanet.OnOpen: cmp [star+42h],1 (star ControlFaction = dominators) / jnz alive; the player's landing on a dominator-held star = PlayerDeath 'PlanetCaptured'; 6 bytes
+site|PLANETOPEN_DEATH_FALL|504806||continue: the PlayerDeath / PlanetCaptured event + ending form
+site|PLANETOPEN_ALIVE|504840||jump target: the planet screen goes on (the original jnz target)
+site|SITE_GOVOPEN_DEATH_ADDR|51CE9C||TfGov.OnOpen: same check as TfPlanet.OnOpen; 6 bytes
+site|GOVOPEN_DEATH_FALL|51CEA2||continue: the PlayerDeath / PlanetCaptured event + ending form
+site|GOVOPEN_ALIVE|51CEE9||jump target: the government screen goes on (the original jnz target)
+vslot|TfGov.InitializeLayout.slot|51C23C||VMT +0x30
+func|TfGov.InitializeLayout|51C744||EAX=Self; sizes MainPanel to the game screen and lays out the eight Gov<Owner> panels with TfGov.LayoutPortrait (screen-size adaptation)
+func|TfGov.LayoutPortrait|51C344||nested proc of InitializeLayout: EAX=WideString panel name, EDX=form, [stack]=parent frame (caller pops 4): [fp-4]=HalfWidth (screen width div 2), [fp-8]=Self; sizes the panel, places Table/Table2, Gov_Anim0/1 and GovHD_Anim0/1 (HD centred in the right half, +extra screen height), BG sized to the screen
+func|TPlanet.GetGovernmentBackground|73B704||EAX=planet EDX=@WideString result: 'GI,Bm.City.<Race>[Pirate]' (main pirate: 'GI,Bm.Gov.PirateBG'); the city background of the planet / shop / hangar / info screens; prologue push ebp; mov ebp,esp; add esp,-8 (6 bytes)
+func|TMessageLoopGI.GetByName|4C5940||EAX=form EDX=WideString name -> control (raises when absent); TfGov.OnOpen takes the Gov<Race> portrait panel with it
+site|SITE_GOV_PORTRAIT_GET|51CFB5||TfGov.OnOpen: call TMessageLoopGI.GetByName('Gov'+race) -> Self.PortraitPanel (the main pirate planet takes GovPirateClan at 6C8717, untouched)
+site|SITE_GOV_BG_PIRATEMAIN|51D0D0||TfGov.OnOpen: call TImageGI.SetImagePath(BG, 'GI,Bm.Gov.PirateBG')
+site|SITE_GOV_BG_PIRATE|51D12B||TfGov.OnOpen: call TImageGI.SetImagePath(BG, 'GI,Bm.Gov.<Race>PirateBG')
+site|SITE_GOV_BG_RACE|51D175||TfGov.OnOpen: call TImageGI.SetImagePath(BG, 'GI,Bm.Gov.2<Race>BGi')
+site|SITE_CARD_MAP_PANEL|76B56C||TfStarMap.ShowObjectInfo: call @WStrCmp(star.CustomFaction, '') -- ZF = no custom faction -> the vanilla planet card (PlanetInfoPanel)
+site|SITE_CARD_MAP_EMBLEM|76B5FC||TfStarMap.ShowObjectInfo: the same test for the race emblem of the card
+site|SITE_CARD_MAP_ROWS|76F8BA||TfStarMap.ShowObjectInfo: the same test for the planet rows with the relation face
+site|SITE_CARD_INFOTEXT_PLANET|7368C6||TPlanet.GetInfoText: call @WStrCmp(planet.CustomFaction, '') -- ZF = vanilla race text
+site|SITE_CARD_INFOTEXT_STAR|736905||TPlanet.GetInfoText: call @WStrCmp(star.CustomFaction, '')
+site|SITE_CARD_FILM_PIRATE|7772BA||TfStarMap.ShowFilmObjectInfo (turn film): call @WStrCmp(snapshot.Faction, 'PirateClan'+race) -- ZF = a civilized planet -> the vanilla card
+site|SITE_CARD_FILM_CIVIL|7772DF||TfStarMap.ShowFilmObjectInfo: call @WStrCmp(snapshot.Faction, OwnerInfo[owner].InternalName)
+func|TPlanet.GetNativeRaceName|737070||EAX=planet EDX=@WideString result: OwnerInfo[RaceToOwner(RaceId)].DisplayName ('Race.Name.<Race>' of the Lang); the race line of the planet card / text; prologue push ebp; mov ebp,esp; add esp,-8 (6 bytes)
+site|SITE_CARD_FILM_RACENAME|77761E||TfStarMap.ShowFilmObjectInfo: call TLabelGI.SetText(InfoPlanetOwner, OwnerInfo[RaceToOwner(snapshot.RaceId)].DisplayName); the caller frame holds the snapshot at [ebp-30h] (Faction at +24h)
+func|TfRuinsTalk.LayoutStationPortrait|557E2C||EAX=form EDX=panel (nil = none): ReloadFromBlock + sizes/places the panel for the screen, makes it the form's StationTransientControl and active; only caller TfRuinsTalk.OnOpen
+site|SITE_RUINS_PORTRAIT|55886D||TfRuinsTalk.OnOpen: call TfRuinsTalk.LayoutStationPortrait(form, Control) -- Control = the panel the vanilla chain (Panel<Owner><Key>, Panel<Key>, Panel<Owner><Type>, Panel<Owner>, PanelPeoplePB) or the CustomBridges panel found
+global|G_ShipTypeNames|813A68||[*]-> array of WideString (the .Name of ShipTypeNames[type]: RC PB WB SB ...), filled at start; TfRuinsTalk.OnOpen builds Panel<Owner><TypeName> with it
+global|G_StationBridgeMode|81B730||byte: 0 = station services, >0 = hull / custom bridge (TfRuinsTalk.StationBridgeMode); a bridge panel comes from Main CustomBridges
+func|TPlanet.GetRelationCategory|739988||EAX=planet, EDX=ship -> AL TRelationLevel (0 hostile, 1 bad, ...) from GetAttitudeToShip thresholds 10/30/60/80; an Owner=5 planet is always hostile (attitude 0) -> every screen bounces the player to the government
+func|TfPanelPlanet.GovernmentClicked|58B638||EAX=panel, EDX=sender; opens screenGovernment
+func|TfPanelPlanet.EquipmentShopClicked|58B0E8||EAX=panel, EDX=sender; opens screenEquipmentShop (rlBad -> message box instead)
+func|TfPanelPlanet.GoodsShopClicked|58B390||EAX=panel, EDX=sender; opens screenGoodsShop (rlBad -> message box instead)
+site|SITE_GAMEEND_PLANET_TEXT|544AAD||E8 call PickLocalizedTextVariant('FormGameEnd.LossInPlanet', seed, @Text) in TfGameEnd.OnOpen (default); EAX=key EDX=seed ECX=@result
+site|SITE_GAMEEND_PLANET_TEXT_PLANET|544B44||E8 call PickLocalizedTextVariant('FormGameEnd.LossInPlanet'+planet.CustomFaction, ...) in TfGameEnd.OnOpen
+site|SITE_GAMEEND_PLANET_TEXT_STAR|544BC1||E8 call PickLocalizedTextVariant('FormGameEnd.LossInPlanet'+star.CustomFaction, ...) in TfGameEnd.OnOpen
+func|TMusicControl.PlayCategory|4D5434||EAX=Self (MusicManager) EDX=@WideString category: picks a track of Main Music.<category> (ChooseMusicFile sub_84B07C), falls back to 'All'; every planet screen calls it with 'Nation.<Owner>' / 'Nation.<Race>Pirate' / 'Nation.PiratePlanetMain'; prologue push ebp; mov ebp,esp; xor ecx,ecx; push ecx (6 bytes 55 8B EC 33 C9 51)
+func|TBlockParEC.CountBlocks|7B3040||EAX=block EDX=@WideString name -> EAX count of child blocks with that name (<=0: none); TfRuinsTalk.SelectMusic asks it for Music.<key> and Music.<type name>
+site|SITE_RUINS_MUSIC_TYPE|55B3D5||TfRuinsTalk.SelectMusic: call TBlockParEC.CountBlocks(Music, type name) -- <=0 means vanilla plays nothing for a station whose key and type have no Music block
+func|TScript.BindShip|64AFDC||EAX=TScript EDX=groupIndex ECX=ship: adds a TScriptShip binding (TScript.Ships), sets ship+3CC (ScriptShip) / TPlayer bindings, a TWarrior is added to its star's Ships
+global|P_ScriptCur|8134D8||GScriptCur: slot -> variable -> the running TScript (SE_GroupIn 0060B9D2: A1 D8 34 88 00 8B 00 8B 40 20)
+func|TfSelectFace.RefreshPortrait|5D8EB4||EAX=Self (change-of-face screen): sets CaptainI / CaptainA from Bm.Captain.<race><CaptainPortraitIndex>, clamps idx<0 -> Last, idx>Last -> 0; prologue 55 8B EC B9 05 00 00 00
+func|TfGameSettings2.RefreshPortrait|5C72C8||EAX=Self (new-game screen): same routine; prologue 55 8B EC B9 05 00 00 00
+func|F_TShip_GetWeaponMaxDamage|6D36F4||TShip.GetWeaponMaxDamage / EAX=Self, EDX=Weapon -> EAX
+func|F_TShip_GetWeaponMinDamage|6D36CC||TShip.GetWeaponMinDamage / EAX=Self, EDX=Weapon -> EAX
+func|F_CalcSegCircle|803030||segment-circle intersection (nd_CalcSegCircle) / EAX=A, EDX=B, ECX=O, [R] on the stack
+vmt|TfHangar|5FE224||hangar screen (form Hangar)
+vslot|TfHangar.OnOpen.slot|5FE240||VMT +0x1C
+vslot|TfHangar.ProcessCallbackTimers.slot|5FE248||VMT +0x24, per frame
+vmt|TfEquipmentShop|67E25C||equipment shop screen
+vslot|TfEquipmentShop.OnOpen.slot|67E278||VMT +0x1C
+vslot|TfEquipmentShop.ProcessCallbackTimers.slot|67E280||VMT +0x24, per frame
+vmt|TfGoodsShop2|50C81C||goods (market) shop screen
+vslot|TfGoodsShop2.OnOpen.slot|50C838||VMT +0x1C
+vslot|TfGoodsShop2.ProcessCallbackTimers.slot|50C840||VMT +0x24, per frame
+vmt|TfIntroduction|5BBDB0||Introduction (new-game) screen class
+vslot|TfIntroduction.ProcessMouseWheel.slot|5BBDDC||VMT +0x2C
+vfunc|TfIntroduction.ProcessMouseWheel|5BBDDC||what the slot stores: O+ build = the inherited TMessageLoopGI.ProcessMouseWheel stub 4C620C (push ebp; mov ebp,esp; pop ebp; retn 4); the August build had a real handler 4C1B7C
+body|F_ShipGetEffectiveSkillLevel.body|6F0404|F_ShipGetEffectiveSkillLevel
+body|F_TryRecruitWingman.body|717FF8|F_TryRecruitWingman
+body|F_TShip_CalculateFollowRadius.body|6D8128|F_TShip_CalculateFollowRadius
+body|EVC_SITE.body|6DB708|EVC_SITE
+body|F_TShip_AutoEquipInventory.body|6DD014|F_TShip_AutoEquipInventory
+body|ADDR_TShip_GetTotalStatBonus.body|6D718C|ADDR_TShip_GetTotalStatBonus
+body|F_TShip_IsEquipmentUsable.body|6D6768|F_TShip_IsEquipmentUsable
+body|F_TShip_KnowsHowToUseItem.body|6D6604|F_TShip_KnowsHowToUseItem
+body|F_TShip_GetEquipmentStatBonus.body|6D7158|F_TShip_GetEquipmentStatBonus
+body|F_TEquipment_GetStatBonus.body|6F9CF0|F_TEquipment_GetStatBonus
+body|ADDR_TShip_CalculateAttackStrength.body|6C9D78|ADDR_TShip_CalculateAttackStrength
+body|ADDR_TShip_SelectBestUnequippedWeapon.body|6D8500|ADDR_TShip_SelectBestUnequippedWeapon
+vfunc|TfHangar.OnOpen|5FE240||O+: own OnOpen (August prologue count 10h differed)
+vfunc|TfHangar.ProcessCallbackTimers|5FE248||O+: inherited TMessageLoopGI.ProcessCallbackTimers (4C5B48)
+vfunc|TfEquipmentShop.OnOpen|67E278||
+vfunc|TfEquipmentShop.ProcessCallbackTimers|67E280||O+: inherited TMessageLoopGI.ProcessCallbackTimers (4C5B48)
+vfunc|TfGoodsShop2.OnOpen|50C838||
+vfunc|TfGoodsShop2.ProcessCallbackTimers|50C840||O+: own handler 513790
+func|TabW01.Advance|55445C||EAX=Self; virtual (VMT +8 of TabW01 at 5541B4)
+vslot|TabW01.Advance.slot|5541BC||TabW01 VMT +8
+func|TabW01.UpdateVisuals|55461C||EAX=Self; virtual (VMT +12)
+vslot|TabW01.UpdateVisuals.slot|5541C0||TabW01 VMT +12
+func|TabW01.Launch|5542E4||EAX=projectile EDX=owner TabShip ECX=damage, stack Single offset (retn 4); sets +78 owner, +B4 damage, creates +B8 image
+func|TabW_FireAllWeapons|554DC0||EAX=@TabWeapon (Kind byte at +0) EDX=owner TabShip, stack Single damage scale; creates the projectiles of the weapon kind
+func|AB_WorldImage_New|66337C||EAX=@TVector3D EDX=front WideString ECX=back WideString, stack StopAnimation -> EAX=PabWorldImage; assigns +24/+28 through WStrAsg
+func|AB_WorldImage_Set|6633FC||EAX=entry EDX=@TVector3D ECX=front WideString, stack back WideString (retn 4)
+func|TfAB.SyncWeaponInventory|67379C||EAX=Self (TfAB); fills PlayerArcadeShip.Weapons from CampaignWeapons (Self+680)
+func|TabShipAI.ApplyDamage|6580EC||EAX=Self EDX=Amount ECX=Source, stack Disrupt
+func|TabShip.FindNearestEnemy|65FDF8||EAX=Self -> nearest living enemy TabShip or nil
+func|TWeapon.GetDamageFlags|706C94||EAX=TWeapon -> EAX damage-kind bitmask (virtual slot +80 flags | modules)
+global|G_PlayerArcadeShip|80F760||variable PlayerArcadeShip: TabShip (TfAB.SyncWeaponInventory reads it through off_813CF8)
+func|TWeapon.GetShotCount|706D1C||EAX=TWeapon -> shots per attack incl. modules (bonShots), only chain/missile/rocket types
+func|TWeapon.GetAttackCount|706DC4||EAX=TWeapon -> attacks incl. modules (bonAttacks)
+func|TWeapon.GetShotDelayFactor|7068C8||EAX=TWeapon -> ST0 Double 1 - ShotSpeed%/100 (WeaponInfo+32 + modules bonShotSpeed)
+func|TShip.GetTotalStatBonus|6D718C||EAX=TShip DL=bonus kind (TEquipmentBonusKind) -> EAX
+func|TShip.GetArmor|6D6B9C||EAX=TShip -> EAX hull armor (minus combat acid status)
+func|TShip.GetDefenseDamageFactor|6D786C||EAX=TShip -> ST0 Double damage multiplier of the defence generator (1.0 without)
+func|AB_WeaponInitFromInfo|554868||EAX=@TabWeapon EDX=PWeaponInfo -> fills the arcade weapon record from info+71h (ArcadeWeaponType)
+func|TabObject.FindCollision|65AC64||EAX=Self -> EAX colliding TabObject or nil (projectiles call it right before ApplyDamage)
+func|TabShip.Advance|66095C||EAX=Self; per-tick of every arcade ship (TabShipAI.Advance calls it)
+global|G_ItemDB|81C760||the MicroModule template table pointer (variable; 8136B4 is only the indirection cell). 292 bytes per record, StatBonuses[0..42] at +20, Priority +216, AllowedHullOwnerMask +217, AllowedItemTypes +229, OnPlanets +252, WeaponDamageFlags +288
+global|G_ArcadeObjFirst|80F758||FirstArcadeObject (TabObject; Next at +8)
+global|G_ArcadeObjLast|80F75C||LastArcadeObject (TabObject; Prev at +4)
+func|TabW02.Advance|553ECC||EAX=Self; virtual (VMT slot +8)
+vslot|TabW02.Advance.slot|553CE4||TabW02 VMT +8
+func|TabW02.UpdateVisuals|554160||EAX=Self; virtual (VMT slot +12)
+vslot|TabW02.UpdateVisuals.slot|553CE8||TabW02 VMT +12
+func|TabW03.Advance|553B90||EAX=Self; virtual (VMT slot +8)
+vslot|TabW03.Advance.slot|5538C4||TabW03 VMT +8
+func|TabW03.UpdateVisuals|553C88||EAX=Self; virtual (VMT slot +12)
+vslot|TabW03.UpdateVisuals.slot|5538C8||TabW03 VMT +12
+func|TabW04.Advance|553528||EAX=Self; virtual (VMT slot +8)
+vslot|TabW04.Advance.slot|553208||TabW04 VMT +8
+func|TabW04.UpdateVisuals|553868||EAX=Self; virtual (VMT slot +12)
+vslot|TabW04.UpdateVisuals.slot|55320C||TabW04 VMT +12
+func|TabW05.Advance|552E14||EAX=Self; virtual (VMT slot +8)
+vslot|TabW05.Advance.slot|552B74||TabW05 VMT +8
+func|TabW05.UpdateVisuals|552F68||EAX=Self; virtual (VMT slot +12)
+vslot|TabW05.UpdateVisuals.slot|552B78||TabW05 VMT +12
+func|TabW06.Advance|552948||EAX=Self; virtual (VMT slot +8)
+vslot|TabW06.Advance.slot|55272C||TabW06 VMT +8
+func|TabW06.UpdateVisuals|552B18||EAX=Self; virtual (VMT slot +12)
+vslot|TabW06.UpdateVisuals.slot|552730||TabW06 VMT +12
+func|TabW07.Advance|55239C||EAX=Self; virtual (VMT slot +8)
+vslot|TabW07.Advance.slot|552124||TabW07 VMT +8
+func|TabW07.UpdateVisuals|552588||EAX=Self; virtual (VMT slot +12)
+vslot|TabW07.UpdateVisuals.slot|552128||TabW07 VMT +12
+func|TabW08.Advance|551E40||EAX=Self; virtual (VMT slot +8)
+vslot|TabW08.Advance.slot|551B84||TabW08 VMT +8
+func|TabW08.UpdateVisuals|5520C8||EAX=Self; virtual (VMT slot +12)
+vslot|TabW08.UpdateVisuals.slot|551B88||TabW08 VMT +12
+func|TabW09.Advance|5517F0||EAX=Self; virtual (VMT slot +8)
+vslot|TabW09.Advance.slot|55152C||TabW09 VMT +8
+func|TabW09.UpdateVisuals|551B28||EAX=Self; virtual (VMT slot +12)
+vslot|TabW09.UpdateVisuals.slot|551530||TabW09 VMT +12
+func|TabW10.Advance|551070||EAX=Self; virtual (VMT slot +8)
+vslot|TabW10.Advance.slot|550DDC||TabW10 VMT +8
+func|TabW10.UpdateVisuals|551264||EAX=Self; virtual (VMT slot +12)
+vslot|TabW10.UpdateVisuals.slot|550DE0||TabW10 VMT +12
+func|TabW11.Advance|5509F0||EAX=Self; virtual (VMT slot +8)
+vslot|TabW11.Advance.slot|550764||TabW11 VMT +8
+func|TabW11.UpdateVisuals|550BB0||EAX=Self; virtual (VMT slot +12)
+vslot|TabW11.UpdateVisuals.slot|550768||TabW11 VMT +12
+func|TabW12.Advance|5503F4||EAX=Self; virtual (VMT slot +8)
+vslot|TabW12.Advance.slot|550200||TabW12 VMT +8
+func|TabW12.UpdateVisuals|5505DC||EAX=Self; virtual (VMT slot +12)
+vslot|TabW12.UpdateVisuals.slot|550204||TabW12 VMT +12
+func|TabW13.Advance|54FF58||EAX=Self; virtual (VMT slot +8)
+vslot|TabW13.Advance.slot|54FCBC||TabW13 VMT +8
+func|TabW13.UpdateVisuals|5501A4||EAX=Self; virtual (VMT slot +12)
+vslot|TabW13.UpdateVisuals.slot|54FCC0||TabW13 VMT +12
+func|TabW14.Advance|54FA44||EAX=Self; virtual (VMT slot +8)
+vslot|TabW14.Advance.slot|54F898||TabW14 VMT +8
+func|TabW14.UpdateVisuals|54FBDC||EAX=Self; virtual (VMT slot +12)
+vslot|TabW14.UpdateVisuals.slot|54F89C||TabW14 VMT +12
+func|TabW15.Advance|54F5C0||EAX=Self; virtual (VMT slot +8)
+vslot|TabW15.Advance.slot|54F300||TabW15 VMT +8
+func|TabW15.UpdateVisuals|54F83C||EAX=Self; virtual (VMT slot +12)
+vslot|TabW15.UpdateVisuals.slot|54F304||TabW15 VMT +12
+func|TabW16.Advance|54EEB4||EAX=Self; virtual (VMT slot +8)
+vslot|TabW16.Advance.slot|54EB90||TabW16 VMT +8
+func|TabW16.UpdateVisuals|54F2A4||EAX=Self; virtual (VMT slot +12)
+vslot|TabW16.UpdateVisuals.slot|54EB94||TabW16 VMT +12
+func|TabW17.Advance|54E75C||EAX=Self; virtual (VMT slot +8)
+vslot|TabW17.Advance.slot|54E464||TabW17 VMT +8
+func|TabW17.UpdateVisuals|54EB34||EAX=Self; virtual (VMT slot +12)
+vslot|TabW17.UpdateVisuals.slot|54E468||TabW17 VMT +12
+func|TabW18.Advance|54DFCC||EAX=Self; virtual (VMT slot +8)
+vslot|TabW18.Advance.slot|54DE10||TabW18 VMT +8
+func|TabW18.UpdateVisuals|54E408||EAX=Self; virtual (VMT slot +12)
+vslot|TabW18.UpdateVisuals.slot|54DE14||TabW18 VMT +12
+func|TShip.CalculateEngineSpeed|6DA10C||EAX=TShip EDX=TEngine CL=apply broken penalty -> EAX speed with micro-module bonuses and speed artefacts (Engine.Speed at +100)
+global|G_ItemDBCount|81C764||number of MicroModule templates (variable; 814020 is the indirection cell)
+global|G_ArcadeTickCell|814000||indirection cell: dword -> the ArcadeTickCount variable (read PLongInt(PPointer(cell)^)^)
+global|G_StagedABShips|81B85C||TList of the staged scripted arcade ships (SF_CreateABShip / SF_ConvertToABShip add to it; 813E7C is the indirection cell)
+func|SE_ConvertToABShip|61C920||script fn ConvertToABShip: EAX=@args (var handles) EDX=High(args) ECX=code; arg[1] = the game ship, arg[0] receives the TabShipAI
+func|TabShip.AddWeapon|6606B0||EAX=TabShip DL=Kind (0..17): adds an arcade weapon (WeaponCount at +100h), only AI ships (hyperspace / hole / Keller encounters)
+func|TShip.FindEquippedItemInSlot|6E9BD4||EAX=TShip DL=item type (50 = weapon slots) ECX=slot index -> EAX item or nil
+func|TWeapon.GetDisplayName|70544C||EAX=TWeapon EDX=WideString result; weapon variant name
+func|TWeapon.GetShortName|705540||EAX=TWeapon EDX=WideString result; weapon variant short name
+func|TWeapon.GetBitmapResourceName|706990||EAX=TWeapon EDX=WideString result; weapon variant bitmap
+func|TWeapon.GetWeaponInfo|706E50||EAX=TWeapon (only the byte at +12 = item type is read) -> PWeaponInfo of the type [the virtual slot +50h is the same for non-custom weapons]
+vmt|TabShipAI|657B70||TabShipAI classref (the constructor takes it: EAX=classref DL=1)
+vmt|TList|413FC0||TList classref
+func|TabShipAI.Create|657B90||constructor: EAX=classref DL=1 -> EAX the arcade AI ship
+func|TabHit.FindShip2|65FB58||TabShip.CreateShipVisual: EAX=ship EDX=GraphKey (WideString) ECX=diameter
+func|TabHit.SetGraphPosition|65FC9C||TabShip.CreateRuinsVisual: EAX=ship EDX=GraphKey (WideString) ECX=diameter
+func|TabShip.AttachVisual|65FD68||EAX=ship: Visual.AttachToSpace(ArcadeSpaceProcess.Space)
+func|TabShip.QueueImageLoad|65FD9C||EAX=ship EDX=PendingLoads TList ECX=owner TObjectGI (the images of the ship and of its weapons)
+func|AB_LoadPendingAssets|5E8D9C||EAX=TList of cache controls: loads and frees them (the vanilla EnterCurrentSpace passes TfAB+1Ch as owner of the queue)
+func|TabShip.AddEnemy|65FF4C||EAX=ship EDX=enemy (Enemies + InitialEnemies)
+func|TabShip.AddTrackedShip|65FF70||EAX=ship EDX=tracked (the allies of the player)
+func|AB_ObjectAdd|65B520||EAX=TabObject: appends to the arcade object list
+func|TShip.RefreshAssignedItemSlots|6E9B74||EAX=TShip
+func|SE_OnUseCodeTranclucator|6327A4||script fn OnUseCodeTranclucator (the artefact OnUseCode): EAX=@args EDX=High ECX=code
+func|TfAB.ClearBattle|66A8C8||EAX=TfAB: PlayerArcadeShip := nil, then frees every arcade object
+func|TfShip2.ShowEquipmentInfo|6BA448||EAX=TfShip2 EDX=TItem CL=FromStorage: selects the item and opens/closes the Use side panel (the "Activate" button); the panel is only opened when [Self+3BDh]=0
+func|TfShip2.CanUseLocalStorage|6A7008||Oct26 IDB: EAX=Self -> AL Boolean; controls visibility of local storage panel
+func|TfShip2.StorageItemMouseUp|6BD864||Oct26 IDB: EAX=Self EDX=Sender ECX=KeyState stack=Point pointer; storage slot mouse action
+func|TfShip2.StorageToShipClicked|6C0688||Oct26 IDB: EAX=Self EDX=Sender; bulk retrieval from storage
+func|TfShip2.ShipToStorageClicked|6C096C||Oct26 IDB: EAX=Self EDX=Sender; bulk deposit to storage
+global|G_UseCodeItemCell|8133EC||indirection cell: dword -> the variable that holds the item whose OnUseCode is running (read PPointer(PPointer(cell)^)^)
+func|AB_ObjectDelete|65B554||EAX=TabObject: unlinks it from the arcade object list and frees it (TabShip.Destroy cleans the enemy / tracked lists of the others)
+func|TfAB.EnterMapView|66C280||EAX=TfAB: the battle in a bubble is over, the screen goes back to the map of the hyperspace route (CloseVictory first, ships detach their visuals)
+vmt|TabW14|54F890||TabW14 classref (the constructor takes it: EAX=classref DL=1)
+func|TabW14.Create|54F8AC||constructor: EAX=classref DL=1 -> EAX new TabW14, not yet in the arcade object list (AB_ObjectAdd adds it)
+func|TabW14.Launch|54F954||EAX=piece EDX=owner TabShip ECX=damage, stack Single angle (retn 4); +78 owner, +B0 damage, +B4 image w14_f / w14_s, +BC ExpireTick
+global|G_SoundManagerCell|8132A0||indirection cell: dword -> the variable SoundManager (PPointer(PPointer(cell)^)^ = the TSoundManager); F_MB_TSoundManager_Play = EAX=manager EDX=path WideString
+global|G_ArcadeFirstSoundsCell|813F84||indirection cell: dword -> array[0..17] of WideString, the sound of the first shot of each arcade weapon kind
+global|G_GovInfoCell|81312C||indirection cell: dword -> the regime table TGovermentInfo[5], 0xA0 bytes each (name, display name, relation deltas, quest chances, goods factors); read through the cell by 12 functions
+func|F_MB_Galaxy_Initialization|78E854||no arguments are read: reloads the engine Lang tables (the vanilla regime names are assigned here), called from MainLoop before ShipGreetings_ParseAll
+func|F_TGalaxy_RecalcTechLevel|7EB83C||EAX = the galaxy (Delphi register, ECX/EDX unused), returns AL (0, or 8 in the special simulation mode); recomputes GTL daily from the main technology of the coalition/pirate planets (see facts GalaxyTech.layout)
+global|G_GovLegalCell|81401C||indirection cell: dword -> the goods legality table [goods 0..7][race 0..4][regime 0..4] of bytes (0 = prohibited); strides 25 / 5 / 1 are in the code
+site|SITE_GOVLEGAL_1|6D560C||TShip.IsCargoGoodIllegalOnCurrentPlanet: cmp byte [edx+eax],0 ; jnz (edx = legal+goods*25+race*5, eax = regime)
+site|SITE_GOVLEGAL_2|6102A1||SE_ShipGoodsIllegalOnPlanet: cmp byte [eax+edx],0 ; jnz (eax = pointer part, edx = regime)
+site|SITE_GOVLEGAL_3|73640F||TPlanet_CalcAvailableGoodsSetsMask: cmp byte [ecx+ebx],0 ; jz (ecx = pointer part, ebx = regime)
+site|SITE_GOVLEGAL_4|74E873||TPlayer.FindProfitableTradeRoute (route start planet): cmp byte [eax+edx],0 ; jz
+site|SITE_GOVLEGAL_5|74E894||TPlayer.FindProfitableTradeRoute (route end planet): cmp byte [eax+edx],0 ; jz
+site|SITE_GOVLEGAL_6|591900||TfInfo.AddInfoSearchResult: cmp byte [eax+edx],0 ; jnz
+site|SITE_GOVLEGAL_7|595549||TfInfo.RunSearch: cmp byte [eax+edx],0 ; jnz
+site|SITE_GOVLEGAL_8|73C30D||TPlanet_BuildInfoPanel: cmp byte [eax+edx],0 ; jz
+site|SITE_GOVLEGAL_9|73C357||TPlanet_BuildInfoPanel: cmp byte [eax+edx],1 ; jz
+site|SITE_GOVLEGAL_10|73CDE0||TPlanet_BuildInfoPanel: cmp byte [eax+edx],0 ; jz
+site|SITE_GOVLEGAL_11|73CE24||TPlanet_BuildInfoPanel: cmp byte [eax+edx],1 ; jz
+global|G_GoodsParamsCell|814068||indirection cell: dword -> the goods parameter table (0x30 bytes per goods; +0x44 of goods 1 = the average price, integer)
+func|F_ForceGoodsScarcity|73B3CC||TPlanet: EAX=planet DL=True ECX=@set of goods (80 bits) -> makes those goods scarce (revolution events)
+func|F_ForceGoodsSurplus|73B520||TPlanet_DecayGoodsItem (IDB name): EAX=planet DL=True ECX=@set of goods -> makes those goods plentiful
+site|SITE_GOVGEN_POST|72ABF3||TStar_GeneratePlanets: after the engine loop that turns the roll [ebp-75h] into the regime of the planet ESI (merge point: mov eax, Galaxy)
+site|SITE_GOVREV_ROLL|734CC7||TPlanet_CalcGovChange: the roll is in EDI, the candidate loop starts (mov bl,4); ESI=planet, EBP=frame
+site|SITE_GOVREV_CAND|734CD8||TPlanet_CalcGovChange: movzx edx,byte[eax+edx*8+88h] ; cmp edi,edx ; jl next candidate (the gate site starts at the load because the cmp+jl pair alone is 4 bytes; BL = the candidate)
+site|SITE_GOVREV_EVENTS|734EA4||TPlanet_CalcGovChange: cmp eax,4 ; ja default -- the switch of the goods events (EAX = candidate, ESI = planet)
+func|F_RndFloat01|8020D4||RndFloat_0_1: EAX = a RandomState value (by value, nothing is advanced) -> ST0 = a float in (0,1]
+site|SITE_GOVYARD_1|73A56E||TPlanet_GenEquipShop_Hull: cmp byte [esi+77h],0 ; jnz (ESI = planet, EBX = the hull type just drawn)
+site|SITE_GOVYARD_2|73A57E||TPlanet_GenEquipShop_Hull: cmp byte [esi+77h],1 ; jnz
+site|SITE_GOVYARD_3|73A58C||TPlanet_GenEquipShop_Hull: cmp byte [esi+77h],3 ; jnz
+site|SITE_GOVYARD_4|73A5B4||TPlanet_GenEquipShop_Hull: cmp byte [esi+77h],4 ; jnz
+site|SITE_GOVYARD_RETRY|73A557||TPlanet_GenEquipShop_Hull: the retry label of the hull loop (cmp ebp,64h ; jg): where a refused hull goes
+site|SITE_GOVARMS|735556||TPlanet.TryTriggerEconomicEvent: movzx eax,[ebx+77h] ; sub al,4 ; jnz skip (arms shortage only under democracy; EBX = planet)
+site|SITE_GOVPLANETGOV|620B29||SE_PlanetGov: call ScriptVM_VarGet_Str (the new regime -> AL, EBX = planet); the hook is on the CALL, not on the store `mov [ebx+77h],al` (the read-only path jumps to the instruction after the store)
+site|SITE_GOVREROLL_DOMI|7329C4||TPlanet_NextDay: call RandRange(0, 4, @RandomState) whose result goes to [ebx+77h]: a dominator on the planet of the Keller research star re-rolls the regime (20 % per ship per day); EBX = the planet
+site|SITE_GOVREROLL_LIB|7F24CB||TStar_UpdateBattleState_And_PlanetOwners: call Rnd(0, 4, [esi+0Ch]) whose result goes to [esi+77h]: the liberation of a pirate planet gives it a random regime; ESI = the planet
+site|SITE_GOVLOADLOOP|72FBFB||TPlanet_LoadFromBlock: cmp esi,5 ; jnz loop -- the loop over the regime names (ESI = the next index)
+func|F_MB_LStrPos|405A78||Pos for AnsiString (MB_LStrPos): EAX = needle, EDX = text -> EAX = 1-based position or 0
+func|F_DecodeScriptGovMask|647E54||DecodeScriptGovernmentMask: EAX = the value of a script planet binding -> AL = the mask of regimes (bit0 clear = all five = 1Fh)
+site|SITE_GOVRULE_1|7ADAF9||GovGreetings_ParseAll: call MB_LStrPos(Democracy) for CurPlanetGovernment (rule ESI, mask byte +15h)
+site|SITE_GOVRULE_2|7AE60E||GovGreetings_ParseAll: call MB_LStrPos(Democracy) for ToPlanetGovernment (rule ESI, mask byte +2Ah)
+site|SITE_GOVRULE_3|7A97E3||ShipGreetings_ParseAll: call MB_LStrPos(Democracy) for LastPlanetGovernment (rule ESI, mask byte +47h)
+site|SITE_GOVRULE_4|7AA393||ShipGreetings_ParseAll: call MB_LStrPos(Democracy) for ToPlanetGovernment (rule ESI, mask byte +5Eh)
+site|SITE_GOVRULE_5|7AAA11||ShipGreetings_ParseAll: call MB_LStrPos(Democracy) for ToPlanetGovernment (rule ESI, mask byte +5Eh)
+site|SITE_GOVMASK_1|64B65B||sub_64B358 (script planet bindings): movzx ecx,[esi+77h] ; cmp cl,7 ; ja Lx ; and ecx,7Fh ; bt [edx+eax*8+7],ecx ; Lx: jnb fail (EDX = array, EAX = index)
+site|SITE_GOVMASK_2|73C50C||TPlanet_BuildInfoPanel: cmp cl,7 ; ja Lx ; bt [edx+eax*4+15h],ecx -- GovGreetings CurPlanetGovernment mask (EDX = array, EAX = index*17)
+site|SITE_GOVMASK_3|73CFD0||TPlanet_BuildInfoPanel: cmp cl,7 ; ja Lx ; bt [edx+eax*4+2Ah],ecx -- GovGreetings ToPlanetGovernment mask
+site|SITE_GOVMASK_4|743FA5||TNormalShip.SelectSituationalMessage: cmp cl,7 ; ja Lx ; bt [edx+eax*4+5Eh],ecx -- ShipGreetings ToPlanetGovernment mask (EAX = index*33)
+site|SITE_GOVMASK_5|7462B0||TNormalShip.SelectSituationalMessage: cmp cl,7 ; ja Lx ; bt [edx+eax*4+47h],ecx -- ShipGreetings LastPlanetGovernment mask
+site|SITE_GOVSCRIPTSTORE|64C362||sub_64C... (script bindings loader): mov edx,[esi+14h] ; mov [edx+ebx*8+7],al right after the call of DecodeScriptGovernmentMask (ESI = loader, EBX = index*3)
+global|G_EconomyInfoCell|813DD0||indirection cell (IDB name g_PerPlanetTypeScience): dword -> the planet economy info table (0x10 per economy: three BSTR names, +0Ch = InventionProgressScale float); read by TPlanet.CalculateInventionProgressRate
+site|SITE_ECOFACTOR|734759||TPlanet_UpdateTradeGoods: movzx eax,[edi+6Ch] ; mov eax,[esi+eax*4+20h] -- the economy factor of the goods (EDI = planet, ESI = the goods row of the table)
+site|SITE_ECOLOADLOOP|72FBB6||TPlanet_LoadFromBlock: cmp esi,3 ; jnz loop -- the loop over the economy names (ESI = the next index)
+site|SITE_ECORULE_1|7AD9EE||GovGreetings_ParseAll: call MB_LStrPos(Industrial) for CurPlanetEconomy (rule ESI, mask byte +14h)
+site|SITE_ECORULE_2|7AE503||GovGreetings_ParseAll: call MB_LStrPos(Industrial) for ToPlanetEconomy (rule ESI, mask byte +29h)
+site|SITE_ECORULE_3|7A96D8||ShipGreetings_ParseAll: call MB_LStrPos(Industrial) for LastPlanetEconomy (rule ESI, mask byte +46h)
+site|SITE_ECORULE_4|7AA288||ShipGreetings_ParseAll: call MB_LStrPos(Industrial) for ToPlanetEconomy (rule ESI, mask byte +5Dh)
+site|SITE_ECOGEN|72AC71||TStar_GeneratePlanets: mov eax,esi ; call CalcMaxPopulation -- right after the economy [esi+6Ch] of the planet ESI was drawn
+func|F_TPlanet_CalcShopCapacity|73B1FC||IDA: TPlanet_CalcShopCapacity; EAX = planet -> EAX = the target count of the equipment shop (economy: agricultural -2, industrial +2; clamp 10..20)
+site|SITE_ECOICON_1|67AA92||TfGalaxy2.ShowStarInfo: movzx eax,[eax+6Ch] ; test al,al -- is there an economy icon (agricultural 0 or industrial 2)
+site|SITE_ECOICON_2|67AAB7||TfGalaxy2.ShowStarInfo: movzx eax,[eax+6Ch] ; sub al,1 -- which icon
+site|SITE_ECOICON_3|76FA12||TfStarMap.ShowObjectInfo: movzx eax,[eax+6Ch] ; test al,al -- is there an economy icon
+site|SITE_ECOICON_4|76FA4D||TfStarMap.ShowObjectInfo: movzx eax,[eax+6Ch] ; sub al,1 -- which icon
+site|SITE_ECOICON_5|77B934||TfStarMap.ShowFilmObjectInfo: movzx eax,[eax+10h] ; test al,al -- is there an economy icon (the record of the film, economy at +10h)
+site|SITE_ECOICON_6|77B964||TfStarMap.ShowFilmObjectInfo: movzx eax,[eax+10h] ; sub al,1 -- which icon
+site|SITE_ECOSCRIPT|620BB5||SE_PlanetEco: call ScriptVM_VarGet_Str (the new economy -> AL, EBX = planet); the hook is on the CALL, not on the store `mov [ebx+6Ch],al`
+func|TfGameSettings2.AddExtendedOptionLabel|5CAF04||EAX=Self EDX=OptionName(WideString) ECX=Caption(WideString) [stack: Boolean] -> EAX=TLabelGI, retn 4; sets CurrentExtendedOption; prologue 55 8B EC 83 C4 E8 53 56
+func|TfGameSettings2.AddExtendedOptionSlider|5CB680||EAX=Self EDX=ValueLabel ECX=Minimum [stack, pushed in this order: Maximum, Position, UnusedStep, Callback.Data, Callback.Code], retn 14h; calls the callback with the new TCountBarGI; prologue 55 8B EC 83 C4 F0 53 56
+func|TfGameSettings2.FormatExtendedInteger|5CBF14||EAX=Self EDX=Sender(TCountBarGI): ValueLabel(+90h).SetText(HelpText + tag + IntToStr(Position(+128h)) + </color>); prologue 55 8B EC 6A 00 6A 00 6A 00
+func|TfGameSettings2.FormatExtendedPercent|5CC35C||EAX=Self EDX=Sender: the same with a trailing percent sign; prologue 55 8B EC 6A 00 6A 00 6A 00
+func|TfGameSettings2.ApplyClicked|5C87B8||EAX=Self EDX=Sender: saves the extended options into newgame.txt and starts the generation; prologue 55 8B EC B9 28 00 00 00
+func|TfGameSettings2.ResetExtendedSettingsClicked|5CA5BC||EAX=Self EDX=Sender: sets every extended option to its default (ActiveExtendedGroup +134h is switched meanwhile); prologue 53 56 8B D8 8B B3 34 01
+func|TfGameSettings2.SetExtendedOptionValue|5CBE2C||EAX=Self EDX=OptionName(WideString) ECX=Value: looks in ExtendedGroupPanels[ActiveExtendedGroup], a slider gets SetPosition; prologue 55 8B EC 83 C4 F4 53 56
+vmt|TRadioGroupGI|4A7CF4||RadioGroup control class (instance size $128); UserValue +8Ch: 0 = unchecked image, 1 = checked image of an item
+func|TRadioGroupGI.SelectItem|4A8058||EAX=Self EDX=WideString item name (checks the item named so, unchecks the rest; no SelectionChanged callback)
+func|F_FindMessageLoop|7A4A64||EAX=WideString form name -> TMessageLoopGI or nil (case-sensitive; scans the registered screens)
+func|F_GetInnermostScreenLoop|7B0708||no args -> EAX = innermost open screen loop (current registered screen, then ChildLoop +0Ch while set)
+func|F_VarSetStr|46142C||ScriptVM_VarSet_Str / EAX=dst var, EDX=WideString (assigns a copy)
+func|F_Crc32|45EF5C||EAX=ptr EDX=len ->EAX (CRC32, table at 80A9C0 = standard poly EDB88320); signed 'cmp ebx,ecx / jge' loop test at 45EF7A; pusha/popa, keeps all regs but EAX; callers: TSaver.Execute, LoadGame, others; prologue 55 8B EC 83 C4 F4 53 89 55 F8
+func|F_HandleAppDeactivated|8040D0||Rangers.dpr HandleApplicationDeactivated (2026-10-06 build: 8040D0); no args, no result; live part = `if WindowedModeRequested then Exit; RuntimeActive := False`, the rest is dead code; prologue 53 56 83 C4 F8 A1 ?? ?? ?? ?? 80 38 00 0F 85 ?? ?? ?? ?? A1 ?? ?? ?? ?? C6 00 00 E9
+site|AG.TfGov.OnOpen+BE6|51D902||AlexGoD 10-06 0051D902; // Address: 0x0051D902 -> fGov.pas:494 (TfGov.GovernmentPlanetBattleCompletion: Defeat Consolation Prize hook)
+site|AG.TfGov.OnOpen+C92|51D9AE||AlexGoD 10-06 0051D9AE; // Jumps directly to 0x0051D9AE where money is credited and dialog displays <Money> correctly.
+site|AG.TfGov.OnOpen+F55|51DC71||AlexGoD 10-06 0051DC71; // Address: 0x0051DC71 -> fGov.pas:534 (TfGov.GovernmentPlanetBattleCompletion: Base Victory Reward hook)
+site|AG.TfGov.OnOpen+F5D|51DC79||AlexGoD 10-06 0051DC79; push 0x0051DC79
+site|AG.TfGov.ShowBribeOffer+87|5219BF||AlexGoD 10-06 005219BF; static const DWORD ADDR_BRIBE_OFFER_DIV_CALL = 0x005219BF; // mov eax, [eax+0x60]; idiv 100 (11 bytes in ShowB
+site|AG.TfGov.PayBribe+76|521D72||AlexGoD 10-06 00521D72; static const DWORD ADDR_BRIBE_PAY_DIV_CALL = 0x00521D72; // mov eax, [eax+0x60]; idiv 100 (11 bytes in PayBrib
+site|AG.TfGov.ShowMapOffer+63|523FD7||AlexGoD 10-06 00523FD7; static const DWORD ADDR_MAP_OFFER_CALL = 0x00523FD7; // call 0x802448 (RoundAndTruncateToTens in ShowMapOffer)
+site|AG.TfGov.BuyMap+60|524250||AlexGoD 10-06 00524250; static const DWORD ADDR_MAP_BUY_CALL = 0x00524250; // call 0x802448 (RoundAndTruncateToTens in BuyMap)
+func|TfRuinsTalk.AddChoice|559E88||AlexGoD 10-06 00559E88; s_fnAddChoice = 0x00559E88;
+site|AG.TfRuinsTalk.BuildBuiltinServiceOptions+658|562408||AlexGoD 10-06 00562408; s_pirateChoiceHookTarget = 0x00562408;
+site|AG.TfRuinsTalk.BuildBuiltinServiceOptions+65D|56240D||AlexGoD 10-06 0056240D; // [esp + 0]: return address to 0x0056240D
+site|AG.TfRuinsTalk.ShowMilitaryBaseWarOperationDialog+54|56D6B8||AlexGoD 10-06 0056D6B8; static const DWORD ADDR_WAR_OPERATION_CALL = 0x0056D6B8; // call 0x7ed0b8 (ComputeScaledHugeMoney)
+site|AG.TfRuinsTalk.BuyScienceBaseResearchProgram+29|57398D||AlexGoD 10-06 0057398D; static const DWORD ADDR_SB_BOSS_PROG_HOOK = 0x0057398D; // Start of cost calculation in BuyScienceBaseResearch
+site|AG.TfRuinsTalk.BuyScienceBaseResearchProgram+78|5739DC||AlexGoD 10-06 005739DC; push 0x005739DC // Resume execution at 0x005739DC (movzx eax, byte ptr [0x81b6dc])
+site|AG.TfRuinsTalk.ShowBusinessCenterMedicalPolicyDialog+E1|5763A1||AlexGoD 10-06 005763A1; static const DWORD ADDR_INSURANCE_CHECK_CALL = 0x005763A1; // call 0x7ecfd8 (ComputeScaledAverageMoney check b
+site|AG.TfRuinsTalk.BuyBusinessCenterMedicalPolicy+64|576694||AlexGoD 10-06 00576694; static const DWORD ADDR_INSURANCE_TOKEN_CALL = 0x00576694; // call 0x7ecfd8 (ComputeScaledAverageMoney for <Mo
+site|AG.TfRuinsTalk.BuyBusinessCenterMedicalPolicy+C8|5766F8||AlexGoD 10-06 005766F8; static const DWORD ADDR_INSURANCE_BUY_CALL = 0x005766F8; // call 0x7ecfd8 (ComputeScaledAverageMoney deduction
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+369|576E35||AlexGoD 10-06 00576E35; 0x00576E35, 0x00576E57, // CreateRC (Ranger Center: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+38B|576E57||AlexGoD 10-06 00576E57; 0x00576E35, 0x00576E57, // CreateRC (Ranger Center: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+7E4|5772B0||AlexGoD 10-06 005772B0; 0x005772B0, 0x005772D2, // CreatePB (Pirate Base: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+806|5772D2||AlexGoD 10-06 005772D2; 0x005772B0, 0x005772D2, // CreatePB (Pirate Base: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+CA6|577772||AlexGoD 10-06 00577772; 0x00577772, 0x00577795, // CreateWB (Military Base: Min = /2, Max = *3)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+CC9|577795||AlexGoD 10-06 00577795; 0x00577772, 0x00577795, // CreateWB (Military Base: Min = /2, Max = *3)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+1169|577C35||AlexGoD 10-06 00577C35; 0x00577C35, 0x00577C59, // CreateSB (Science Base: Min = *1, Max = *4)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+118D|577C59||AlexGoD 10-06 00577C59; 0x00577C35, 0x00577C59, // CreateSB (Science Base: Min = *1, Max = *4)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+1626|5780F2||AlexGoD 10-06 005780F2; 0x005780F2, 0x00578114, // CreateBK (Business Center: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+1648|578114||AlexGoD 10-06 00578114; 0x005780F2, 0x00578114, // CreateBK (Business Center: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+1AE8|5785B4||AlexGoD 10-06 005785B4; 0x005785B4, 0x005785D6 // CreateMC (Medical Center: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+1B0A|5785D6||AlexGoD 10-06 005785D6; 0x005785B4, 0x005785D6 // CreateMC (Medical Center: Min = /2, Max = *2)
+site|AG.TfRuinsTalk.ShowBusinessCenterInvestmentDialog+2A40|57950C||AlexGoD 10-06 0057950C; static const DWORD ADDR_WAR_SUBSIDY_CALL = 0x0057950C; // call 0x80203c (SeededRandomIntRange in cpWarSubsidy)
+site|AG.TfRuinsTalk.ShowMedicalCenterIllnessTreatmentDialog+2E8|57D304||AlexGoD 10-06 0057D304; static const DWORD ADDR_DISEASE_TOTAL_CALL = 0x0057D304; // call 0x790204 (GenerateValueForSizeLevel for total
+site|AG.TfRuinsTalk.ShowMedicalCenterIllnessTreatmentDialog+45D|57D479||AlexGoD 10-06 0057D479; static const DWORD ADDR_DISEASE_CHOICE_CALL = 0x0057D479; // call 0x790204 (GenerateValueForSizeLevel for indi
+site|AG.TfRuinsTalk.TreatSelectedDiseaseAtMedicalCenter+E0|57DF50||AlexGoD 10-06 0057DF50; static const DWORD ADDR_DISEASE_TREAT_CALL = 0x0057DF50; // call 0x790204 (GenerateValueForSizeLevel on single
+site|AG.TfRuinsTalk.ShowMedicalCenterStimulantDialog+54E|57ECC6||AlexGoD 10-06 0057ECC6; static const DWORD ADDR_STIMULANT_TEXT_CALL = 0x0057ECC6; // call 0x790204 (GenerateValueForSizeLevel in dialo
+site|AG.TfRuinsTalk.ShowMedicalCenterStimulantDialog+6EF|57EE67||AlexGoD 10-06 0057EE67; static const DWORD ADDR_STIMULANT_CHOICE_CALL = 0x0057EE67; // call 0x790204 (GenerateValueForSizeLevel for ch
+site|AG.TfRuinsTalk.BuySelectedStimulantAtMedicalCenter+177|57F68B||AlexGoD 10-06 0057F68B; static const DWORD ADDR_STIMULANT_BUY_CALL = 0x0057F68B; // call 0x790204 (GenerateValueForSizeLevel on purcha
+func|TKling.RefreshCombatSkills|5B7CD8||AlexGoD 10-06 005B7CD8; static DWORD g_warriorOrigCallAddr = 0x005B7CD8;
+site|AG.TThreadCreateNewGame.Execute+26C6|5BF6D2||AlexGoD 10-06 005BF6D2; if (callerAddr == 0x005BF6D2 // callerAddr == 0x005BF9B0) return;
+site|AG.TThreadCreateNewGame.Execute+279B|5BF7A7||AlexGoD 10-06 005BF7A7; if (callerAddr == 0x005BF7A7) return;
+site|AG.TThreadCreateNewGame.Execute+27E2|5BF7EE||AlexGoD 10-06 005BF7EE; if (callerAddr == 0x005BF7EE) return;
+site|AG.TThreadCreateNewGame.Execute+29A4|5BF9B0||AlexGoD 10-06 005BF9B0; if (callerAddr == 0x005BF6D2 // callerAddr == 0x005BF9B0) return;
+site|AG.TRuins_CreateAndEquip+1E8|69AACC||AlexGoD 10-06 0069AACC; // 6. TRuins Hook in TRuins.Init (Call redirect at 0x0069AACC)
+func|TShip.CalculateWealth|6C9C68||AlexGoD 10-06 006C9C68; // Address: 0x006C9C68 -> aShip.pas:2751 (TShip.CalculateWealth)
+func|TShip.GetPrisonTermRemaining|6D4D44||AlexGoD 10-06 006D4D44; DWORD fnRemainingDays = 0x006D4D44; // TShip.RemainingDaysInPrison
+func|TShip.GetPrisonReleaseCost|6D4DC4||AlexGoD 10-06 006D4DC4; static const DWORD ADDR_PRISON_BAIL_FUNC = 0x006D4DC4; // TShip.GetPrisonReleaseCost entry point
+site|AG.TShip.CreateAndEquipDefGenerator+2E|6E16AA||AlexGoD 10-06 006E16AA; if (callerAddr == 0x006E16AA) return;
+func|TFuelTanks.Init|6FD5C0||AlexGoD 10-06 006FD5C0; // 2. TFuelTanks.Init Hook at 0x006FD5C0
+site|AG.TFuelTanks.Init+3B|6FD5FB||AlexGoD 10-06 006FD5FB; // Epilogue is at matchInit + 0x3B (0x006FD5FB)
+site|AG.TFuelTanks.SaveToBuffer+A|6FD612||AlexGoD 10-06 006FD612; // 2a. TFuelTanks.SaveToBuffer -> TEquipment.SaveToBuffer call at matchInit + 0x52 (0x006FD612):
+site|AG.TFuelTanks.LoadFromBuffer+2D|6FD669||AlexGoD 10-06 006FD669; // 2b. TFuelTanks.LoadFromBuffer exit at matchInit + 0xA9 (0x006FD669):
+func|TFuelTanks.CalculateGeneratedCapacity|6FD978||AlexGoD 10-06 006FD978; // 4. TFuelTanks.CalculateCapacity at 0x006FD978
+func|TFuelTanks.HasStandardStats|6FDB44||AlexGoD 10-06 006FDB44; // 1. TFuelTanks.HasStandardStats at 0x006FDB44
+site|AG.TEngine.Init+42|6FE246||AlexGoD 10-06 006FE246; // 2. TEngine.Init Epilogue Hook at 0x006FE246
+func|TEngine.SaveToBuffer|6FE250||AlexGoD 10-06 006FE250; // 2a. TEngine.SaveToBuffer -> TEquipment.SaveToBuffer (at ~0x006FE250):
+site|AG.TEngine.LoadFromBuffer+50|6FE2E0||AlexGoD 10-06 006FE2E0; // 2b. TEngine.LoadFromBuffer exit (at ~0x006FE2E0):
+func|TRadar.CalculateGeneratedRange|6FF910||AlexGoD 10-06 006FF910; // 4. TRadar.CalculateRadius at 0x006FF910
+func|TScaner.CalculateGeneratedScanPower|70054C||AlexGoD 10-06 0070054C; // 4. TScaner.CalculatePower at 0x0070054C
+func|TRepairRobot.CalculateGeneratedRepairPoints|7011C8||AlexGoD 10-06 007011C8; // 4. TRepairRobot.CalculateRepair at 0x007011C8
+site|AG.TCargoHook.Init+4F|701BD3||AlexGoD 10-06 00701BD3; // Epilogue is at matchInit + 0x4F (0x00701BD3)
+func|TCargoHook.CalculateGeneratedPickupPower|702100||AlexGoD 10-06 00702100; // 4. TCargoHook.CalculateMass at 0x00702100
+func|TCargoHook.CalculateGeneratedRange|702114||AlexGoD 10-06 00702114; // 5. TCargoHook.CalculateRadius at 0x00702114
+site|AG.TDefGenerator.Init+3C|703324||AlexGoD 10-06 00703324; // 2. TDefGenerator.Init Epilogue Hook at 0x00703324
+site|AG.TDefGenerator.SaveToBuffer+A|70333E||AlexGoD 10-06 0070333E; // 2a. TDefGenerator.SaveToBuffer -> TEquipment.SaveToBuffer (at ~0x0070333E):
+site|AG.TDefGenerator.LoadFromBuffer+20|70337C||AlexGoD 10-06 0070337C; // 2b. TDefGenerator.LoadFromBuffer exit (at ~0x0070337C):
+func|TDefGenerator.CalculateGeneratedDamageFactor|7035AC||AlexGoD 10-06 007035AC; // 4. TDefGenerator.CalculateGeneratedDamageFactor at 0x007035AC
+site|AG.TSatellite.InitGenerated+337|709563||AlexGoD 10-06 00709563; add esp, 8 // Clean up 8-byte double allocated by caller at 0x00709563!
+site|AG.TSatellite.InitGenerated+33E|70956A||AlexGoD 10-06 0070956A; static const DWORD ADDR_PROBE_COST_HOOK = 0x0070956A; // call 0x802448 + mov [esi+0x20], eax (8 bytes in TSate
+site|AG.TSatellite.InitGenerated+346|709572||AlexGoD 10-06 00709572; push 0x00709572 // Resume execution at 0x00709572
+func|TBufEC.GetByte|7B81F4||AlexGoD 10-06 007B81F4; static DWORD g_readByteFromBufferAddr = 0x007B81F4;
+func|TCargoHook.SaveToBuffer|701BE0||EAX=item EDX=TBufEC; override: TEquipment.SaveToBuffer then TechLevel/PickupPower/Range/pull speeds
+func|TCargoHook.LoadFromBuffer|701C28||EAX=item EDX=TBufEC ECX=TGalaxy
+func|TEquipment.Clone|6F779C||EAX=item ->EAX new item (virtual slot $48; TCargoHook does not override it)
+func|TBufEC.AddInt32|7B7EF0||EAX=TBufEC EDX=value: EnsureWriteCapacity(4), store at Data+Position, Position+=4
+func|TCargoHook.Init|701B84||EAX=item EDX=weight CL=level, [stack]=owner (ret 4); stats from CargoHookLevelStats[level], cost, MicroModuleIndex=0
+func|TCargoHook.CalculateGeneratedMinPullSpeed|702128||EAX=item ->ST0 (Single); CargoHookLevelStats[TechLevel].MinPullSpeed (= Lang mSpeedFar)
+func|TCargoHook.CalculateGeneratedMaxPullSpeed|702144||EAX=item ->ST0 (Single); CargoHookLevelStats[TechLevel].MaxPullSpeed (= Lang mSpeedClose)
+func|TCargoHook.CalculateGeneratedCost|7021F0||EAX=item ->EAX; CalculateGeneratedCargoHookCost(Weight, TechLevel, OwnerId)
+func|TPlanet.GenerateEquipmentOffer|73AE10||EAX=planet EDX=ship (buyer) CL=item type ->EAX TEquipment; the shop of the player (ship = player) and the private catalogs of NPC
+func|TShip.CreateAndEquipCargoHook|6E162C||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX TCargoHook; new NPC ships (TCargoHook.Create + Init + Inventory.Add + EquipItem)
+func|TBlockParEC.FindBlockByPath|7B2EB8||EAX=block EDX=path (WideString) ->EAX child block or nil (GetEl non-raising, kind 2 only)
+func|TBlockParEC.GetBlockCount|7B303C||EAX=block ->EAX number of child blocks ([block+14h])
+func|TBlockParEC.GetBlockByIndex|7B30AC||EAX=block EDX=index ->EAX child block
+func|TBlockParEC.GetBlockNameByIndex|7B3178||EAX=block EDX=index ECX=&result WideString
+func|IsBonusCompatibleWithEquipment|70D58C||EAX=module index EDX=equipment ->AL; templates are G_ItemDB[i] (292 bytes): +DC AllowedCustomHullFactions, +E5 AllowedItemTypes, +F0 AllowedCustomWeaponTypes (WideStrings)
+func|ApplySpecialMicroModule|70CB98||EAX=module index EDX=equipment: SpecialModuleIndex=index+1, Weight/Cost by the template's Size/Cost percents
+func|RemoveSpecialMicroModule|70CE04||EAX=equipment: undoes ApplySpecialMicroModule, SpecialModuleIndex=0
+func|CanCargoHookHandleItem|6F6F3C||EAX=item EDX=ship ->AL; the one predicate behind every pick-up into the hold (player click, ship loops, NPC, stations); reads TShip.GetCargoHook ([ship+110h])
+func|TCargoHook.GetInfoText|7025F0||EAX=item EDX=ColorTag(BSTR) ECX=ship, [stack]=&result WideString (ret 4); text from LocalizedText('Items.CargoHook.Text'/KlingText) + bonuses + condition
+func|TEquipment.GetBrokenInBattleText|6F89E0||EAX=item EDX=&result WideString
+func|TEquipment.GetBrokenInUseText|6F8C28||EAX=item EDX=&result WideString
+func|TEquipment.GetBrokenByForceText|6F8E68||EAX=item EDX=&result WideString
+func|TEquipment.GetConditionText|6F830C||EAX=item DL=prefix new line ECX=&result WideString
+func|TEngine.LoadFromBuffer|6FE290||EAX=item EDX=TBufEC ECX=TGalaxy
+func|TEngine.Init|6FE204||EAX=item EDX=weight CL=level, [stack]=owner (ret 4); Speed/JumpRange from EngineLevelStats[level], OutputPercent=100, cost
+func|TEngine.CalculateGeneratedSpeed|6FE5E4||EAX=item ->EAX (word table value); EngineLevelStats[TechLevel].Speed (= Lang mSpeed)
+func|TEngine.CalculateGeneratedJumpRange|6FE5F4||EAX=item ->AL (ShortInt); EngineLevelStats[TechLevel].JumpRange (= Lang mJump)
+func|TEngine.CalculateGeneratedCost|6FE694||EAX=item ->EAX; CalculateGeneratedEngineCost(Weight, TechLevel, OwnerId)
+func|TEngine.GetInfoText|6FEAE8||EAX=item EDX=ColorTag(BSTR) ECX=ship, [stack]=&result WideString (ret 4); LocalizedText('Items.Engine.Text'/KlingText) + bonuses + condition
+func|TShip.ScriptItemsAct|6F2B98||EAX=ship DL=event kind ECX=object1, [stack] object2, param (ret 8) ->EAX param; runs the ActCode of CustomShipInfos, Inventory items (TEquipmentWithActCode / ScriptItem) and equipped Artefacts
+func|TEquipment.Equip|6F7F4C||EAX=item: EquippedFlag=1, then event_item_equip for ScriptItem / TEquipmentWithActCode (guard: galaxy, not destroying, player exists)
+func|TEquipment.Unequip|6F7FB0||EAX=item (virtual slot $2C): EquippedFlag=0, then event_item_unequip
+func|F_GetCachedActionCode|6522D4||EAX=&cache (var TScriptCache; created when nil) EDX=name(BSTR) ECX=config block ->EAX TScriptCacheUnit or nil (needs a child block OnActCode; params OnActCodeTypes / OnActStepTypes)
+func|F_RunScriptCode|651704||EAX=context name (BSTR) EDX=code ECX=parent code
+func|F_ScriptSnap|652660||EAX=&snapshot (12 bytes)
+func|F_ScriptUnSnap|6526BC||EAX=&snapshot
+global|G_ScriptItemContextStackCell|8135F8||cell -> variable -> TList (the script-context stack of the same name)
+global|G_ScriptItemInfoContextStackCell|813464||cell -> variable -> TList (the script-context stack of the same name)
+global|G_ScriptActionShipStackCell|8136A4||cell -> variable -> TList (the script-context stack of the same name)
+global|G_ScriptActionObject1StackCell|813DAC||cell -> variable -> TList (the script-context stack of the same name)
+global|G_ScriptActionObject2StackCell|813E8C||cell -> variable -> TList (the script-context stack of the same name)
+global|G_ScriptActionParamStackCell|813FB8||cell -> variable -> TList (the script-context stack of the same name)
+global|G_ScriptActionTypeStackCell|813824||cell -> variable -> TList (the script-context stack of the same name)
+func|TShip.CreateAndEquipEngine|6E14EC||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX TEngine; new NPC ships (TEngine.Create + Init + Inventory.Add + EquipItem)
+func|TFuelTanks.SaveToBuffer|6FD608||EAX=item EDX=TBufEC
+func|TFuelTanks.LoadFromBuffer|6FD63C||EAX=item EDX=TBufEC ECX=TGalaxy
+func|TFuelTanks.GetInfoText|6FDC30||EAX=item EDX=ColorTag ECX=ship, [stack]=&result (ret 4)
+func|TFuelTanks.CalculateGeneratedCost|6FDA30||EAX=item ->EAX
+func|TShip.CreateAndEquipFuelTanks|6E149C||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX
+func|TRadar.SaveToBuffer|6FF684||EAX=item EDX=TBufEC
+func|TRadar.LoadFromBuffer|6FF6AC||EAX=item EDX=TBufEC ECX=TGalaxy
+func|TRadar.Init|6FF648||EAX=item EDX=weight CL=level, [stack]=owner (ret 4)
+func|TRadar.GetInfoText|6FFB88||EAX=item EDX=ColorTag ECX=ship, [stack]=&result (ret 4)
+func|TRadar.CalculateGeneratedCost|6FF9B0||EAX=item ->EAX
+func|TShip.CreateAndEquipRadar|6E153C||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX
+func|TScaner.Init|70026C||EAX=item EDX=weight CL=level, [stack]=owner (ret 4)
+func|TScaner.GetInfoText|7007BC||EAX=item EDX=ColorTag ECX=ship, [stack]=&result (ret 4)
+func|TScaner.CalculateGeneratedCost|7005FC||EAX=item ->EAX
+func|TShip.CreateAndEquipScanner|6E158C||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX
+func|TRepairRobot.SaveToBuffer|700EAC||EAX=item EDX=TBufEC
+func|TRepairRobot.LoadFromBuffer|700ED4||EAX=item EDX=TBufEC ECX=TGalaxy
+func|TRepairRobot.Init|700E70||EAX=item EDX=weight CL=level, [stack]=owner (ret 4)
+func|TRepairRobot.GetInfoText|701428||EAX=item EDX=ColorTag ECX=ship, [stack]=&result (ret 4)
+func|TRepairRobot.CalculateGeneratedCost|701268||EAX=item ->EAX
+func|TShip.CreateAndEquipRepairRobot|6E15DC||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX
+func|TDefGenerator.SaveToBuffer|703334||EAX=item EDX=TBufEC
+func|TDefGenerator.LoadFromBuffer|70335C||EAX=item EDX=TBufEC ECX=TGalaxy
+func|TDefGenerator.Init|7032E8||EAX=item EDX=weight CL=level, [stack]=owner (ret 4)
+func|TDefGenerator.GetInfoText|703800||EAX=item EDX=ColorTag ECX=ship, [stack]=&result (ret 4)
+func|CalculateGeneratedDefGeneratorCost|703638||EAX=weight EDX=level ECX=owner ->EAX (a free function: the defense generator has no TDefGenerator.CalculateGeneratedCost)
+func|TShip.CreateAndEquipDefGenerator|6E167C||EAX=ship EDX=weight CL=level, [stack]=owner (ret 4) ->EAX
+func|SITE_EQACT_00|50B822||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_01|51A09E||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_02|63239D||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_03|672A67||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_04|682336||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_05|682388||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_06|6AA2F6||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_07|6AA388||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_08|6AB54B||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_09|6AE419||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_10|6AE463||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_11|6AEBB6||Equipment ActCode: source + audited current-build IDA map
+site|SITE_EQACT_12|6AF6B3||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_13|6B01C4||Equipment ActCode: source + audited current-build IDA map
+site|SITE_EQACT_14|6B0220||Equipment ActCode: source + audited current-build IDA map
+site|SITE_EQACT_15|6B05D9||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_16|6B100F||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_17|6B48C1||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_18|6BA696||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_19|6D1BA4||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_20|6D8823||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_21|6DE62F||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_22|6DEB97||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_23|6F2E77||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_24|6F7F94||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_25|6F7FF8||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_26|7665BB||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_27|76A572||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_28|76BE2E||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_29|773A8B||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_30|7E2CC9||Equipment ActCode: source + audited current-build IDA map
+func|SITE_EQACT_31|7F8095||Equipment ActCode: source + audited current-build IDA map
+func|F_RunItemConfigActionCode|653344||Equipment ActCode: source + audited current-build IDA map
+func|TEquipment.Destroy|6F713C||Equipment ActCode: source + audited current-build IDA map
+func|TShip.EquipItem|6D67A0||Equipment ActCode: source + audited current-build IDA map
+func|TShip.UnequipSlot|6D6828||Equipment ActCode: source + audited current-build IDA map
+func|TScript.PublishCurrentShip|649AF4||Equipment ActCode: source + audited current-build IDA map
+func|F_RunItemUseCode|65315C||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TfShip2.UseMouseUp|6B6E74||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TfShip2.OpenUseSidePanel|6BCBE0||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TfShip2.ReturnSelectedHoldEntry|6B178C||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TfShip2.RefreshShipView|6A97F4||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TfShip2.CloseClicked|6A7BC8||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|F_HasPendingScriptRequests|6465B4||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TGalaxy.CheckIntegrityChecksum1|7DBC08||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TGalaxy.CheckIntegrityChecksum2|7DBCA0||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TGalaxy.PrimeIntegrityChecksum1|7DBA50||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TGalaxy.PrimeIntegrityChecksum2|7DBA98||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TMessageLoopGI.SetCursorByName|4C5DC4||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TBlockParEC.ConcatenateValues|7B4360||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|F_ExecuteScriptText|65132C||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+func|TShip.InNormalSpace|6CBF48||Equipment UseCode: Delphi register ABI; source + audited Oct26 IDA fmap3
+global|G_PlayerHoldShip|80FB38||fShip2.PlayerHoldShip; direct pointer variable, checked UseMouseUp player comparison
+func|TfGov.MainPanelKeyDown|51FB4C||DialogKeys: source 2026-10-06 51FB4C, register ABI verified on 6ADF851C
+func|F_RunJournal|5DC540||Dialog.Journal: fJournal.RunJournal, EAX=ParentLoop; current build 6ADF851C, source 2026-10-06 5DC540
+func|TfTalk.MainPanelKeyDown|5ECD6C||DialogKeys: source 2026-10-06 5ECD6C, register ABI verified on 6ADF851C
+func|TfRuinsTalk.MainPanelKeyDown|55ADA8||DialogKeys: source 2026-10-06 55ADA8, register ABI verified on 6ADF851C
+func|TfPlanetQuest.QuestKeyDown|54B56C||DialogKeys: source 2026-10-06 54B56C, register ABI verified on 6ADF851C
+func|TfGov.ChoiceMouseUp|51F458||DialogKeys: source 2026-10-06 51F458, register ABI verified on 6ADF851C
+func|TfTalk.ChoiceMouseUp|5EC0EC||DialogKeys: source 2026-10-06 5EC0EC, register ABI verified on 6ADF851C
+func|TfRuinsTalk.ChoiceMouseUp|55A458||DialogKeys: source 2026-10-06 55A458, register ABI verified on 6ADF851C
+func|TfPlanetQuest.ChoiceMouseUp|547758||DialogKeys: source 2026-10-06 547758, register ABI verified on 6ADF851C
+func|TfPlanetQuest.DisabledChoiceMouseUp|547848||DialogKeys: source 2026-10-06 547848, register ABI verified on 6ADF851C
+func|TfCfgSettings.AddOptionLabel|53A6B4||DialogKeys: source 2026-10-06 53A6B4, register ABI verified on 6ADF851C
+func|TfCfgSettings.AddOptionChoice|53A93C||DialogKeys: source 2026-10-06 53A93C, register ABI verified on 6ADF851C
+func|TfCfgSettings.ApplyClicked|53FFA0||DialogKeys: source 2026-10-06 53FFA0, register ABI verified on 6ADF851C
+func|TfCfgSettings.GetOptionValue|53B99C||DialogKeys: source 2026-10-06 53B99C, register ABI verified on 6ADF851C
+func|TfCfgSettings.HasOptionValue|53B868||DialogKeys: source 2026-10-06 53B868, register ABI verified on 6ADF851C
+func|Par.SetOrAdd|7B2768||DialogKeys: source 2026-10-06 7B2768, register ABI verified on 6ADF851C
+func|TObjectGI.BroadcastKeyUp|4C17D4||DialogKeys: source 2026-10-06 4C17D4, register ABI verified on 6ADF851C
+func|TObjectGI.BroadcastKeyDown|4C1780||KeyBindings: source 2026-10-06 4C1780; EAX=Self EDX=key, register ABI verified in current IDB 6ADF851C
+func|TfCfgSettings.OnClose|53A190||KeyBindings: source 2026-10-06 53A190; EAX=Self, register ABI verified in current IDB 6ADF851C
+func|TEditGI.ProcessKeyDown|4B0640||KeyBindings: source 2026-10-06 4B0640; EAX=Self EDX=key, current IDB 6ADF851C
+func|TGridGI.ProcessKeyDown|4A6CF4||KeyBindings: source 2026-10-06 4A6CF4; EAX=Self EDX=key, current IDB 6ADF851C
+func|TGraphButtonGI.SetDown|4AD118||KeyBindings: source 2026-10-06 4AD118; EAX=Self DL=down, current IDB 6ADF851C
+func|TPanelScrollBarGI.UpdateScrollRanges|4A4E04||KeyBindings: source 2026-10-06 4A4E04; EAX=Self, current IDB 6ADF851C
+func|TPanelScrollBarGI.SetScrollOffset|4A4B70||KeyBindings: source 2026-10-06 4A4B70; EAX=Self EDX=@TPoint, current IDB 6ADF851C
+func|TfCfgSettings.RefreshVisibleGroup|53A510||KeyBindings: source 2026-10-06 53A510; EAX=Self, current IDB 6ADF851C
+func|TfCfgSettings.RefreshModeUi|53F060||KeyBindings: source 2026-10-06 53F060; EAX=Self, current IDB 6ADF851C
+func|TfTalk.RestartTextPresentation|5EC1A8||DialogKeys: source 2026-10-06 5EC1A8, register ABI verified on 6ADF851C
+func|F_BreakUiMessage|4BE3AC||DialogKeys: source 2026-10-06 4BE3AC, register ABI verified on 6ADF851C
+global|Cfg.UserSettingsRootCell|8132F0||[*]->[*]->UserSettingsConfig; ApplyClicked imports ESI then calls Par.SetOrAdd on [ESI]
+func|F_CopyBgraToRgb24|7CB33C||FullHD preview guard 2026-11-02; GAMESOURCE + PE ABI audit research/fullhd_guard_20261102
+site|SITE_MAP_PREVIEW_COPY|676EDA||FullHD preview guard 2026-11-02; GAMESOURCE + PE ABI audit research/fullhd_guard_20261102
+func|TfMainForm.NewGameClicked|53090C||FullHD preview guard 2026-11-02; GAMESOURCE + PE ABI audit research/fullhd_guard_20261102
+func|TfMainForm.LoadGameClicked|53098C||FullHD preview guard 2026-11-02; GAMESOURCE + PE ABI audit research/fullhd_guard_20261102
+func|TfMainForm.MainPanelKeyDown|530A64||FullHD preview guard 2026-11-02; GAMESOURCE + PE ABI audit research/fullhd_guard_20261102
+func|TShip.GetCaptainPortraitResourceBase|6CA2E4||EAX=Self EDX=&result BSTR; source aShip @6CA2E4; fmap3 + Oct26 ABI probe
+func|TPlanet.GetGovernmentPortraitGraph|7365BC||EAX=Self EDX=&result BSTR; source aPlanet @7365BC; fmap3 + Oct26 ABI probe
+func|TDataEC.FindEntryByPath|4D1934||EAX=root EDX=path BSTR -> EAX=entry or nil; EC_Data @4D1934; fmap3 + Oct26 ABI probe
+global|Cfg.CacheDataRootCell|81387C||import cell -> CacheDataRoot; GetCaptainPortraitResourceBase mov eax,[cell]; mov eax,[eax]; FileExistsByPath, source EC_Data
+func|TDataEC.ReadBufferByPath|4D1B58||EAX=root EDX=path ECX=buffer; EC_Data @4D1B58; fmap3 + Oct26 ABI probe
+func|TBlockParEC.Create|7B1BF0||EAX=class VMT EDX=1 -> EAX=new block; source @7B1BF0; fmap3 and PE ABI
+func|TBlockParEC.AddParam|7B2640||EAX=block EDX=name BSTR ECX=value BSTR -> entry; source @7B2640
+func|TBlockParEC.AddBlockByPath|7B2D08||EAX=block EDX=name BSTR -> child block; source @7B2D08
+func|TObjectGI.FreeOwnedChildren|4C0B84||EAX=Self; source @4C0B84; fmap3 and PE ABI
+func|CreateControlByName|4BCB40||EAX=kind BSTR EDX=owner -> EAX=control; GI_Main; source @4BCB40; fmap3 Oct26 and source register ABI
+func|TPanelScrollBarGI.UpdateScrollRanges|4A4E04||EAX=Self; GI_PanelScrollBar; source @4A4E04; fmap3 Oct26 and source register ABI
+func|TPanelScrollBarGI.SetVerticalScrollbarEnabled|4A4A24||EAX=Self EDX=Boolean; GI_PanelScrollBar; source @4A4A24; fmap3 Oct26 and source register ABI
+func|TfGameSettings2.RefreshExtendedGroup|5CADB8||EAX=Self; fGameSettings2; source @5CADB8; fmap3 Oct26 and source register ABI
+func|SP.Run|46CB84||Profiler; Oct06 46CB84; MCP IDA current PE body verified; stack=0
+func|SP.RunDebug|46CDD8||Profiler; Oct06 46CDD8; MCP IDA current PE body verified; stack=0
+func|SP.LinkAll|46CA80||Profiler; Oct06 46CA80; MCP IDA current PE body verified; stack=0
+func|SP.CopyCode|46A474||Profiler; Oct06 46A474; MCP IDA current PE body verified; stack=0
+func|SP.Evaluate|4688F4||Profiler; Oct06 4688F4; MCP IDA current PE body verified; stack=4
+func|SP.Resolve|46722C||Profiler; Oct06 46722C; MCP IDA current PE body verified; stack=0
+func|SP.FindName|4649AC||Profiler; Oct06 4649AC; MCP IDA current PE body verified; stack=0
+func|SP.Assign|463E28||Profiler; Oct06 463E28; MCP IDA current PE body verified; stack=0
+func|SP.ActionCache|651D24||Profiler; Oct06 651D24; MCP IDA current PE body verified; stack=0
+func|SP.UICache|651AA4||Profiler; Oct06 651AA4; MCP IDA current PE body verified; stack=0
+func|SP.CompileText|6515A0||Profiler; Oct06 6515A0; MCP IDA current PE body verified; stack=0
+func|SP.ExecuteText|65132C||Profiler; Oct06 65132C; MCP IDA current PE body verified; stack=0
+func|SP.Galaxy|7D63A8||Profiler; Oct06 7D63A8; MCP IDA current PE body verified; stack=0
+func|SP.ClearCode|46A35C||Profiler; Oct06 46A35C; MCP IDA current PE body verified; stack=0
+func|SP.TurnJob|6F3B88||Profiler; Oct06 6F3B88; MCP IDA current PE body verified; stack=0
+func|SE.TrimString|45F738||MCP current 6ADF851C; register EAX=BSTR EDX=result slot
+func|SE.StringToInt|45F81C||MCP current 6ADF851C; register EAX=BSTR result EAX int32 wraps
+func|SE.DwordToHex|45F934||MCP current 6ADF851C; register EAX=DWORD EDX=result slot
+func|SE50.TVarEC_RealVType|460910||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_IsEmpty|460A6C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GetInt|460A74||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GetDword|460B1C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GetFloat|460BC4||MCP current Oct26 6ADF851C; EAX=Self; ST0=Double; source + live50_abi.json
+func|SE50.TVarEC_GetString|460CE0||MCP current Oct26 6ADF851C; EAX=Self; EDX=BSTR result slot; source + live50_abi.json
+func|SE50.TVarEC_GetExternFun|460E2C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GetFunction|460ED0||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GetClass|460F74||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GetArray|461018||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetInt|4610BC||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetDword|4611D4||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetFloat|4612F8||MCP current Oct26 6ADF851C; EAX=Self; stack8=Double; ret8; source + live50_abi.json
+func|SE50.TVarEC_SetString|46142C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetExternFun|461510||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetFunction|4615DC||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetClass|461698||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetArray|461764||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_SetRef|461830||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_Resolve|4618F0||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OAdd|461D88||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OSub|461F24||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OMul|4620C0||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_ODiv|46225C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OShl|462C60||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OShr|462DB8||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OEqual|462F10||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_ONotEqual|4630F8||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OLess|4632E4||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OMore|4634CC||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OLessEqual|4636B4||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OMoreEqual|4638A0||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OMinus|463A8C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_OBitNot|463BE8||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_ONot|463CF0||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_EqualsValue|4640F0||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_LessThan|464268||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_GreaterThan|4643C8||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_IsTrue|464528||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_Create|469BDC||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_Destroy|469C14||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_Clear|469C40||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_AddUnit|469C58||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_DeleteUnit|469C8C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_FindReducibleOperator|469CC8||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_FindReducibleIndex|469EDC||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TCompilerEC_FindReducibleCall|469F20||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TExpressionInstrEC_Destroy|466E0C||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.InitInstr|466E40||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TExpressionInstrEC_CopyFrom|466F64||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.TVarEC_ResetKind|460884||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.ScriptFloatToString|45F8C4||MCP current Oct26 6ADF851C; EAX=result slot; stack8=Double; ret8; source + live50_abi.json
+func|SE50.TCodeEC_Destroy|46A328||MCP current Oct26 6ADF851C; EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; source + live50_abi.json
+func|SE50.InstructionFreeOriginal|404560||MCP Oct26 EAX=Self; stack0; FreeInstance calls cleanup then FreeMem
+func|SER.IsScriptIntegerText|45FAF8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.IsNonIntegerScriptText|45FB78||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.FormatScriptError|45FBC8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ScriptStringToFloat|45F9D4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TryReadIntegerLiteral|45FF14||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TryReadStringLiteral|45FF74||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TryReadDwordLiteral|45FFA0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TryReadMemberName|4600BC||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TryReadFloatLiteral|45FC54||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_Create|4650D4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_Destroy|46510C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_Clear|465138||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_ReserveTokens|465184||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_AcquireToken|4651C4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_RecycleToken|465210||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_ClearTokens|465234||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_AddToken|46524C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_DeleteToken|46527C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_AppendText|4652B4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_Tokenize|4669F0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_ValidateDelimiters|466A74||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_RemoveWhitespace|466D34||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_RemoveNewlines|466D5C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.TCodeAnalyzerEC_RemoveComments|466D84||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.AddPointerOffset|7B1574||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteByteEC|7B1580||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteWordEC|7B1590||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteIntegerEC|7B15A0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteInt32EC|7B15B0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteSingleEC|7B15C0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteDoubleEC|7B15D0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadByteEC|7B15E8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadWideCharEC|7B15F4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadWordEC|7B1600||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadDWordEC|7B160C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadIntegerEC|7B1618||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadSingleEC|7B1624||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ReadDoubleEC|7B1630||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ComputeCrc32|45EF5C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.InitCrc32|45EFA0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+site|SER.InitCrc32.call0|795696||MCP direct CALL to tiny SER.InitCrc32; entry=45EFA0, never patch across RET
+site|SER.InitCrc32.call1|797D1D||MCP direct CALL to tiny SER.InitCrc32; entry=45EFA0, never patch across RET
+site|SER.InitCrc32.call2|7D22C7||MCP direct CALL to tiny SER.InitCrc32; entry=45EFA0, never patch across RET
+site|SER.InitCrc32.call3|7DAC7E||MCP direct CALL to tiny SER.InitCrc32; entry=45EFA0, never patch across RET
+site|SER.InitCrc32.call4|8019F6||MCP direct CALL to tiny SER.InitCrc32; entry=45EFA0, never patch across RET
+func|SER.UpdateCrc32|45EFA4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.FinishCrc32|45EFE8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+site|SER.FinishCrc32.call0|7956D0||MCP direct CALL to tiny SER.FinishCrc32; entry=45EFE8, never patch across RET
+site|SER.FinishCrc32.call1|797D4A||MCP direct CALL to tiny SER.FinishCrc32; entry=45EFE8, never patch across RET
+site|SER.FinishCrc32.call2|7D22F3||MCP direct CALL to tiny SER.FinishCrc32; entry=45EFE8, never patch across RET
+site|SER.FinishCrc32.call3|7DBA00||MCP direct CALL to tiny SER.FinishCrc32; entry=45EFE8, never patch across RET
+site|SER.FinishCrc32.call4|801A22||MCP direct CALL to tiny SER.FinishCrc32; entry=45EFE8, never patch across RET
+func|SER.InvertCrc32|45EFEC||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+site|SER.InvertCrc32.call0|45F016||MCP direct CALL to tiny SER.InvertCrc32; entry=45EFEC, never patch across RET
+site|SER.InvertCrc32.call1|45F024||MCP direct CALL to tiny SER.InvertCrc32; entry=45EFEC, never patch across RET
+site|SER.InvertCrc32.call2|45F088||MCP direct CALL to tiny SER.InvertCrc32; entry=45EFEC, never patch across RET
+site|SER.InvertCrc32.call3|45F092||MCP direct CALL to tiny SER.InvertCrc32; entry=45EFEC, never patch across RET
+func|SER.UpdateCrc32Bytes|45EFF0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.ExtendCrc32|45F010||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SER.WriteCrc32Correction|45F078||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_Create|7B77FC||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_Destroy|7B7834||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_Clear|7B7860||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_SetSize|7B7888||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_IsAtEnd|7B78C4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_SetPosition|7B78D4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_EnsureWriteCapacity|7B7970||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_EnsureWriteCapacityAtOffset|7B7A50||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_EnsureReadable|7B7B64||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_EnsureReadableAtOffset|7B7C00||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_SetByteAt|7B7CC8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_SetInt32At|7B7CF4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddBytes|7B7D20||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddAnsiStringZ|7B7D54||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddWideStringZ|7B7DA4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddAnsiStringRaw|7B7DF4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddWideStringRaw|7B7E40||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddByte|7B7E88||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddWord|7B7EBC||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddInt32|7B7EF0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddDWord|7B7FC0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddSingle|7B8028||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddDouble|7B8060||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddBoolean|7B809C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_AddBuffer|7B80D0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetByteAt|7B80F8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetUInt32At|7B811C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetInt32At|7B8140||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadBytes|7B8164||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadWideStringToBuffer|7B819C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetByte|7B81F4||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetWideChar|7B8230||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetWord|7B8254||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetUInt32|7B8294||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetInt32|7B82D0||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetSingle|7B830C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetDouble|7B8398||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetBoolean|7B8424||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadLengthPrefixedBuffer|7B8460||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetWideStringLength|7B8490||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetWideStringLengthAt|7B849C||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetAnsiTextLineLength|7B84DC||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetAnsiTextLineLengthAt|7B84E8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetWideTextLineLength|7B8534||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_GetWideTextLineLengthAt|7B8540||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadAnsiTextLineToBuffer|7B8594||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadAnsiTextLine|7B8610||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadWideTextLineToBuffer|7B8664||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadWideTextLine|7B86FC||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.TBufEC_ReadWideString|7B8750||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.ReAllocREC|7B1100||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.FreeEC|7B1314||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|SEB.AppendLogLineThreadSafe|7CC2C8||MCP Oct26 source+PE verified; full raw GPR/EFLAGS/x87 adapter
+func|TBlockParEC.GetParam|7B2994||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|TBlockParEC.GetParamCount|7B2AD4||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|TBlockParEC.CountParams|7B2AD8||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|TBlockParEC.GetParamValue|7B2B44||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|TBlockParEC.GetParamName|7B2C24||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|TBlockParEC.GetOrAddBlockByPath|7B2ED0||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|TBlockParEC.FindBlock|7B3008||Oct26 IDA + source ABI audit; borrowed DAT accessor, no compiler delegation
+func|ScriptRuntime.TCacheControlEC.Create|4D2F34||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TCacheEC.ResetControl|4D3840||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TCacheControlEC.SetCacheKey|4D2FE0||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.AcquireOrCreateBuffer|4E7070||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TCacheControlEC.Release|4D3638||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TCacheControlEC.EvictData|4D3648||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.Create|7B6D54||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.SetFileName|7B6E04||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.AcquireReadWriteHandle|7B6E58||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.AcquireReadHandle|7B6F50||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.ReleaseHandle|7B71DC||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.GetSize|7B7224||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.GetPointer|7B743C||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.ReadBuffer|7B746C||Oct26 IDA + source ABI audit; opaque package/cache service
+func|ScriptRuntime.TFileEC.WriteBuffer|7B75F4||Oct26 IDA + source ABI audit; opaque package/cache service
+global|ScriptRuntime.CacheRootCell|813504||Oct26 TScript.LoadFromFile: import cell -> global slot -> GlobalCache
+func|ScriptRuntime.TList.Put|41645C||Oct26 IDA Classes.TList.Put; EAX=list EDX=index ECX=item; preserves Notify semantics
+func|ScriptRuntime.TVarEC.Create|460150||Oct26 source+IDA constructor EAX=VMT DL=allocate CL=kind; native ABI boundary only
+func|ScriptRuntime.TVarArrayEC.ClearStorage|464838||Oct26 source+IDA native array ABI leaf; register EAX=Self/VMT EDX=item/allocate
+func|ScriptRuntime.TVarArrayEC.AddItem|464E98||Oct26 source+IDA native array ABI leaf; register EAX=Self/VMT EDX=item/allocate
+func|ScriptRuntime.NewInstanceOriginal|404544||Oct26 IDA TObject.NewInstance; EAX=class VMT -> EAX=instance; TVarEC/TVarArrayEC slots verified
+func|ScriptRuntime.TVarEC.SetLibrarySignature|46E030||Oct26 source+IDA; EAX=cell EDX=signature ECX=high; Delphi owns dynamic array
+func|ScriptRuntime.TCodeEC.Create|46A2E0||Oct26 source+IDA; native AST allocation/copy leaf, no compiler/interpreter
+func|ScriptRuntime.TCodeEC.AddCodeUnit|46A650||Oct26 source+IDA; native AST allocation/copy leaf, no compiler/interpreter
+func|ScriptRuntime.TExpressionEC.Create|467418||Oct26 source+IDA; native AST allocation/copy leaf, no compiler/interpreter
+func|ScriptRuntime.TExpressionEC.AddVariable|467594||Oct26 source+IDA; native AST allocation/copy leaf, no compiler/interpreter
+func|ScriptRuntime.TExpressionEC.AddInstruction|467698||Oct26 source+IDA; native AST allocation/copy leaf, no compiler/interpreter
+func|ScriptRuntime.TExpressionVarEC.CopyFrom|467010||Oct26 source+IDA; native AST allocation/copy leaf, no compiler/interpreter
+func|ScriptRuntime.TVarEC.AssignFrom|460924||Oct26 source+IDA; EAX=dest EDX=source CL=CopyArrays; native value copy allocation leaf
+global|ScriptRuntime.FunctionScopeRoot|81B860||Oct26 InitializeScriptEngine passes this TVarArrayEC to MB_about_Scripts; refresh per invocation/reload
+func|ScriptRuntime.TCodeProcessEC.Create|469F9C||Oct26 source+IDA; native process storage allocation/stack leaf, no interpreter
+func|ScriptRuntime.TCodeProcessEC.Clear|46A038||Oct26 source+IDA; native process storage allocation/stack leaf, no interpreter
+func|ScriptRuntime.TCodeProcessEC.PushHandler|46A0BC||Oct26 source+IDA; native process storage allocation/stack leaf, no interpreter
+func|ScriptRuntime.TCodeProcessEC.PushException|46A13C||Oct26 source+IDA; native process storage allocation/stack leaf, no interpreter
+func|ScriptRuntime.TCodeEC.Run|46CB84||Oct26 source+IDA; native run boundary / standard Delphi error RTL leaf
+func|ScriptRuntime.TCodeProcessEC.RaiseUnhandledExceptions|46A1DC||Oct26 source+IDA; native run boundary / standard Delphi error RTL leaf
+func|ScriptRuntime.RaiseExcept|404E20||Oct26 source+IDA; native run boundary / standard Delphi error RTL leaf
+func|ScriptRuntime.LStrFromPWCharLen|4055E8||Oct26 source+IDA; native run boundary / standard Delphi error RTL leaf
+func|ScriptRuntime.LStrClr|40548C||Oct26 source+IDA; native run boundary / standard Delphi error RTL leaf
+func|ScriptRuntime.Exception.Create|40DBBC||Oct26 source+IDA; native run boundary / standard Delphi error RTL leaf
+global|ScriptRuntime.ScriptStepIntervalCell|80ADE8||Oct26 Run and SetScriptStepCallback audited live cells
+global|ScriptRuntime.ScriptStepCallbackCell|80ADEC||Oct26 Run and SetScriptStepCallback audited live cells
+global|ScriptRuntime.ScriptCallTracePositionCell|80ADC0||Oct26 Run and Evaluate audited trace ring
+global|ScriptRuntime.ScriptCallTraceCountCell|80ADC4||Oct26 Run and Evaluate audited trace ring
+func|ScriptRuntime.TCodeEC.Compile|46A6C8||Oct26 source + low_compile_audit.json; EAX Self EDX Analyzer ECX SourceContext; stack ResultOut NextTokenOut FirstToken IncludeResolver; ret16
+func|TScript.GetStar|649B30||Oct26 source + ascript_native_audit.json; EAX Self EDX Name BSTR -> EAX TScriptStar; ret0
+func|TScript.GetPlanetBinding|649C3C||Oct26 source + ascript_native_audit.json; EAX Self EDX Name BSTR -> EAX native array-element address; ret0
+func|TScript.GetItem|649D84||Oct26 source + ascript_native_audit.json; EAX Self EDX Name BSTR -> EAX TScriptItem; ret0
+func|TScriptShip.GetGroup|648CA0||Oct26 source + ascript_native_audit.json; EAX binding -> EAX group; native list bounds/errors retained; ret0
+func|TScript.PublishShipContext|649A80||Oct26 source + ascript_native_audit.json; EAX Self EDX binding; script current ship44/init34; exact native scalar setters; ret0
+func|TScriptCacheUnit.Initialize|651FA0||Oct26 source + ascript_native_audit.json; EAX Self EDX Name BSTR ECX Source BSTR; stack Steps Actions; ret8; four WStrAddRef copies
+func|TScriptGICacheUnit.Initialize|652274||Oct26 source + ascript_native_audit.json; EAX Self EDX native config ECX Source BSTR; ret0; WStrAddRef copy
+func|TScriptCache.GetOrCompile|651D24||Oct26 source + ascript_native_audit.json; EAX Self EDX Name BSTR ECX native config -> EAX entry or nil; ret0
+func|TScriptGICache.GetOrCompile|651AA4||Oct26 source + ascript_native_audit.json; EAX Self EDX native config -> EAX entry or nil; unsigned pointer key; ret0
+func|TScriptCacheUnit.Create|651F2C||Oct26 source + ascript_native_audit.json; EAX native VMT DL allocate -> EAX instance; native allocation/RTL service; ret0
+func|TScriptGICacheUnit.Create|652200||Oct26 source + ascript_native_audit.json; EAX native VMT DL allocate -> EAX instance; native allocation/RTL service; ret0
+func|ScriptRuntime.TExpressionEC.Link|468874||Oct26 source + native_link_audit.json; EAX Self EDX Scope CL OnlyUnlinked; ret0
+func|ScriptRuntime.TCodeEC.LinkLocalScopes|46CB28||Oct26 source + native_link_audit.json; EAX Self; ret0; class-local scopes then root scope
+func|ScriptRuntime.TLibraryHandler.InitFunction|65097C||Oct26 source + library_init_native_audit.json; EAX Self EDX Cell; ret0
+func|ScriptRuntime.TLibraryHandler.InitAllFunctions|650E30||Oct26 source + library_init_native_audit.json; EAX Self EDX Scope; ret0
+func|SER.InitCrc32.call0.caller|7954B8||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InitCrc32.call1.caller|797B2C||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InitCrc32.call2.caller|7D2068||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InitCrc32.call3.caller|7DAC68||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InitCrc32.call4.caller|8019C4||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.FinishCrc32.call0.caller|7954B8||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.FinishCrc32.call1.caller|797B2C||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.FinishCrc32.call2.caller|7D2068||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.FinishCrc32.call3.caller|7DAC68||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.FinishCrc32.call4.caller|8019C4||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InvertCrc32.call0.caller|45F010||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InvertCrc32.call1.caller|45F010||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InvertCrc32.call2.caller|45F078||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|SER.InvertCrc32.call3.caller|45F078||Oct26 IDA-verified CRC callsite owner; required by entry fingerprints
+func|ScriptRuntime.TLibraryCache.GetLib|651104||Oct26 source + library_cache_native_audit.json; EAX Self EDX Name BSTR; EAX result; ret0
+func|ScriptRuntime.TLibraryCache.InitFunction|6512B0||Oct26 source + library_cache_native_audit.json; EAX Self EDX Cell; ret0
+func|ScriptRuntime.TLibraryHandler.Create|650898||Oct26 source + library_factory_native_audit.json; EAX VMT DL Allocate ECX Name BSTR; stack Module,Definition; EAX result; ret8
+func|ScriptRuntime.TScript.RunShipState|649E8C||Oct26 source + script_entries_native_audit.json; EAX Self EDX Binding; ret0
+func|ScriptRuntime.TScript.RunTurnCode|64A0F0||Oct26 source + script_entries_native_audit.json; EAX Self; ret0
+func|ScriptRuntime.TScript.RunDialogCode|64A284||Oct26 source + script_entries_native_audit.json; EAX Self; ret0
+func|ScriptRuntime.LogScriptCallHistory|646204||Oct26 source + script_entries_native_audit.json; no args; ret0
+global|ScriptRuntime.ScriptProcessRoot|81B864||Oct26 script_entries_native_audit.json; direct native slot, read per call
+global|ScriptRuntime.CurrentScriptStateRoot|80F730||Oct26 script_entries_native_audit.json; direct native slot, read per call
+func|ScriptRuntime.Requests.Clear|6464C0||Oct26 source + request_queues_native_audit.json; no args; ret0; TList.Clear virtual slot+8
+func|ScriptRuntime.Requests.HasPending|6465B4||Oct26 source + request_queues_native_audit.json; no args; AL Boolean result; ret0
+func|ScriptRuntime.Requests.CompleteArcade|646F58||Oct26 source + request_queues_native_audit.json; EAX full32 signed Status; ret0
+func|ScriptRuntime.Requests.CompleteQuest|647024||Oct26 source + request_queues_native_audit.json; EAX full32 signed Status; ret0
+func|ScriptRuntime.Requests.CompletePlanetary|6470E8||Oct26 source + request_queues_native_audit.json; EAX full32 signed Status; ret0
+func|ScriptRuntime.Requests.CompleteVideo|6471AC||Oct26 source + request_queues_native_audit.json; EAX full32 signed Status; ret0
+func|ScriptRuntime.Requests.DisposeRecord|4067B4||Oct26 source + request_queues_native_audit.json; EAX native record EDX native RTTI value; ret0; native finalize and free
+func|ScriptRuntime.Requests.GetMem|402F04||Oct26 source + request_queues_native_audit.json; EAX byte count; EAX native allocation; ret0
+global|ScriptRuntime.Requests.ArcadeRoot|81B84C||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.QuestRoot|81B854||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.PlanetaryRoot|81B850||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.VideoRoot|81B858||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.ResumingRoot|80F704||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.StagedScriptRoot|80F708||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.TakeoffFlag|80F710||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.EndTurnFlag|80F714||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.StagedShipsRoot|81B85C||Oct26 request_queues_native_audit.json; native request slot; read per call
+global|ScriptRuntime.Requests.QuestTypeCell|646124||Oct26 request_queues_native_audit.json; native RTTI pointer cell for TScriptTQRequest, size 16
+global|ScriptRuntime.Requests.ArcadeTypeCell|64615C||Oct26 request_queues_native_audit.json; native RTTI pointer cell for TScriptABRequest, size 20
+global|ScriptRuntime.Requests.PlanetaryTypeCell|64618C||Oct26 request_queues_native_audit.json; native RTTI pointer cell for TScriptPBRequest, size 24
+global|ScriptRuntime.Requests.VideoTypeCell|6461D4||Oct26 request_queues_native_audit.json; native RTTI pointer cell for TScriptVDRequest, size 12
+func|ScriptRuntime.TScript.Clear|649868||Oct26 source + script_clear_native_audit.json; EAX Self; ret0
+func|ScriptRuntime.Lifecycle.EtherClear|4E98AC||Oct26 source + script_clear_native_audit.json; EAX Self; ret0
+func|ScriptRuntime.Lifecycle.CodeClear|46A35C||Oct26 source + script_clear_native_audit.json; EAX Self; ret0
+global|ScriptRuntime.Lifecycle.RelationsTypeCell|645DC0||Oct26 script_clear_native_audit.json; native managed-array type cell
+func|ScriptRuntime.TScript.Create|649600||Oct26 source + script_construction_native_audit.json; EAX VMT/Self DL signed allocation flag; EAX result; Delphi ClassCreate16byte SEH protocol
+func|ScriptRuntime.TScript.Destroy|649720||Oct26 source + script_construction_native_audit.json; EAX Self DL signed destruction flag; Delphi BeforeDestruction/ClassDestroy protocol
+func|ScriptRuntime.Lifecycle.ClassCreate|4048D0||Oct26 source + script_construction_native_audit.json; special RTL helper; EAX VMT/Self DL signed flag; caller reserves16bytes SEH frame
+func|ScriptRuntime.Lifecycle.ClassDestroy|404920||Oct26 source + script_construction_native_audit.json; EAX Self; virtual FreeInstance
+func|ScriptRuntime.Lifecycle.AfterConstruction|404928||Oct26 source + script_construction_native_audit.json; EAX Self; virtual AfterConstruction
+func|ScriptRuntime.Lifecycle.BeforeDestruction|404978||Oct26 source + script_construction_native_audit.json; EAX Self DL signed flag; preserves EAX/EDX
+func|ScriptRuntime.Lifecycle.ParentCreate|45EDDC||Oct26 source + script_construction_native_audit.json; EAX Self DL allocation flag; EAX result
+func|ScriptRuntime.Lifecycle.ParentDestroy|45EE14||Oct26 source + script_construction_native_audit.json; EAX Self DL destruction flag
+func|ScriptRuntime.Lifecycle.EtherCreate|4E9838||Oct26 source + script_construction_native_audit.json; EAX VMT/Self DL allocation flag; EAX result
+func|ScriptRuntime.TCodeEC.DeleteCodeUnit|46A614||Oct26 source + code_storage_native_audit.json; EAX Self EDX unit; ret0; unlink then free
+func|ScriptRuntime.TVarArrayEC.Clear|46487C||Oct26 source + code_storage_native_audit.json; EAX Self; ret0; recursive array contents then native storage release
+func|ScriptRuntime.TCodeEC.CopyFrom|46A380||Oct26 source + code_copy_native_audit.json; EAX Self EDX Source; ret0
+func|ScriptRuntime.TCodeEC.CopyFromFast|46A474||Oct26 source + code_copy_native_audit.json; EAX Self EDX Source; ret0
+func|ScriptRuntime.TExpressionEC.CopyFrom|4674BC||Oct26 source + code_copy_native_audit.json; EAX Self EDX Source; ret0
+func|ScriptRuntime.TExpressionEC.CopyFromFast|467538||Oct26 source + code_copy_native_audit.json; EAX Self EDX Source; ret0
+func|ScriptRuntime.TVarArrayEC.CopyFrom|4648E0||Oct26 source + code_copy_native_audit.json; EAX Self EDX Source CL CopyArrays; ret0
+func|ScriptRuntime.TVarArrayEC.GetVarNE|464C5C||Oct26 source + code_copy_native_audit.json; EAX Self EDX BSTR name; EAX result; ret0
+func|ScriptRuntime.TScript.CallDialog|64A41C||Oct26 source + dialog_native_audit.json; EAX Self EDX signed Index; ret0
+func|ScriptRuntime.TScript.CallDialogByVariable|64A6D8||Oct26 source + dialog_native_audit.json; EAX Self EDX borrowed WideString Name; ret0
+func|ScriptRuntime.TScript.CallDialogMessage|64A7D8||Oct26 source + dialog_native_audit.json; EAX Self EDX signed Index; ret0
+func|ScriptRuntime.TScript.BuildDialogAnswer|64AA7C||Oct26 source + dialog_native_audit.json; EAX Self EDX signed Index; ret0
+func|ScriptRuntime.TScript.ExecuteDialogAnswer|64AD34||Oct26 source + dialog_native_audit.json; EAX Self EDX signed Index; ret0
+global|ScriptRuntime.ScriptDialogIndexPointer|813DC8||Oct26 dialog_native_audit.json; pointer to signed index slot, dereference once
+site|ScriptOpt.CopyFast.RemapBegin|46A4EB||Oct26 CopyFromFast Target-remap boundary; see engine/out/script_opts/copy_sites_audit.json
+site|ScriptOpt.CopyFast.RemapEnd|46A527||Oct26 CopyFromFast Target-remap boundary; see engine/out/script_opts/copy_sites_audit.json
+func|ScriptOpt.ArraySort|6243D4||Oct26 source SF_ArraySort + IDA SE_ArraySort; EAX Args EDX High ECX Code; native stable signed-AsInteger sort
+func|ScriptOpt.GrowScriptArray|461A74||Oct26 source EC_Expression + IDA; Grow EAX Values EDX Dims ECX High stack Index ret4; Add EAX Values EDX Name CL Kind ret0
+func|ScriptOpt.TVarArrayEC.Add|464FA4||Oct26 source EC_Expression + IDA; Grow EAX Values EDX Dims ECX High stack Index ret4; Add EAX Values EDX Name CL Kind ret0
+site|ScriptOpt.LinkLookupCall|4688B4||Oct26 TExpressionEC.Link call GetVarNE; EAX Scope EDX Name; result EAX
+site|ScriptOpt.CompileErrorCall|651686||Oct26 CompileScriptText error call: EAX message BSTR; EBX owned analyzer; ESI owned code
+site|ScriptOpt.UiInitializeCall|651A7A||Oct26 CreateUiCacheEntry initialization call before list publication
+func|ScriptOpt.RaiseWideError|7CC9E4||Oct26 CompileScriptText wide error raise target, EAX message BSTR
+site|ScriptOpt.Copy.RemapBegin|46A418||Oct26 CopyFromFast Target-remap boundary; see engine/out/script_opts/copy_sites_audit.json
+site|ScriptOpt.Copy.RemapEnd|46A454||Oct26 CopyFromFast Target-remap boundary; see engine/out/script_opts/copy_sites_audit.json
+func|ScriptOpt.ShipBinding|648AC0||Oct26 source GetScriptShipBindingForContext + IDA; EAX Ship EDX Script result EAX; Player list58C, NPC binding3CC, binding owner4; class cell read by original
+global|ScriptOpt.TPlayerClassCell|7470CC||Oct26 source GetScriptShipBindingForContext + IDA; EAX Ship EDX Script result EAX; Player list58C, NPC binding3CC, binding owner4; class cell read by original
+func|ScriptOpt.TVarEC.OAnd|462974||Oct26 source TVarEC OAnd/OOr + IDA opcode branch; EAX Self EDX Left ECX Right ret0; operands already evaluated
+func|ScriptOpt.TVarEC.OOr|462AEC||Oct26 source TVarEC OAnd/OOr + IDA opcode branch; EAX Self EDX Left ECX Right ret0; operands already evaluated
+func|DomDiff.TKling.InitBlazer|5B1428||TKling.InitBlazer; EAX=ship EDX=star
+func|DomDiff.TKling.InitKeller|5B1860||TKling.InitKeller; EAX=ship EDX=star
+func|DomDiff.TKling.InitTerron|5B1C50||TKling.InitTerron; EAX=ship EDX=star
+func|DomDiff.TKling.InitGenerated|5B2684||TKling.InitGenerated; EAX=ship DL=kind ECX=planet stack=series
+func|DomDiff.TKling.MiniBossNextDayLogic|5B3954||TKling.MiniBossNextDayLogic; EAX=ship
+func|DomDiff.TKling.BlazerNextDayLogic|5B3EB4||TKling.BlazerNextDayLogic; EAX=ship
+func|DomDiff.TKling.ImproveStandardEquipment|5B7064||TKling.ImproveStandardEquipment; EAX=ship
+func|DomDiff.TThreadCreateNewGame.Execute|5BD00C||New-game execution thread; EAX=self
+func|DomDiff.TGalaxy.LoadFromBuffer|7D2068||TGalaxy.LoadFromBuffer; EAX=galaxy EDX=buffer
+func|DomDiff.FormatExtendedAutoPercent|5CC000||TfGameSettings2.FormatExtendedAutoPercent; EAX=self EDX=slider
+global|DomDiff.P_SharedScriptVariables|813970||SharedScriptVariables pointer cell referenced by code; persistent script globals
+func|TGalaxy.CreateJumpGate|7D8844||EAX=galaxy DL=WithEffect -> EAX=PJumpGateEntry; aGalaxy.pas @7D8844
+func|TGalaxy.ClearJumpGates|7D87DC||EAX=galaxy; aGalaxy.pas @7D87DC
+func|TGateSE.AttachToSpace|4D8628||EAX=gate EDX=space; SE_Gate.pas @4D8628
+func|TGateEffectSE.AttachToSpace|4D8CF4||EAX=effect EDX=space; SE_Gate.pas @4D8CF4
+func|TRotateImageGaiGI.SetImage|4B74EC||EAX=image EDX=WideString; ImageSize and Pivot TPoint on stack; GI_RotateImageGAI.pas @4B74EC
+func|TEquipment.GetBitmapResourceName|6F990C||EAX=item EDX=&result WideString; aItem.pas @6F990C; variant/acrin icon priority
+func|THull.GetBitmapResourceName|6FCA80||EAX=hull EDX=&result WideString; aItem.pas @6FCA80; variant/acrin icon priority
+func|TEquipment.GetDisplayName|6F9394||EAX=item EDX=&result WideString; aItem.pas @6F9394; variant display name
+func|THull.GetDisplayName|6FBB44||EAX=hull EDX=&result WideString; aItem.pas @6FBB44; variant display name
+func|TfShip2.SpecialSlot2Clicked|6B5FE8||EAX=form EDX=sender; Ctrl diverts the sell slot to storage
+func|TfShip2.OpenSpecialSlot2|6BCF50||EAX=form; opens the action slot before its caption is replaced
+func|TfShip2.CloseSpecialSlot2|6BD008||EAX=form; closes the action slot
+func|TfShip2.RefreshActionPanels|6AC90C||EAX=form EDX=kind ECX=good; Quantity, Cost, Item, Origin on stack
+site|PlanetFix.RelationsAfterClear|728F87||Oct26 TPlanet.Destroy after RangerRelations.Delete loop; EBX=planet; field +10C
+func|TConstellation.Destroy|7E8D58||Oct26 native destructor; EAX=sector DL=destructor flags
+func|TObjectGI.Destroy|4C0B00||6ADF851C verified against PE and source
+func|TShip.FindNextStarTowardDestination|6CCC70||6ADF851C verified against PE and source
+site|TempLists.TechCreateUse|6C7D6F||6ADF851C verified against PE and source
+site|TempLists.TechCreateRepair|6C7D7E||6ADF851C verified against PE and source
+site|TempLists.TechFreeUse|6C7F59||6ADF851C verified against PE and source
+site|TempLists.TechFreeRepair|6C7F61||6ADF851C verified against PE and source
+site|TempLists.RouteCreate|6CCC87||6ADF851C verified against PE and source
+site|TempLists.RouteFreeFound|6CCE4E||6ADF851C verified against PE and source
+site|TempLists.RouteFreeNone|6CCEFA||6ADF851C verified against PE and source
+site|TempLists.FlagshipCreateEnemies|5A82A8||6ADF851C verified against PE and source
+site|TempLists.FlagshipCreateAllies|5A82B7||6ADF851C verified against PE and source
+site|TempLists.FlagshipFreeEnemiesEarly|5A83A5||6ADF851C verified against PE and source
+site|TempLists.FlagshipFreeAlliesEarly|5A83AD||6ADF851C verified against PE and source
+site|TempLists.FlagshipFreeEnemiesEnd|5A8804||6ADF851C verified against PE and source
+site|TempLists.FlagshipFreeAlliesEnd|5A880C||6ADF851C verified against PE and source
+func|ResLife.PackOpen|7B4ED4||6ADF851C verified against PE and source
+func|ResLife.PackFindSlot|7B4EB4||6ADF851C verified against PE and source
+func|ResLife.PackCloseSlot|7B52E8||6ADF851C verified against PE and source
+global|ResLife.PackageLockCell|814004||6ADF851C verified against PE and source
+func|ResLife.LockEnter|429678||6ADF851C verified against PE and source
+func|ResLife.LockLeave|429680||6ADF851C verified against PE and source
+func|ResLife.CollectionOpen|7B664C||6ADF851C verified against PE and source
+site|ResLife.OpenReadWriteCall|7B6EA0||6ADF851C verified against PE and source
+site|ResLife.OpenReadCall|7B6F9A||6ADF851C verified against PE and source
+site|ResLife.OpenTryReadCall|7B7092||6ADF851C verified against PE and source
+func|ResLife.ReadEntry|4D19D4||6ADF851C verified against PE and source
+func|ResLife.VerifyChecksum|4D21F4||6ADF851C verified against PE and source
+func|ResLife.FileSeek|7B7328||6ADF851C verified against PE and source
+func|ResLife.ReadChunk|7B89E8||6ADF851C verified against PE and source
+site|ResLife.CacheReadCall|4D3944||6ADF851C verified against PE and source
+func|ResLife.CacheAcquireConfig|4D30B4||6ADF851C verified against PE and source
+func|ResLife.CacheFind|4D38AC||6ADF851C verified against PE and source
+func|ResLife.CacheAppendControl|4D3728||6ADF851C verified against PE and source
+func|ResLife.CacheAdd|4D3848||6ADF851C verified against PE and source
+func|ResLife.CacheRemove|4D386C||6ADF851C verified against PE and source
+func|ResLife.CacheTouch|4D38E8||6ADF851C verified against PE and source
+func|ResLife.CacheTrim|4D3950||6ADF851C verified against PE and source
+func|ResLife.CacheOpenBuffer|4D3928||6ADF851C verified against PE and source
+func|ResLife.EvictTextures|4CA160||6ADF851C verified against PE and source
+global|ResLife.TextureManagerDisabledCell|813334||6ADF851C verified against PE and source
+func|ResLife.ActCreateEntry|651BF0||6ADF851C verified against PE and source
+func|ResLife.ActCreateUnit|651F2C||6ADF851C verified against PE and source
+site|ResLife.ActNewCall|651C2F||6ADF851C verified against PE and source
+func|ResLife.SelectAward|7429F8||6ADF851C verified against PE and source
+site|ResLife.AwardCreate|742A2C||6ADF851C verified against PE and source
+site|ResLife.AwardFree|742CA8||6ADF851C verified against PE and source
+site|ScriptOpt.ActAppendFirst|651D90||6ADF851C verified against PE and source
+site|ScriptOpt.ActAppendLast|651E5F||6ADF851C verified against PE and source
+site|ScriptOpt.ActInsertFirst|651DF8||6ADF851C verified against PE and source
+site|ScriptOpt.ActInsertMiddle|651E8D||6ADF851C verified against PE and source
+func|ShopLife.PlanetBatch|73B0F0||6ADF851C verified against PE and source
+func|ShopLife.StationBatch|6A143C||6ADF851C verified against PE and source
+site|ShopLife.PlanetNew|73B102||6ADF851C verified against PE and source
+site|ShopLife.StationNew|6A144E||6ADF851C verified against PE and source
+site|ShopLife.PlanetAddHull|73B135||6ADF851C verified against PE and source
+site|ShopLife.PlanetAddUtility|73B1A0||6ADF851C verified against PE and source
+site|ShopLife.PlanetAddWeapon|73B1DA||6ADF851C verified against PE and source
+site|ShopLife.StationAddHull|6A1490||6ADF851C verified against PE and source
+site|ShopLife.StationAddUtility|6A1507||6ADF851C verified against PE and source
+site|ShopLife.StationAddWeapon|6A154F||6ADF851C verified against PE and source
+site|ShopLife.BuyPlanetBatch|6E0A81||6ADF851C verified against PE and source
+site|ShopLife.BuyStationBatch|6E0B3A||6ADF851C verified against PE and source
+site|ShopLife.BuyDetach|6E11F3||6ADF851C verified against PE and source
+site|ShopLife.BuyFreeBatch|6E132A||6ADF851C verified against PE and source
+site|ShopLife.BuyAddInventory|6E12C8||6ADF851C verified against PE and source
+site|ShopLife.BuyInsertInventory|6E12B5||6ADF851C verified against PE and source
+func|IsTurnCalculationRunningUI|4D8F6C||Boolean in AL; current 6ADF851C source aCalc and PE
+func|TGalaxy.CheckIntegrityChecksum|7DBAE0||EAX=Galaxy EDX=status; full checksum, current 6ADF851C source and PE
+func|TGalaxy.PrimeIntegrityChecksum|7DBA0C||EAX=Galaxy EDX=status; full checksum, current 6ADF851C source and PE
+func|TShip2SE.SetAngle|65CF48||EAX=Ship2 graphic DL=heading byte; 6ADF851C source and PE
+func|SF_TransferShip|61F258||EAX=argument array EDX=high index ECX=script context; verified on 6ADF851C
+func|CreateSpaceObjectByName|782914||EAX=class BSTR EDX=graph key BSTR ECX=pointer to TPoint; 6ADF851C source and PE
+func|TRotateImage5GI.GetFrameCount|4BA188||EAX=rotate control; EAX=HAI frame count; 6ADF851C source and PE
+alias|OldCampaigns.PilotSkillEffects|80EB88|P_Galaxy|FFFF18E8|Current build 6ADF851C .data; 7 levels x 6 Word values; source aConst.PilotSkillEffects
+alias|OldCampaigns.TradingSkillSalePercent|80EBEC|P_Galaxy|FFFF194C|Current build 6ADF851C .data; 7 Word values; source aConst.TradingSkillSalePercent
+alias|OldCampaigns.LeadershipExperiencePercent|80EBFC|P_Galaxy|FFFF195C|Current build 6ADF851C .data; 7 Word values; source aConst.LeadershipExperiencePercent
+vslot|TfStarMap.OnClose.slot|75DEDC||VMT +0x20
+vfunc|TfStarMap.OnClose|75DEDC||TfStarMap VMT +0x20 -> 750328; EAX=Self
+vmt|VMT_TCargoHook|6F4BCC||TCargoHook classref (InstanceSize $74 at VMT-$28, parent TEquipment; no subclasses -- only its own selfptr references it)
+vmt|VMT_TEngine|6F4944||TEngine classref (InstanceSize $6C at VMT-$28, parent TEquipment; leaf)
+vmt|VMT_TFuelTanks|6F48A0||TFuelTanks classref (InstanceSize $6C at VMT-$28, parent TEquipment; leaf)
+vmt|VMT_TRadar|6F49E4||TRadar classref (InstanceSize $68; leaf)
+vmt|VMT_TScaner|6F4A84||TScaner classref (InstanceSize $64; leaf)
+vmt|VMT_TRepairRobot|6F4B24||TRepairRobot classref (InstanceSize $64; leaf)
+vmt|VMT_TDefGenerator|6F4C70||TDefGenerator classref (InstanceSize $68; leaf)
+func|TScaner.SaveToBuffer|7002A8||EAX=item EDX=TBufEC (found by position/bytes; defined in the IDB 2026-10-29)
+func|TScaner.LoadFromBuffer|7002D0||EAX=item EDX=TBufEC ECX=TGalaxy (found by position/bytes; defined in the IDB 2026-10-29)
+vmt|SE50.InstructionVMT|45F3D8||Oct26 IDA-verified VMT self/name metadata; Delphi class TExpressionInstrEC
+vslot|SE50.InstructionFreeSlot|45F3D0|SE50.InstructionVMT|FFFFFFF8|Oct26 IDA-verified explicit VMT-relative RTL slot
+vmt|SER.AnalyzerVMT|45F354||Oct26 IDA-verified VMT self/name metadata; Delphi class TCodeAnalyzerEC
+vslot|SER.AnalyzerFreeSlot|45F34C|SER.AnalyzerVMT|FFFFFFF8|Oct26 IDA-verified explicit VMT-relative RTL slot
+vmt|SER.TokenVMT|45F2E0||Oct26 IDA-verified VMT self/name metadata; Delphi class TCodeAnalyzerUnitEC
+vslot|SER.TokenFreeSlot|45F2D8|SER.TokenVMT|FFFFFFF8|Oct26 IDA-verified explicit VMT-relative RTL slot
+vmt|SEB.BufferVMT|7B77F4||Oct26 IDA-verified VMT self/name metadata; Delphi class TBufEC
+vslot|SEB.BufferFreeSlot|7B77EC|SEB.BufferVMT|FFFFFFF8|Oct26 IDA-verified explicit VMT-relative RTL slot
+vmt|ScriptRuntime.TCBufControlECVMT|4E6F70||Oct26 IDA-verified VMT self/name metadata; Delphi class TCBufControlEC
+vmt|ScriptRuntime.TCBufECVMT|4E6FE4||Oct26 IDA-verified VMT self/name metadata; Delphi class TCBufEC
+vmt|ScriptRuntime.TFileECVMT|7B6D38||Oct26 IDA-verified VMT self/name metadata; Delphi class TFileEC
+func|ScriptRuntime.TVarArrayEC.Create|4647D4||Oct26 source+IDA native array ABI leaf; register EAX=Self/VMT EDX=item/allocate
+vmt|ScriptRuntime.TVarECVMT|45F1E8||Oct26 IDA constructor xref; Delphi class TVarEC, instance size 38
+vmt|ScriptRuntime.TVarArrayECVMT|45F288||Oct26 IDA constructor xref; Delphi class TVarArrayEC, instance size 10
+vmt|ScriptRuntime.TCodeECVMT|45F5FC||Oct26 IDA TVar ctor and ResetKind/new xrefs; size28, VMT NewInstance/FreeInstance
+vmt|ScriptRuntime.TExpressionECVMT|45F4EC||Oct26 TCodeEC.CopyFrom xref; instance size1C
+vmt|ScriptRuntime.TCodeProcessECVMT|45F5A0||Oct26 InitializeScriptEngine xref; instance size0C
+vmt|ScriptRuntime.ExceptionExpressionECVMT|45F15C||Oct26 RaiseUnhandledExceptions/RTL; native exception allocation only
+vmt|ScriptRuntime.ExceptionVMT|408E68||Oct26 RaiseUnhandledExceptions/RTL; native exception allocation only
+vmt|ScriptRuntime.TScriptCacheUnitVMT|645F00||Oct26 native cache VMT, instance size 28; audited class metadata
+vmt|ScriptRuntime.TScriptGICacheUnitVMT|645FD4||Oct26 native cache VMT, instance size 16; audited class metadata
+vmt|ScriptRuntime.TLibraryHandlerVMT|6460A4||Oct26 library_factory_native_audit.json; native instance size16
+vmt|ScriptRuntime.EBreakMessageGIVMT|483444||Oct26 script_entries_native_audit.json; native exception class metadata
+vmt|ScriptRuntime.Lifecycle.EtherVMT|4E9830||Oct26 script_construction_native_audit.json; native container class
+vmt|ScriptRuntime.Lifecycle.StringsVMT|7998A8||Oct26 script_construction_native_audit.json; native container class
+global|AG.PB_NORM_MULT|0051E830||AlexGoD 10-06 0051E830; static const DWORD ADDR_PB_NORM_MULT = 0x0051E830; // Normal multiplier (Difficulty 2): 80-bit float 1.6 -> 1.
+global|AG.PB_EASY_MULT|0051E83C||AlexGoD 10-06 0051E83C; static const DWORD ADDR_PB_EASY_MULT = 0x0051E83C; // Easy multiplier (Difficulty 3): 80-bit float 0.8 -> 0.75
+site|AG.TfRuinsTalk.BuyBusinessCenterMedicalPolicy+98|005766C8||AlexGoD 10-06 005766C8; static const DWORD ADDR_INSURANCE_YEAR_TOKEN = 0x005766C8; // Byte 0x05 -> 0x02 (<Year> token: 5 -> 2)
+site|AG.TfRuinsTalk.BuyBusinessCenterMedicalPolicy+F3|00576723||AlexGoD 10-06 00576723; static const DWORD ADDR_INSURANCE_TICKS_VAL = 0x00576723; // DWORD 1825 (0x721) -> 730 (0x2FD) (MedicalPolicyT
+func|SE.CompareNames|45F6E0||MCP current 6ADF851C; cdecl UTF16 pointers
+global|ScriptRuntime.ScriptCallTraceCells|819E0C||Oct26 Run and Evaluate audited trace ring
+func|ScriptRuntime.Lifecycle.StringsClear|799918||Oct26 source + script_clear_native_audit.json; EAX Self; ret0
+func|ScriptRuntime.Lifecycle.StringsCreate|7998B4||Oct26 source + script_construction_native_audit.json; EAX VMT/Self DL allocation flag; EAX result

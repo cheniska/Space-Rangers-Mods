@@ -1,0 +1,487 @@
+{
+  "0": {
+    "group": "initialization",
+    "source_line": 11439,
+    "context": "try"
+  },
+  "1": {
+    "group": "day setup",
+    "source_line": 11464,
+    "context": "if not Globals.PlayerStarDayPrepared then"
+  },
+  "2": {
+    "group": "day setup",
+    "source_line": 11468,
+    "context": "if not Globals.PlayerStarDayPrepared and (Galaxy.StasisModEnabled <> 1) then"
+  },
+  "3": {
+    "group": "ship daily update",
+    "source_line": 11476,
+    "context": "Ship.RefreshCurrentStanding; Ship.NextDay for every ship"
+  },
+  "4": {
+    "group": "item scripts",
+    "source_line": 11498,
+    "context": "Self.ProcessItemScripts(0)"
+  },
+  "5": {
+    "group": "day setup",
+    "source_line": 11501,
+    "context": "for Index := 0 to (Self.Ships.Count - 1) do"
+  },
+  "6": {
+    "group": "day setup",
+    "source_line": 11521,
+    "context": "if RecordFilm then"
+  },
+  "7": {
+    "group": "day setup",
+    "source_line": 11541,
+    "context": "if (Galaxy.KellerMissionState = 2)"
+  },
+  "8": {
+    "group": "ships and movement setup",
+    "source_line": 11562,
+    "context": "Count := Self.Ships.Count;"
+  },
+  "9": {
+    "group": "ships and movement setup",
+    "source_line": 11649,
+    "context": "if RecordFilm then"
+  },
+  "10": {
+    "group": "ships and movement setup",
+    "source_line": 11685,
+    "context": "Count := Self.Ships.Count;"
+  },
+  "11": {
+    "group": "ships and movement setup",
+    "source_line": 11707,
+    "context": "Count := Self.MovementStepCount;"
+  },
+  "12": {
+    "group": "ships and movement setup",
+    "source_line": 11813,
+    "context": "Stage := 13;"
+  },
+  "13": {
+    "group": "ships and movement setup",
+    "source_line": 11815,
+    "context": "if RecordFilm then"
+  },
+  "14": {
+    "group": "ships and movement setup",
+    "source_line": 11863,
+    "context": "Count := Self.Ships.Count;"
+  },
+  "15": {
+    "group": "ships and movement setup",
+    "source_line": 11887,
+    "context": "Count := Self.Ships.Count;"
+  },
+  "16": {
+    "group": "objects and trajectories",
+    "source_line": 11932,
+    "context": "if PlayerStar = Self then"
+  },
+  "17": {
+    "group": "objects and trajectories",
+    "source_line": 11936,
+    "context": "if RecordFilm then"
+  },
+  "18": {
+    "group": "objects and trajectories",
+    "source_line": 11963,
+    "context": "if RecordFilm then"
+  },
+  "19": {
+    "group": "objects and trajectories",
+    "source_line": 11992,
+    "context": "for Index := 0 to (Self.Planets.Count - 1) do"
+  },
+  "20": {
+    "group": "objects and trajectories",
+    "source_line": 11999,
+    "context": "for Index := 0 to (Self.Asteroids.Count - 1) do"
+  },
+  "21": {
+    "group": "objects and trajectories",
+    "source_line": 12006,
+    "context": "for Index := 0 to (Self.Ships.Count - 1) do"
+  },
+  "22": {
+    "group": "objects and trajectories",
+    "source_line": 12020,
+    "context": "for Index := 0 to (Self.Ships.Count - 1) do"
+  },
+  "23": {
+    "group": "objects and trajectories",
+    "source_line": 12024,
+    "context": "for Index := 0 to (Self.Missiles.Count - 1) do"
+  },
+  "24": {
+    "group": "objects and trajectories",
+    "source_line": 12031,
+    "context": "if RecordFilm then"
+  },
+  "25": {
+    "group": "objects and trajectories",
+    "source_line": 12044,
+    "context": "Count := Self.MovementStepCount;"
+  },
+  "26": {
+    "group": "objects and trajectories",
+    "source_line": 12050,
+    "context": "if RecordFilm then"
+  },
+  "27": {
+    "group": "objects and trajectories",
+    "source_line": 12064,
+    "context": "EntryIndex := 0;"
+  },
+  "28": {
+    "group": "objects and trajectories",
+    "source_line": 12088,
+    "context": "NearestShip := nil;"
+  },
+  "29": {
+    "group": "simulation loop setup",
+    "source_line": 12111,
+    "context": "Self.PlayerCombatOccurred := False;"
+  },
+  "30": {
+    "group": "day completion",
+    "source_line": 13430,
+    "context": "if RecordFilm and (Self.PlayerFilmPath <> nil) then"
+  },
+  "31": {
+    "group": "day completion",
+    "source_line": 13479,
+    "context": "for Index := 0 to (Self.Ships.Count - 1) do"
+  },
+  "32": {
+    "group": "day completion",
+    "source_line": 13494,
+    "context": "EntryCount := Self.MovingDropItems.Count;"
+  },
+  "33": {
+    "group": "day completion",
+    "source_line": 13539,
+    "context": "if RecordFilm then"
+  },
+  "34": {
+    "group": "day completion",
+    "source_line": 13551,
+    "context": "Count := Self.CombatEvents.Count;"
+  },
+  "35": {
+    "group": "day completion",
+    "source_line": 13560,
+    "context": "if not RecordFilm and ((GetPlayer <> nil) and (GetPlayer.CurrentStar <> Self)) then"
+  },
+  "36": {
+    "group": "day completion",
+    "source_line": 13573,
+    "context": "Index := 0;"
+  },
+  "37": {
+    "group": "day completion",
+    "source_line": 13603,
+    "context": "Index := 0;"
+  },
+  "38": {
+    "group": "day completion",
+    "source_line": 13677,
+    "context": "Index := 0;"
+  },
+  "39": {
+    "group": "day completion",
+    "source_line": 13724,
+    "context": "if RecordFilm then"
+  },
+  "40": {
+    "group": "day completion",
+    "source_line": 13749,
+    "context": "if RecordFilm then"
+  },
+  "41": {
+    "group": "day completion",
+    "source_line": 13769,
+    "context": "if not Globals.PlayerStarDayPrepared and (Galaxy.StasisModEnabled <> 1) then"
+  },
+  "42": {
+    "group": "day completion",
+    "source_line": 13788,
+    "context": "if RecordFilm then"
+  },
+  "43": {
+    "group": "day completion",
+    "source_line": 13824,
+    "context": "if ((Galaxy.TerronToStarTurn > 0) and (Galaxy.TerronToStarTurn < TerronTransformationFlag)) and (aKling.TerronShip <> nil) then begin"
+  },
+  "44": {
+    "group": "day completion",
+    "source_line": 13843,
+    "context": "if (GetPlayer <> nil) and ((GetPlayer.CurrentStar = Self)"
+  },
+  "60": {
+    "group": "simulation loop setup",
+    "source_line": 11530,
+    "context": "if GetPlayer.IsEquipmentUsable(GetPlayer.GetRadar) then"
+  },
+  "61": {
+    "group": "simulation loop setup",
+    "source_line": 11533,
+    "context": "ObjectFilm := PrimaryFilm.AddObject(Integer(Self.Id), Self.Graphic);"
+  },
+  "62": {
+    "group": "simulation loop setup",
+    "source_line": 11537,
+    "context": "(PrimaryFilm.ObjectInfo as TEObjInfo).LoadFromStar(Self);"
+  },
+  "2900": {
+    "group": "missile impacts",
+    "source_line": 12116,
+    "context": "if Galaxy.StasisModEnabled <> 1 then"
+  },
+  "2901": {
+    "group": "missile guidance",
+    "source_line": 12127,
+    "context": "Missile.StepDay and hit target dispatch"
+  },
+  "2902": {
+    "group": "missile impacts",
+    "source_line": 12135,
+    "context": "if (GetPlayer = Missile.OwnerShip)"
+  },
+  "2903": {
+    "group": "missile impacts",
+    "source_line": 12179,
+    "context": "Item := TObject(Target) as TItem;"
+  },
+  "2904": {
+    "group": "missile impacts",
+    "source_line": 12219,
+    "context": "if Item.DestroyFlag >= 0 then"
+  },
+  "2905": {
+    "group": "missile impacts",
+    "source_line": 12232,
+    "context": "if (Item.ItemType = artefact_bomb) or (Item is TCistern)"
+  },
+  "2906": {
+    "group": "missile impacts",
+    "source_line": 12285,
+    "context": "if Item.DestroyFlag >= 0 then"
+  },
+  "2907": {
+    "group": "missile impacts",
+    "source_line": 12303,
+    "context": "Asteroid := TObject(Target) as TAsteroid;"
+  },
+  "2908": {
+    "group": "missile impacts",
+    "source_line": 12325,
+    "context": "MineralValue := Self.DropMinerals(Integer(Trunc(Asteroid.MineralCount / Missile.GetWeaponInfo^.MiningFactor)), Asteroid.Position, Self.Gener"
+  },
+  "2910": {
+    "group": "asteroids and collisions",
+    "source_line": 12412,
+    "context": "while Self.Missiles.Count > EntryIndex do"
+  },
+  "2930": {
+    "group": "weapon fire",
+    "source_line": 12564,
+    "context": "CombatEvent := Self.CombatEvents[EntryIndex];"
+  },
+  "2931": {
+    "group": "weapon fire",
+    "source_line": 12584,
+    "context": "if TWeapon(CombatEvent^.Weapon).Ammo > 0 then"
+  },
+  "2932": {
+    "group": "weapon fire",
+    "source_line": 12677,
+    "context": "if PointDistanceSquared(TShip(CombatEvent^.Attacker).Position, (CombatEvent^.Target as TMissile).Position) < 1.3 * Sqr(TShip(CombatEvent^.At"
+  },
+  "2933": {
+    "group": "weapon fire",
+    "source_line": 12685,
+    "context": "Ship.FireWeaponAtShip"
+  },
+  "2934": {
+    "group": "weapon fire",
+    "source_line": 12693,
+    "context": "if PointDistanceSquared(TShip(CombatEvent^.Attacker).Position, (CombatEvent^.Target as TItem).Position) < 1.3 * Sqr(TShip(CombatEvent^.Attac"
+  },
+  "2935": {
+    "group": "weapon fire",
+    "source_line": 12701,
+    "context": "if PointDistanceSquared(TShip(CombatEvent^.Attacker).Position, (CombatEvent^.Target as TAsteroid).Position) < 1.3 * Sqr(TShip(CombatEvent^.A"
+  },
+  "2940": {
+    "group": "moving drops",
+    "source_line": 12713,
+    "context": "EntryCount := Self.MovingDropItems.Count;"
+  },
+  "2950": {
+    "group": "item scripts",
+    "source_line": 12790,
+    "context": "if Galaxy.StasisModEnabled <> 1 then"
+  },
+  "2951": {
+    "group": "item scripts",
+    "source_line": 12797,
+    "context": "if Galaxy.StasisModEnabled <> 1 then"
+  },
+  "2952": {
+    "group": "item scripts",
+    "source_line": 12804,
+    "context": "if (StepIndex mod (Count div 11) = 0) and (StepIndex div (Count div 11) >= 1) then begin"
+  },
+  "2960": {
+    "group": "item updates",
+    "source_line": 12810,
+    "context": "if (PathStep + 1) mod Integer(Cardinal(Count) shr 3) = 0 then"
+  },
+  "2961": {
+    "group": "item updates",
+    "source_line": 12829,
+    "context": "Index := 0;"
+  },
+  "2970": {
+    "group": "ship simulation",
+    "source_line": 12903,
+    "context": "while Self.Ships.Count > Index do"
+  },
+  "2971": {
+    "group": "ship simulation",
+    "source_line": 12912,
+    "context": "if Ship.DestroyQueued and ((Cardinal(Count) shr 2 = Cardinal(PathStep))"
+  },
+  "2972": {
+    "group": "ship simulation",
+    "source_line": 12937,
+    "context": "if ((StepIndex mod (Count div 5) = 0) and (StepIndex div (Count div 5) >= 1)) and ((StepIndex div (Count div 5) <= 3)"
+  },
+  "2974": {
+    "group": "ship simulation",
+    "source_line": 13205,
+    "context": "CanPull := 1;"
+  },
+  "2975": {
+    "group": "ship simulation",
+    "source_line": 13244,
+    "context": "if not ((Galaxy.StasisModEnabled = 1) and (GetPlayer <> Ship)"
+  },
+  "2976": {
+    "group": "ship simulation",
+    "source_line": 13298,
+    "context": "if (Galaxy.StasisModEnabled <> 1) and (Ship.CargoFreeSpace < 0) and (GetPlayer <> Ship) then"
+  },
+  "2977": {
+    "group": "ship simulation",
+    "source_line": 13307,
+    "context": "if (Galaxy.StasisModEnabled <> 1) or (GetPlayer = Ship) then"
+  },
+  "2978": {
+    "group": "ship simulation",
+    "source_line": 13315,
+    "context": "Continue;"
+  },
+  "2980": {
+    "group": "simulation cleanup",
+    "source_line": 13318,
+    "context": "if RecordFilm and (Cardinal(Count) shr 2 = Cardinal(StepIndex)) then"
+  },
+  "2990": {
+    "group": "simulation cleanup",
+    "source_line": 13375,
+    "context": "if RecordFilm then"
+  },
+  "2999": {
+    "group": "simulation cleanup",
+    "source_line": 13380,
+    "context": "for Index := 0 to (Self.ReferencedItems.Count - 1) do"
+  },
+  "29090": {
+    "group": "missile impacts",
+    "source_line": 12337,
+    "context": "HitShip := TObject(Target) as TShip;"
+  },
+  "29091": {
+    "group": "missile impacts",
+    "source_line": 12341,
+    "context": "DrainedDamage := 0;"
+  },
+  "29092": {
+    "group": "missile impacts",
+    "source_line": 12344,
+    "context": "if (damage_flag_life_steal in HitFlags) and (Integer(Damage) > 0) then"
+  },
+  "29093": {
+    "group": "missile impacts",
+    "source_line": 12360,
+    "context": "Point := HitShip.Position;"
+  },
+  "29094": {
+    "group": "missile impacts",
+    "source_line": 12364,
+    "context": "CandidateCount := Self.Ships.Count;"
+  },
+  "29095": {
+    "group": "missile hit",
+    "source_line": 12372,
+    "context": "Ship.ApplyMissileHit"
+  },
+  "29096": {
+    "group": "missile impacts",
+    "source_line": 12376,
+    "context": "Ship.RefreshDerivedStats(True);"
+  },
+  "29097": {
+    "group": "missile impacts",
+    "source_line": 12389,
+    "context": "if (DrainedDamage > 0) and ((Missile.OwnerShip <> nil)"
+  },
+  "29098": {
+    "group": "missile impacts",
+    "source_line": 12407,
+    "context": "Missile.Free;"
+  },
+  "29300": {
+    "group": "weapon fire",
+    "source_line": 12560,
+    "context": "EntryCount := Self.CombatEvents.Count;"
+  },
+  "29731": {
+    "group": "ship simulation",
+    "source_line": 12966,
+    "context": "if ((StepIndex mod (Count div 5) = 0) and (StepIndex div (Count div 5) >= 1)) and ((StepIndex div (Count div 5) <= 3)"
+  },
+  "29732": {
+    "group": "ship simulation",
+    "source_line": 12997,
+    "context": "if (Galaxy.StasisModEnabled <> 1)"
+  },
+  "29733": {
+    "group": "ship simulation",
+    "source_line": 13015,
+    "context": "if (4 * (Count div 5) = StepIndex) and ((System.Round(Ship.GetCombatStatusStrength(combat_effect_shock)) >= 1)"
+  },
+  "29734": {
+    "group": "ship simulation",
+    "source_line": 13081,
+    "context": "if (StepIndex mod (Count div 9) = 0)"
+  },
+  "29735": {
+    "group": "ship simulation",
+    "source_line": 13133,
+    "context": "if (StepIndex mod (Count div (aConst.PointDefensePassCount + 2)) = 0) and (StepIndex div (Count div (aConst.PointDefensePassCount + 2)) >= 1"
+  },
+  "29999": {
+    "group": "item scripts",
+    "source_line": 13390,
+    "context": "Self.ProcessItemScripts(11)"
+  }
+}

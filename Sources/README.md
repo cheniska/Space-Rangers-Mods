@@ -7,7 +7,7 @@
 - [Redux](Redux/Mods/)
 - [Reflection](Reflection/Mods/)
 - [Community Mods](Community/Mods/)
-- [Solar](Solar/Mods/)
+- [Solar](Solar/Mods/) и [нативные исходники Solar](Solar/DLL/)
 - [Solyanka](Solyanka/Mods/) — частично поддерживаемый сборник, включая AnotherMods.
 - [Huk’sShit](HuksShit/Mods/) — частично поддерживаемый сборник.
 

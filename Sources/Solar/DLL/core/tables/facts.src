@@ -1,0 +1,312 @@
+# Build-specific facts the hook trampolines/gates rely on (registers and frame slots), verified by tools\verify_facts.py in IDA.
+# fact|id|site symbol (symbols.src)|location (reg:ebx | slot:-0Ch)|expectation (arg0..2 | ret(NAME|*) | load(exp,hexdisp) | lea(dec) | const(N))|note
+fact|CustomBattle.star|SITE_CUSTOM_BATTLE_ADDR|reg:ebx|arg0|factions.pas CustomBattleCb: star = Self of TStar.UpdateBattleState
+fact|TaggedBattle.star|SITE_TAGGED_BATTLE_ADDR|reg:ebx|arg0|factions.pas TaggedBattle asm: star in EBX
+fact|Endgame.curStar|SITE_ENDGAME_TAG_ADDR|reg:ebx|ret(TList.Get)|endgame.pas EndgameTagCb: current star of the naming loop
+fact|SimLayout.container|SITE_SIM_LAYOUT_ADDR|reg:esi|ret(TMessageLoopGI.GetByName)|intro_progress.pas SimLayoutHook
+fact|StarmapXform.form|SITE_STARMAP_XFORM_ADDR|reg:ebx|arg0|map_view.pas: the form (Self) in EBX
+fact|RuinsClusterGate.star|SITE_RUINS_CLUSTERGATE_ADDR|reg:ebx|ret(TList.Get)|empty_galaxy.pas RuinsClusterGate: target star in EBX
+fact|StationsGov.self|SITE_STATIONS_GOV_SELECT|slot:-4h|arg0|stations_gov.pas StationRaceSelectHook: TRuins Self is [ebp-4] before RaceToOwner
+fact|Aster.star|AST_SITE|slot:-0Ch|arg0|nd_perf_asteroid.pas AstScanStub: Star = [ebp-0Ch] (TStar.NextDay Self)
+fact|Aster.resultPtr|AST_SITE|reg:edi|lea(-8)|nd_perf_asteroid.pas AstScanStub: EDI points at the `result` ship slot [ebp-8]
+fact|Aster.astArg|AST_SITE|slot:-8Ch|ret(TList.Get)|nd_perf_asteroid.pas AstScanStub: the Ast argument = [ebp-8Ch]
+fact|MapHide.con|SITE_HIDE_SECTOR_BODY_ADDR|slot:-30h|ret(TList.Get)|map_hide.pas HideSectorBodyHook: con in [ebp-30h]
+fact|MbScripts.registry|SITE_MB_SCRIPTS_ADDR|reg:edi|arg0|script_fns.pas MbScriptsHook: registry object in EDI
+# manual: values the abstract interpreter does not track (loop counters, byte flags, epilogue-only uses). Listed so that a migration re-checks them by eye (site_view.py).
+manual|SimStart.counter|SITE_SIM_TICK_ADDR|simstart.pas SimTickThunk: the settle-loop counter is ESI (mov esi,1 ... inc esi; cmp esi,12Dh)
+manual|PirName.dupFlag|PIRNAME_SITE|nd_perf_pirname.pas PirNameStub: the Duplicate flag of the nested name routine is the frame byte [ebp-15h]
+manual|Aster.counter|AST_SITE|nd_perf_asteroid.pas AstScanStub: the hidden loop counter [ebp-160h], the loop index [ebp-18h]
+manual|LootDrop.accumulator|SITE_LOOTDROP_NULLGUARD_ADDR|equip_fix.pas LootDropNullTramp: the return accumulator is EDI (the epilogue does mov eax,edi; pop edi)
+manual|PlanetCard.snapshot|SITE_CARD_FILM_RACENAME|planet_card.pas FilmRaceThunk: the film snapshot (PEPlanetInfo, Faction at +24h) is the frame slot [ebp-34h] of TfStarMap.ShowFilmObjectInfo (was [ebp-30h])
+manual|MapLabels.star|SITE_STARBLK_A_ADDR|map_labels.pas StarBlockGetHook: the star (Self of TStar_InitProperties) is ESI; [ebp-4] is the Par element local (nil at the site). Prologue 8B DA 8B F0 33 C0 55 68 pinned at install
+manual|FollowRad.pathStep|FRD_RET11|nd_perf_followrad.pas FrdEntry: the stage-11 `for pathStep` counter is the frame slot [ebp-24h] of TStar.NextDay (was [ebp-20h]); pinned FF 45 DC FF 8D A8 FE FF FF 0F 85
+
+# gov_regime: the legality gates read two registers at `cmp byte [rP+rG],K ; jcc` (rP = table + goods*25 + race*5, rG = the regime byte of the planet); checked by eye in IDA 2026-10-22
+manual|GovLegal.1|SITE_GOVLEGAL_1|gov_regime.pas legality gate: pointer part / regime in edx/eax
+manual|GovLegal.2|SITE_GOVLEGAL_2|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.3|SITE_GOVLEGAL_3|gov_regime.pas legality gate: pointer part / regime in ecx/ebx
+manual|GovLegal.4|SITE_GOVLEGAL_4|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.5|SITE_GOVLEGAL_5|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.6|SITE_GOVLEGAL_6|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.7|SITE_GOVLEGAL_7|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.8|SITE_GOVLEGAL_8|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.9|SITE_GOVLEGAL_9|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.10|SITE_GOVLEGAL_10|gov_regime.pas legality gate: pointer part / regime in eax/edx
+manual|GovLegal.11|SITE_GOVLEGAL_11|gov_regime.pas legality gate: pointer part / regime in eax/edx
+# gov_regime S3: registers / frame slots of the roll hooks, checked by eye in IDA 2026-10-22 (disasm of TStar_GeneratePlanets 72AB9B.. and TPlanet_CalcGovChange)
+manual|GovGen.planet|SITE_GOVGEN_POST|gov_regime.pas GenPostHook: the planet being generated is ESI (the engine loop reads [esi+76h] race and writes [esi+77h])
+manual|GovGen.roll|SITE_GOVGEN_POST|gov_regime.pas GenPostHook: the roll (0..99) is the frame byte [ebp-75h] of TStar_GeneratePlanets
+manual|GovRev.planet|SITE_GOVREV_ROLL|gov_regime.pas RevRollHook: the planet is ESI
+manual|GovRev.roll|SITE_GOVREV_ROLL|gov_regime.pas RevRollHook: the roll is EDI
+manual|GovRev.frame|SITE_GOVREV_ROLL|gov_regime.pas RevRollCb: [ebp-1] = the new regime, [ebp-17h] = the news kind of TPlanet_CalcGovChange
+manual|GovRev.cand|SITE_GOVREV_CAND|gov_regime.pas RevCandGate: the candidate is BL (EBX)
+manual|GovRev.events|SITE_GOVREV_EVENTS|gov_regime.pas RevEventsGate: EAX = the candidate (movzx eax,bl), ESI = the planet
+# gov_regime S4: shipyard / arms event / PlanetGov / text loader, checked by eye in IDA 2026-10-22
+manual|GovYard.planet|SITE_GOVYARD_1|gov_regime.pas YardGate1: ESI = the planet, EBX = the hull type drawn by RandRange just before (mov ebx,eax)
+manual|GovYard.skip|SITE_GOVYARD_2|gov_regime.pas YardGateSkip: ESI = the planet (also at the sites _3 and _4)
+manual|GovArms.planet|SITE_GOVARMS|gov_regime.pas ArmsGate: EBX = the planet
+manual|GovPlanetGov.value|SITE_GOVPLANETGOV|gov_regime.pas PlanetGovGuard: the call site of ScriptVM_VarGet_Str; AL = the new regime on return, EBX = the planet
+manual|GovLoadLoop.index|SITE_GOVLOADLOOP|gov_regime.pas LoaderLoopGate: ESI = the loop index (inc esi before the compare)
+# gov_regime S6: the dialog-rule parsers, checked by eye in IDA 2026-10-22
+manual|GovRule.rule|SITE_GOVRULE_1|gov_regime.pas RuleShim*: ESI = the rule record at the five call sites _1.._5 (the next instruction is `or byte [esi+ofs],10h`), EDX = the text copy, EAX = the needle
+# gov_regime S7 (regimes 8..15): the evaluators of the mask bytes and the script mask store, checked by eye in IDA 2026-10-22
+manual|GovMask.eval|SITE_GOVMASK_1|gov_regime.pas GateExt0..4: ECX = the regime (movzx), EDX = the array base, EAX = the record index (stride 8 for the script bindings, 4*17/4*33 steps for the rules); the ja target is the jnb of the evaluator (site+5+rel8)
+manual|GovScriptStore.rec|SITE_GOVSCRIPTSTORE|gov_regime.pas ScriptStoreHook: ESI = the loader (array at [esi+14h]), EBX = index*3 (record = array + EBX*8), AL = the decoded mask just returned by DecodeScriptGovernmentMask
+# economy (extra economies), checked by eye in IDA 2026-10-23
+manual|EcoFactor.regs|SITE_ECOFACTOR|economy.pas FactorStub: EDI = the planet, ESI = the goods row (table + goods*30h); the displaced pair is 8 bytes, the code goes on at site+8
+manual|EcoMarket.shortage|SITE_ECOMARKET_SHORTAGE|economy.pas MarketShortageStub: ST0 = the original shortage divisor, [ESP] = the base target price, ESI = the goods row (+14h is average price); verified in both October binaries
+manual|EcoMarket.stock|SITE_ECOMARKET_STOCK|economy.pas MarketStockStub: EAX = stock-change roll 1..100; [ESP+08h] = effective economy factor, [ESP+10h] = signed stock step; verified in both October binaries
+manual|EcoLoadLoop.index|SITE_ECOLOADLOOP|economy.pas LoadLoopGate: ESI = the loop index (inc esi before the compare)
+manual|EcoRule.rule|SITE_ECORULE_1|economy.pas EcoShim*: ESI = the rule record at the four call sites _1.._4 (the next instruction is `or byte [esi+ofs],4`), EDX = the text copy, EAX = the needle
+manual|EcoGen.planet|SITE_ECOGEN|economy.pas GenPostHook: the planet being generated is ESI, [esi+6Ch] has just been set
+manual|EcoIcon.obj|SITE_ECOICON_1|economy.pas IconStub*: EAX = the object (a planet, or a film record whose economy is at +10h); the displaced pair is 6 bytes, the code goes on at site+6
+manual|EcoScript.value|SITE_ECOSCRIPT|economy.pas EcoGuard: the call site of ScriptVM_VarGet_Str; AL = the new economy on return, EBX = the planet
+manual|GovReroll.domi|SITE_GOVREROLL_DOMI|gov_regime.pas RerollDomiShim: the call site of RandRange(0,4,@RandomState); EBX = the planet (callee-saved, still the caller's at the shim entry), AL = the engine's draw on return
+manual|GovReroll.lib|SITE_GOVREROLL_LIB|gov_regime.pas RerollLibShim: the call site of Rnd(0,4,seed); ESI = the planet (callee-saved), AL = the engine's draw on return; the seed value is [esi+0Ch]
+manual|GalaxyTech.layout|F_TGalaxy_RecalcTechLevel|galaxy_tech.pas Hk: EAX = galaxy; planets TList at +38h (FList +4, FCount +8); per planet byte +75h IsCoalitionOwned or +74h = 7 (pirate) counts, main tech byte +4Fh; result byte galaxy+0F0h; special mode byte +1D8h <> 0 returns 8 without writing
+manual|MapPreview.capture|SITE_MAP_PREVIEW_COPY|6ADF851C: CaptureBuffer=[ebp-C4], First.X=[ebp-40], First.Y=[ebp-3C]; EAX=dest EDX=pitch ECX=source; stack height,width,sourcePitch; ret 12; source+PE audit fullhd_guard_20261102
+# SolScriptEngine50 live verification (MCP subset generation)
+manual|SE50.TVarEC_RealVType.ABI|SE50.TVarEC_RealVType|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_IsEmpty.ABI|SE50.TVarEC_IsEmpty|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetInt.ABI|SE50.TVarEC_GetInt|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetDword.ABI|SE50.TVarEC_GetDword|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetFloat.ABI|SE50.TVarEC_GetFloat|6ADF851C: EAX=Self; ST0=Double; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetString.ABI|SE50.TVarEC_GetString|6ADF851C: EAX=Self; EDX=BSTR result slot; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetExternFun.ABI|SE50.TVarEC_GetExternFun|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetFunction.ABI|SE50.TVarEC_GetFunction|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetClass.ABI|SE50.TVarEC_GetClass|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GetArray.ABI|SE50.TVarEC_GetArray|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetInt.ABI|SE50.TVarEC_SetInt|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetDword.ABI|SE50.TVarEC_SetDword|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetFloat.ABI|SE50.TVarEC_SetFloat|6ADF851C: EAX=Self; stack8=Double; ret8; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetString.ABI|SE50.TVarEC_SetString|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetExternFun.ABI|SE50.TVarEC_SetExternFun|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetFunction.ABI|SE50.TVarEC_SetFunction|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetClass.ABI|SE50.TVarEC_SetClass|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetArray.ABI|SE50.TVarEC_SetArray|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_SetRef.ABI|SE50.TVarEC_SetRef|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_Resolve.ABI|SE50.TVarEC_Resolve|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OAdd.ABI|SE50.TVarEC_OAdd|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OSub.ABI|SE50.TVarEC_OSub|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OMul.ABI|SE50.TVarEC_OMul|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_ODiv.ABI|SE50.TVarEC_ODiv|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OShl.ABI|SE50.TVarEC_OShl|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OShr.ABI|SE50.TVarEC_OShr|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OEqual.ABI|SE50.TVarEC_OEqual|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_ONotEqual.ABI|SE50.TVarEC_ONotEqual|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OLess.ABI|SE50.TVarEC_OLess|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OMore.ABI|SE50.TVarEC_OMore|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OLessEqual.ABI|SE50.TVarEC_OLessEqual|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OMoreEqual.ABI|SE50.TVarEC_OMoreEqual|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OMinus.ABI|SE50.TVarEC_OMinus|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_OBitNot.ABI|SE50.TVarEC_OBitNot|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_ONot.ABI|SE50.TVarEC_ONot|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_EqualsValue.ABI|SE50.TVarEC_EqualsValue|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_LessThan.ABI|SE50.TVarEC_LessThan|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_GreaterThan.ABI|SE50.TVarEC_GreaterThan|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TVarEC_IsTrue.ABI|SE50.TVarEC_IsTrue|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_Create.ABI|SE50.TCompilerEC_Create|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_Destroy.ABI|SE50.TCompilerEC_Destroy|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_Clear.ABI|SE50.TCompilerEC_Clear|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_AddUnit.ABI|SE50.TCompilerEC_AddUnit|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_DeleteUnit.ABI|SE50.TCompilerEC_DeleteUnit|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_FindReducibleOperator.ABI|SE50.TCompilerEC_FindReducibleOperator|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_FindReducibleIndex.ABI|SE50.TCompilerEC_FindReducibleIndex|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TCompilerEC_FindReducibleCall.ABI|SE50.TCompilerEC_FindReducibleCall|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TExpressionInstrEC_Destroy.ABI|SE50.TExpressionInstrEC_Destroy|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.InitInstr.ABI|SE50.InitInstr|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.TExpressionInstrEC_CopyFrom.ABI|SE50.TExpressionInstrEC_CopyFrom|6ADF851C: EAX=Self; EDX/DL=arg1/flags; ECX=arg2; stack0; PE bytes pinned; original source and script_engine/out/live50_abi.json; isolated shadows only
+manual|SE50.InstructionFree.ABI|SE50.InstructionFreeSlot|6ADF851C EAX=Self; class TExpressionInstrEC VMT-8; source System.pas + MCP AddInstruction constructor/VMT; before-free state observer
+# SolScriptEngine150 remaining46 + buffer50 (MCP subset)
+manual|SER.IsScriptIntegerText.ABI|SER.IsScriptIntegerText|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.IsNonIntegerScriptText.ABI|SER.IsNonIntegerScriptText|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.FormatScriptError.ABI|SER.FormatScriptError|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ScriptStringToFloat.ABI|SER.ScriptStringToFloat|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TryReadIntegerLiteral.ABI|SER.TryReadIntegerLiteral|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TryReadStringLiteral.ABI|SER.TryReadStringLiteral|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TryReadDwordLiteral.ABI|SER.TryReadDwordLiteral|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TryReadMemberName.ABI|SER.TryReadMemberName|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TryReadFloatLiteral.ABI|SER.TryReadFloatLiteral|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_Create.ABI|SER.TCodeAnalyzerEC_Create|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_Destroy.ABI|SER.TCodeAnalyzerEC_Destroy|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_Clear.ABI|SER.TCodeAnalyzerEC_Clear|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_ReserveTokens.ABI|SER.TCodeAnalyzerEC_ReserveTokens|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_AcquireToken.ABI|SER.TCodeAnalyzerEC_AcquireToken|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_RecycleToken.ABI|SER.TCodeAnalyzerEC_RecycleToken|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_ClearTokens.ABI|SER.TCodeAnalyzerEC_ClearTokens|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_AddToken.ABI|SER.TCodeAnalyzerEC_AddToken|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_DeleteToken.ABI|SER.TCodeAnalyzerEC_DeleteToken|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_AppendText.ABI|SER.TCodeAnalyzerEC_AppendText|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_Tokenize.ABI|SER.TCodeAnalyzerEC_Tokenize|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_ValidateDelimiters.ABI|SER.TCodeAnalyzerEC_ValidateDelimiters|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_RemoveWhitespace.ABI|SER.TCodeAnalyzerEC_RemoveWhitespace|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_RemoveNewlines.ABI|SER.TCodeAnalyzerEC_RemoveNewlines|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.TCodeAnalyzerEC_RemoveComments.ABI|SER.TCodeAnalyzerEC_RemoveComments|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.AddPointerOffset.ABI|SER.AddPointerOffset|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteByteEC.ABI|SER.WriteByteEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteWordEC.ABI|SER.WriteWordEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteIntegerEC.ABI|SER.WriteIntegerEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteInt32EC.ABI|SER.WriteInt32EC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteSingleEC.ABI|SER.WriteSingleEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteDoubleEC.ABI|SER.WriteDoubleEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadByteEC.ABI|SER.ReadByteEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadWideCharEC.ABI|SER.ReadWideCharEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadWordEC.ABI|SER.ReadWordEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadDWordEC.ABI|SER.ReadDWordEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadIntegerEC.ABI|SER.ReadIntegerEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadSingleEC.ABI|SER.ReadSingleEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ReadDoubleEC.ABI|SER.ReadDoubleEC|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ComputeCrc32.ABI|SER.ComputeCrc32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.InitCrc32.ABI|SER.InitCrc32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.InitCrc32.call0.ABI|SER.InitCrc32.call0|6ADF851C E8 to SER.InitCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InitCrc32.call1.ABI|SER.InitCrc32.call1|6ADF851C E8 to SER.InitCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InitCrc32.call2.ABI|SER.InitCrc32.call2|6ADF851C E8 to SER.InitCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InitCrc32.call3.ABI|SER.InitCrc32.call3|6ADF851C E8 to SER.InitCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InitCrc32.call4.ABI|SER.InitCrc32.call4|6ADF851C E8 to SER.InitCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.UpdateCrc32.ABI|SER.UpdateCrc32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.FinishCrc32.ABI|SER.FinishCrc32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.FinishCrc32.call0.ABI|SER.FinishCrc32.call0|6ADF851C E8 to SER.FinishCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.FinishCrc32.call1.ABI|SER.FinishCrc32.call1|6ADF851C E8 to SER.FinishCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.FinishCrc32.call2.ABI|SER.FinishCrc32.call2|6ADF851C E8 to SER.FinishCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.FinishCrc32.call3.ABI|SER.FinishCrc32.call3|6ADF851C E8 to SER.FinishCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.FinishCrc32.call4.ABI|SER.FinishCrc32.call4|6ADF851C E8 to SER.FinishCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InvertCrc32.ABI|SER.InvertCrc32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.InvertCrc32.call0.ABI|SER.InvertCrc32.call0|6ADF851C E8 to SER.InvertCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InvertCrc32.call1.ABI|SER.InvertCrc32.call1|6ADF851C E8 to SER.InvertCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InvertCrc32.call2.ABI|SER.InvertCrc32.call2|6ADF851C E8 to SER.InvertCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.InvertCrc32.call3.ABI|SER.InvertCrc32.call3|6ADF851C E8 to SER.InvertCrc32; register scalar CRC; original full registers/flags preserved
+manual|SER.UpdateCrc32Bytes.ABI|SER.UpdateCrc32Bytes|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.ExtendCrc32.ABI|SER.ExtendCrc32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.WriteCrc32Correction.ABI|SER.WriteCrc32Correction|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_Create.ABI|SEB.TBufEC_Create|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_Destroy.ABI|SEB.TBufEC_Destroy|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_Clear.ABI|SEB.TBufEC_Clear|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_SetSize.ABI|SEB.TBufEC_SetSize|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_IsAtEnd.ABI|SEB.TBufEC_IsAtEnd|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_SetPosition.ABI|SEB.TBufEC_SetPosition|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_EnsureWriteCapacity.ABI|SEB.TBufEC_EnsureWriteCapacity|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_EnsureWriteCapacityAtOffset.ABI|SEB.TBufEC_EnsureWriteCapacityAtOffset|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_EnsureReadable.ABI|SEB.TBufEC_EnsureReadable|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_EnsureReadableAtOffset.ABI|SEB.TBufEC_EnsureReadableAtOffset|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_SetByteAt.ABI|SEB.TBufEC_SetByteAt|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_SetInt32At.ABI|SEB.TBufEC_SetInt32At|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddBytes.ABI|SEB.TBufEC_AddBytes|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddAnsiStringZ.ABI|SEB.TBufEC_AddAnsiStringZ|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddWideStringZ.ABI|SEB.TBufEC_AddWideStringZ|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddAnsiStringRaw.ABI|SEB.TBufEC_AddAnsiStringRaw|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddWideStringRaw.ABI|SEB.TBufEC_AddWideStringRaw|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddByte.ABI|SEB.TBufEC_AddByte|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddWord.ABI|SEB.TBufEC_AddWord|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddInt32.ABI|SEB.TBufEC_AddInt32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddDWord.ABI|SEB.TBufEC_AddDWord|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddSingle.ABI|SEB.TBufEC_AddSingle|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddDouble.ABI|SEB.TBufEC_AddDouble|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddBoolean.ABI|SEB.TBufEC_AddBoolean|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_AddBuffer.ABI|SEB.TBufEC_AddBuffer|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetByteAt.ABI|SEB.TBufEC_GetByteAt|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetUInt32At.ABI|SEB.TBufEC_GetUInt32At|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetInt32At.ABI|SEB.TBufEC_GetInt32At|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadBytes.ABI|SEB.TBufEC_ReadBytes|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadWideStringToBuffer.ABI|SEB.TBufEC_ReadWideStringToBuffer|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetByte.ABI|SEB.TBufEC_GetByte|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetWideChar.ABI|SEB.TBufEC_GetWideChar|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetWord.ABI|SEB.TBufEC_GetWord|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetUInt32.ABI|SEB.TBufEC_GetUInt32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetInt32.ABI|SEB.TBufEC_GetInt32|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetSingle.ABI|SEB.TBufEC_GetSingle|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetDouble.ABI|SEB.TBufEC_GetDouble|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetBoolean.ABI|SEB.TBufEC_GetBoolean|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadLengthPrefixedBuffer.ABI|SEB.TBufEC_ReadLengthPrefixedBuffer|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetWideStringLength.ABI|SEB.TBufEC_GetWideStringLength|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetWideStringLengthAt.ABI|SEB.TBufEC_GetWideStringLengthAt|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetAnsiTextLineLength.ABI|SEB.TBufEC_GetAnsiTextLineLength|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetAnsiTextLineLengthAt.ABI|SEB.TBufEC_GetAnsiTextLineLengthAt|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetWideTextLineLength.ABI|SEB.TBufEC_GetWideTextLineLength|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_GetWideTextLineLengthAt.ABI|SEB.TBufEC_GetWideTextLineLengthAt|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadAnsiTextLineToBuffer.ABI|SEB.TBufEC_ReadAnsiTextLineToBuffer|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadAnsiTextLine.ABI|SEB.TBufEC_ReadAnsiTextLine|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadWideTextLineToBuffer.ABI|SEB.TBufEC_ReadWideTextLineToBuffer|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadWideTextLine.ABI|SEB.TBufEC_ReadWideTextLine|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SEB.TBufEC_ReadWideString.ABI|SEB.TBufEC_ReadWideString|6ADF851C source + live150_abi.json; raw full CPU/FPU snapshot; declared cdecl/register stack shape; no managed values across ABI
+manual|SER.AnalyzerFreeSlot.ABI|SER.AnalyzerFreeSlot|6ADF851C TCodeAnalyzerEC VMT FreeInstance -8; EAX=Self; observe state before release; class metadata and original FreeInstance verified
+manual|SER.TokenFreeSlot.ABI|SER.TokenFreeSlot|6ADF851C TCodeAnalyzerUnitEC VMT FreeInstance -8; EAX=Self; observe state before release; class metadata and original FreeInstance verified
+manual|SEB.BufferFreeSlot.ABI|SEB.BufferFreeSlot|6ADF851C TBufEC VMT FreeInstance -8; EAX=Self; observe state before release; class metadata and original FreeInstance verified
+manual|ScriptRuntime.LowCompile.ABI|ScriptRuntime.TCodeEC.Compile|6ADF851C: low_compile_audit.json; Delphi hidden WideString result, explicit raw result pointer; no managed return ABI crossing
+manual|ScriptRuntime.AScript.TScript.GetStar.ABI|TScript.GetStar|6ADF851C: EAX Self EDX Name BSTR -> EAX TScriptStar; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScript.GetPlanetBinding.ABI|TScript.GetPlanetBinding|6ADF851C: EAX Self EDX Name BSTR -> EAX native array-element address; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScript.GetItem.ABI|TScript.GetItem|6ADF851C: EAX Self EDX Name BSTR -> EAX TScriptItem; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptShip.GetGroup.ABI|TScriptShip.GetGroup|6ADF851C: EAX binding -> EAX group; native list bounds/errors retained; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScript.PublishShipContext.ABI|TScript.PublishShipContext|6ADF851C: EAX Self EDX binding; script current ship44/init34; exact native scalar setters; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScript.PublishCurrentShip.ABI|TScript.PublishCurrentShip|6ADF851C: EAX Self EDX ship; script current ship44/init34; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptCacheUnit.Initialize.ABI|TScriptCacheUnit.Initialize|6ADF851C: EAX Self EDX Name BSTR ECX Source BSTR; stack Steps Actions; ret8; four WStrAddRef copies; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptGICacheUnit.Initialize.ABI|TScriptGICacheUnit.Initialize|6ADF851C: EAX Self EDX native config ECX Source BSTR; ret0; WStrAddRef copy; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptCache.GetOrCompile.ABI|TScriptCache.GetOrCompile|6ADF851C: EAX Self EDX Name BSTR ECX native config -> EAX entry or nil; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptGICache.GetOrCompile.ABI|TScriptGICache.GetOrCompile|6ADF851C: EAX Self EDX native config -> EAX entry or nil; unsigned pointer key; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptCacheUnit.Create.ABI|TScriptCacheUnit.Create|6ADF851C: EAX native VMT DL allocate -> EAX instance; native allocation/RTL service; ret0; ascript_native_audit.json
+manual|ScriptRuntime.AScript.TScriptGICacheUnit.Create.ABI|TScriptGICacheUnit.Create|6ADF851C: EAX native VMT DL allocate -> EAX instance; native allocation/RTL service; ret0; ascript_native_audit.json
+manual|ScriptRuntime.NativeLink.SP.LinkAll.ABI|SP.LinkAll|6ADF851C: EAX Self EDX Scope CL OnlyUnlinked; ret0; native_link_audit.json
+manual|ScriptRuntime.NativeLink.ScriptRuntime.TExpressionEC.Link.ABI|ScriptRuntime.TExpressionEC.Link|6ADF851C: EAX Self EDX Scope CL OnlyUnlinked; ret0; native_link_audit.json
+manual|ScriptRuntime.NativeLink.ScriptRuntime.TCodeEC.LinkLocalScopes.ABI|ScriptRuntime.TCodeEC.LinkLocalScopes|6ADF851C: EAX Self; ret0; class-local scopes then root scope; native_link_audit.json
+manual|ScriptRuntime.LibraryInit.ScriptRuntime.TLibraryHandler.InitFunction.ABI|ScriptRuntime.TLibraryHandler.InitFunction|6ADF851C: EAX Self EDX Cell; ret0; library_init_native_audit.json
+manual|ScriptRuntime.LibraryInit.ScriptRuntime.TLibraryHandler.InitAllFunctions.ABI|ScriptRuntime.TLibraryHandler.InitAllFunctions|6ADF851C: EAX Self EDX Scope; ret0; library_init_native_audit.json
+manual|ScriptRuntime.LibraryCache.ScriptRuntime.TLibraryCache.GetLib.ABI|ScriptRuntime.TLibraryCache.GetLib|6ADF851C: EAX Self EDX Name BSTR; EAX result; ret0; library_cache_native_audit.json
+manual|ScriptRuntime.LibraryCache.ScriptRuntime.TLibraryCache.InitFunction.ABI|ScriptRuntime.TLibraryCache.InitFunction|6ADF851C: EAX Self EDX Cell; ret0; library_cache_native_audit.json
+manual|ScriptRuntime.LibraryFactory.ScriptRuntime.TLibraryHandler.Create.ABI|ScriptRuntime.TLibraryHandler.Create|6ADF851C: EAX VMT DL Allocate ECX Name BSTR; stack Module,Definition; EAX result; ret8; library_factory_native_audit.json
+manual|ScriptRuntime.ScopeEntry.ScriptRuntime.TScript.RunShipState.ABI|ScriptRuntime.TScript.RunShipState|6ADF851C: EAX Self EDX Binding; ret0; script_entries_native_audit.json
+manual|ScriptRuntime.ScopeEntry.ScriptRuntime.TScript.RunTurnCode.ABI|ScriptRuntime.TScript.RunTurnCode|6ADF851C: EAX Self; ret0; script_entries_native_audit.json
+manual|ScriptRuntime.ScopeEntry.ScriptRuntime.TScript.RunDialogCode.ABI|ScriptRuntime.TScript.RunDialogCode|6ADF851C: EAX Self; ret0; script_entries_native_audit.json
+manual|ScriptRuntime.ScopeEntry.ScriptRuntime.LogScriptCallHistory.ABI|ScriptRuntime.LogScriptCallHistory|6ADF851C: no args; ret0; script_entries_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.Clear.ABI|ScriptRuntime.Requests.Clear|6ADF851C: no args; ret0; TList.Clear virtual slot+8; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.HasPending.ABI|ScriptRuntime.Requests.HasPending|6ADF851C: no args; AL Boolean result; ret0; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.CompleteArcade.ABI|ScriptRuntime.Requests.CompleteArcade|6ADF851C: EAX full32 signed Status; ret0; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.CompleteQuest.ABI|ScriptRuntime.Requests.CompleteQuest|6ADF851C: EAX full32 signed Status; ret0; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.CompletePlanetary.ABI|ScriptRuntime.Requests.CompletePlanetary|6ADF851C: EAX full32 signed Status; ret0; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.CompleteVideo.ABI|ScriptRuntime.Requests.CompleteVideo|6ADF851C: EAX full32 signed Status; ret0; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.DisposeRecord.ABI|ScriptRuntime.Requests.DisposeRecord|6ADF851C: EAX native record EDX native RTTI value; ret0; native finalize and free; request_queues_native_audit.json
+manual|ScriptRuntime.RequestQueue.ScriptRuntime.Requests.GetMem.ABI|ScriptRuntime.Requests.GetMem|6ADF851C: EAX byte count; EAX native allocation; ret0; request_queues_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.TScript.Clear.ABI|ScriptRuntime.TScript.Clear|6ADF851C: EAX Self; ret0; script_clear_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.EtherClear.ABI|ScriptRuntime.Lifecycle.EtherClear|6ADF851C: EAX Self; ret0; script_clear_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.CodeClear.ABI|ScriptRuntime.Lifecycle.CodeClear|6ADF851C: EAX Self; ret0; script_clear_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.StringsClear.ABI|ScriptRuntime.Lifecycle.StringsClear|6ADF851C: EAX Self; ret0; script_clear_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.TScript.Create.ABI|ScriptRuntime.TScript.Create|6ADF851C: EAX VMT/Self DL signed allocation flag; EAX result; Delphi ClassCreate16byte SEH protocol; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.TScript.Destroy.ABI|ScriptRuntime.TScript.Destroy|6ADF851C: EAX Self DL signed destruction flag; Delphi BeforeDestruction/ClassDestroy protocol; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.ClassCreate.ABI|ScriptRuntime.Lifecycle.ClassCreate|6ADF851C: special RTL helper; EAX VMT/Self DL signed flag; caller reserves16bytes SEH frame; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.ClassDestroy.ABI|ScriptRuntime.Lifecycle.ClassDestroy|6ADF851C: EAX Self; virtual FreeInstance; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.AfterConstruction.ABI|ScriptRuntime.Lifecycle.AfterConstruction|6ADF851C: EAX Self; virtual AfterConstruction; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.BeforeDestruction.ABI|ScriptRuntime.Lifecycle.BeforeDestruction|6ADF851C: EAX Self DL signed flag; preserves EAX/EDX; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.StringsCreate.ABI|ScriptRuntime.Lifecycle.StringsCreate|6ADF851C: EAX VMT/Self DL allocation flag; EAX result; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.ParentCreate.ABI|ScriptRuntime.Lifecycle.ParentCreate|6ADF851C: EAX Self DL allocation flag; EAX result; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.ParentDestroy.ABI|ScriptRuntime.Lifecycle.ParentDestroy|6ADF851C: EAX Self DL destruction flag; script_construction_native_audit.json
+manual|ScriptRuntime.Lifecycle.ScriptRuntime.Lifecycle.EtherCreate.ABI|ScriptRuntime.Lifecycle.EtherCreate|6ADF851C: EAX VMT/Self DL allocation flag; EAX result; script_construction_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.Lifecycle.CodeClear.ABI|ScriptRuntime.Lifecycle.CodeClear|6ADF851C: EAX Self; ret0; reverse unit destruction then local clear; code_storage_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TCodeEC.DeleteCodeUnit.ABI|ScriptRuntime.TCodeEC.DeleteCodeUnit|6ADF851C: EAX Self EDX unit; ret0; unlink then free; code_storage_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TVarArrayEC.Clear.ABI|ScriptRuntime.TVarArrayEC.Clear|6ADF851C: EAX Self; ret0; recursive array contents then native storage release; code_storage_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TCodeEC.CopyFrom.ABI|ScriptRuntime.TCodeEC.CopyFrom|6ADF851C: EAX Self EDX Source; ret0; code_copy_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TCodeEC.CopyFromFast.ABI|ScriptRuntime.TCodeEC.CopyFromFast|6ADF851C: EAX Self EDX Source; ret0; code_copy_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TExpressionEC.CopyFrom.ABI|ScriptRuntime.TExpressionEC.CopyFrom|6ADF851C: EAX Self EDX Source; ret0; code_copy_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TExpressionEC.CopyFromFast.ABI|ScriptRuntime.TExpressionEC.CopyFromFast|6ADF851C: EAX Self EDX Source; ret0; code_copy_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TVarArrayEC.CopyFrom.ABI|ScriptRuntime.TVarArrayEC.CopyFrom|6ADF851C: EAX Self EDX Source CL CopyArrays; ret0; code_copy_native_audit.json
+manual|ScriptRuntime.CodeStorage.ScriptRuntime.TVarArrayEC.GetVarNE.ABI|ScriptRuntime.TVarArrayEC.GetVarNE|6ADF851C: EAX Self EDX BSTR name; EAX result; ret0; code_copy_native_audit.json
+manual|ScriptRuntime.DialogEntry.ScriptRuntime.TScript.CallDialog.ABI|ScriptRuntime.TScript.CallDialog|6ADF851C: EAX Self EDX signed Index; ret0; dialog_native_audit.json
+manual|ScriptRuntime.DialogEntry.ScriptRuntime.TScript.CallDialogByVariable.ABI|ScriptRuntime.TScript.CallDialogByVariable|6ADF851C: EAX Self EDX borrowed WideString Name; ret0; dialog_native_audit.json
+manual|ScriptRuntime.DialogEntry.ScriptRuntime.TScript.CallDialogMessage.ABI|ScriptRuntime.TScript.CallDialogMessage|6ADF851C: EAX Self EDX signed Index; ret0; dialog_native_audit.json
+manual|ScriptRuntime.DialogEntry.ScriptRuntime.TScript.BuildDialogAnswer.ABI|ScriptRuntime.TScript.BuildDialogAnswer|6ADF851C: EAX Self EDX signed Index; ret0; dialog_native_audit.json
+manual|ScriptRuntime.DialogEntry.ScriptRuntime.TScript.ExecuteDialogAnswer.ABI|ScriptRuntime.TScript.ExecuteDialogAnswer|6ADF851C: EAX Self EDX signed Index; ret0; dialog_native_audit.json
+
+manual|ScriptOpt.CopyFast.RemapBegin.Registers|ScriptOpt.CopyFast.RemapBegin|Oct26 EDI Dest; source at original ESP+0; expected prefix 8b04248b5810
+manual|ScriptOpt.CopyFast.RemapEnd.Registers|ScriptOpt.CopyFast.RemapEnd|Oct26 EDI Dest; source at original ESP+0; expected prefix 8b04248b5018
+
+manual|ScriptOpt.ArraySort.ABI|ScriptOpt.ArraySort|Oct26 EAX pointer to TVarEC args EDX High ECX TCodeEC; native by-value open-array copy in prologue; ret0
+
+manual|ScriptOpt.GrowScriptArray.ABI|ScriptOpt.GrowScriptArray|Oct26 EAX Values EDX Dimensions ECX High stack DimensionIndex ret4; empty leaf appends value_empty cells, @offset TVarArray Count4 Data8 NameOrder12
+
+manual|ScriptOpt.Copy.RemapBegin.Registers|ScriptOpt.Copy.RemapBegin|Oct26 EDI Dest; source at original ESP+0; expected prefix 8b04248b5810
+manual|ScriptOpt.Copy.RemapEnd.Registers|ScriptOpt.Copy.RemapEnd|Oct26 EDI Dest; source at original ESP+0; expected prefix 8b04248b5018
+
+manual|ScriptOpt.LinkLookupCall.ABI|ScriptOpt.LinkLookupCall|Oct26 EAX Scope EDX BSTR name result EAX; native Link changes only expr slots Value; no scope/name mutation within one LinkAll
+
+manual|ScriptOpt.ShipBinding.ABI|ScriptOpt.ShipBinding|Oct26 EAX Ship EDX Script result EAX; native IsClass and original class cell; player bindings58C NPC binding3CC TList Data4 Count8 binding Script4; first match
+
+manual|ScriptOpt.TVarEC.OAnd.ABI|ScriptOpt.TVarEC.OAnd|Oct26 EAX Self EDX Left ECX Right ret0; guarded Kind8 int12 dword16 receiver size56; operands already evaluated; reference/string/float fallback
+
+manual|ScriptOpt.TVarEC.OOr.ABI|ScriptOpt.TVarEC.OOr|Oct26 EAX Self EDX Left ECX Right ret0; guarded Kind8 int12 dword16 receiver size56; operands already evaluated; reference/string/float fallback
