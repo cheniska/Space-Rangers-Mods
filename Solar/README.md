@@ -1,8 +1,10 @@
 # Solar
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 Download the full ZIP below and extract it into your game folder. Enable the mods you want in the in-game Mods menu. Apply cumulative fixes for the same full release using the fixes link below.
 

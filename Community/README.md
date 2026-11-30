@@ -1,8 +1,10 @@
 # Community Mods
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 Community Mods collects older and standalone mods in one download. Extract the full ZIP below into your game folder, then enable the mods you want in the in-game Mods menu. If a cumulative fix is listed on this page, apply it after the matching full pack.
 

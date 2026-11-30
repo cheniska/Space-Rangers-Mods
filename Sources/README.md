@@ -1,8 +1,10 @@
 # Исходники модов
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 These files are for mod developers. The links below open the source folders for each collection. They follow the game’s mod directory structure and keep Russian and English configuration files in their respective folders.
 
@@ -28,4 +30,3 @@ For a playable download, use the [collection pages on the main README](../#engli
 - [PBEngine и MatrixGame](Redux/Mods/PlanetaryBattles/PBEngine/dll/)
 
 Для RSON пути сборки приведены к относительным. Компилятору и редактору может понадобиться указать путь до локальной папки мода.
-

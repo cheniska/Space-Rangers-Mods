@@ -1,8 +1,10 @@
 # Фиксы Solar
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 Install the matching full release first. Download the cumulative ZIP below and extract it into your game folder, replacing files when prompted. The ZIP includes earlier fixes for the same compatible release.
 

@@ -1,6 +1,6 @@
 # Universe Redux 1.7.0
 
-[English](#english)
+[English](README.en.md)
 
 ## Фиксы
 
@@ -12,6 +12,8 @@
 2. Запустите `Universe_Redux_1.7.0.exe` из этой папки.
 
 ## English
+
+[Read the full English page](README.en.md).
 
 1. Download the Windows installer and all eight `.bin` files below into the same folder (about 7.2 GiB total).
 2. Run the installer from that folder.
@@ -26,4 +28,3 @@
 - [Часть 6 / Part 6 — `Universe_Redux_1.7.0-6.bin`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0-6.bin)
 - [Часть 7 / Part 7 — `Universe_Redux_1.7.0-7.bin`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0-7.bin)
 - [Часть 8 / Part 8 — `Universe_Redux_1.7.0-8.bin`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0-8.bin)
-

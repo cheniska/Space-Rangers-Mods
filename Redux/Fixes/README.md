@@ -1,8 +1,10 @@
 # Фиксы Universe Redux
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 Install the matching full release first. Download the cumulative ZIP below and extract it into your game folder, replacing files when prompted. The ZIP includes earlier fixes for the same compatible release.
 
@@ -17,4 +19,3 @@ Install the matching full release first. Download the cumulative ZIP below and e
 **Только для Universe Redux 1.6.**
 
 [Скачать накопительный архив фиксов Redux 1.6 / Legacy fixes for Redux 1.6 only](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.6_Fixes_2026-11-27.7z)
-

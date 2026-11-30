@@ -1,8 +1,10 @@
 # Reflection 1.9.0
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 Download the installer below, run it, and select your game folder. Start a new game after installation. If upgrading an older installation, use the installer's option to remove outdated mods. The Reflection fixes page lists the cumulative fixes for each supported version.
 
@@ -23,4 +25,3 @@ To use the optional RefMusic mod below, extract its ZIP into your game folder an
 **[Скачать RefMusic.zip / Download RefMusic.zip](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/RefMusic.zip)**
 
 Распакуйте архив в папку игры и включите RefMusic в меню модов. RefMusic и RefBestMusic используйте по отдельности.
-

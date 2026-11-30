@@ -1,8 +1,10 @@
 # Фиксы Reflection
 
-[English](#english)
+[English](README.en.md)
 
 ## English
+
+[Read the full English page](README.en.md).
 
 Install the matching full release first. Download the cumulative ZIP below and extract it into your game folder, replacing files when prompted. The ZIP includes earlier fixes for the same compatible release.
 
@@ -21,4 +23,3 @@ Install the matching full release first. Download the cumulative ZIP below and e
 Скопируйте содержимое папки `Reflection Fixes` из архива в папку игры.
 
 For Reflection 1.8 only, copy the contents of the archive’s `Reflection Fixes` folder into your game folder.
-
