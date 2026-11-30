@@ -1,5 +1,13 @@
 # Исходники модов
 
+[English](#english)
+
+## English
+
+These files are for mod developers. The links below open the source folders for each collection. They follow the game’s mod directory structure and keep Russian and English configuration files in their respective folders.
+
+For a playable download, use the [collection pages on the main README](../#english).
+
 Материалы для разработчиков модов.
 
 Сохраняем игровую иерархию `<сборник>/Mods/<группа>/<мод>` и раздельные конфиги RU и EN.
