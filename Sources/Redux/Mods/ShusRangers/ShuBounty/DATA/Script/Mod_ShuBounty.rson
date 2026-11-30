@@ -1524,7 +1524,7 @@
           "Code": [
             "WasPir=PirateBounty;",
             "ShipMoney(Player(),ShipMoney(Player())+PirateBounty);",
-            "if(CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddHitmanReward',PirateBounty);",
+            "if(IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddHitmanReward',PirateBounty);",
             "PirateBounty=0;",
             "Sound('Sound.Buy');"
           ]
@@ -1540,7 +1540,7 @@
           "Code": [
             "WasWar=WarriorBounty;",
             "ShipMoney(Player(),ShipMoney(Player())+WarriorBounty);",
-            "if(CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddHitmanReward',WarriorBounty);",
+            "if(IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddHitmanReward',WarriorBounty);",
             "WarriorBounty=0;",
             "Sound('Sound.Buy');"
           ]
@@ -3567,7 +3567,7 @@
             "    head_bounty = 0;",
             "",
             "    ShipMoney(Player(), ShipMoney(Player()) + reward);",
-            "    if(pilot_status == 'Dead' && CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddHitmanReward',reward);",
+            "    if(pilot_status == 'Dead' && IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddHitmanReward',reward);",
             "    Sound('Sound.Sell'); //Избавляемся от капсулы",
             "}",
             "",

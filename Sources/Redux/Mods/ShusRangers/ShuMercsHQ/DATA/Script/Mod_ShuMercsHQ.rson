@@ -7997,7 +7997,7 @@
             "        PlayerHQMainArray['Main', 'ReputationDecreaseTimer'] = CurTurn() + 365;",
             "    }",
             "}",
-            "if(ReduxAchSergoTurnSavings > 0 && CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements'))",
+            "if(ReduxAchSergoTurnSavings > 0 && IsScriptActive('UniReduxAchievements'))",
             "    RunFunctionFromScript('UniReduxAchievements','AddSergoSavings',ReduxAchSergoTurnSavings,1);"
           ]
         },
@@ -27647,7 +27647,7 @@
             "        PlayerHQMainArray['Finance', 'StatsOutEquipments'] = PlayerHQMainArray['Finance', 'StatsOutEquipments'] + cost;",
             "    }",
             "    tint1 = 1;",
-            "if(Governor == 3 && CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddSergoSavings',cost,4);",
+            "if(Governor == 3 && IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddSergoSavings',cost,4);",
             "    Sound('Sound.Buy');",
             "",
             "    //Имя нанятого",
@@ -30120,7 +30120,7 @@
           "Code": [
             "//Игрок отказал Ципцилоту и на вторую просьбу",
             "ReduxAchTziptzilotRefused = 1;",
-            "if(CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','UnlockShuRefused');",
+            "if(IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','UnlockShuRefused');",
             "tstr1 = '</color>' + CT('Script.Mod_ShuMercs.QuestBeforePlayerOrgDialogs.TziptzilotAskAutographSecondRefused');",
             "//Конец связи",
             "tstr2 = '</color>' + CT('Talk.Exit');",
@@ -31144,7 +31144,7 @@
             "Sound('Sound.Scan');",
             "MessageBox(CT('Script.Mod_ShuMercs.QuestBeforePlayerOrgDialogs.HoloTabletPickedUpMsg'), 10);",
             "ReduxAchTziptzilotSigned = 1;",
-            "if(CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','UnlockShuSigned');",
+            "if(IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','UnlockShuSigned');",
             "ButtonClick('Talk', 'Close');",
             "InterfaceState('Talk', 'MainPanel', -1);"
           ]

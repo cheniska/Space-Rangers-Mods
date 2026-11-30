@@ -735,7 +735,7 @@
             "            ItemCost(item, Rnd(3,5)*100);",
             "            ItemSize(item, 1);",
             "            AddItemToShip(Player(),item);",
-            "            if(CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddBeerProfit',ItemCost(item));",
+            "            if(IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','AddBeerProfit',ItemCost(item));",
             "            fl =1 ;",
             "        }",
             "    }",

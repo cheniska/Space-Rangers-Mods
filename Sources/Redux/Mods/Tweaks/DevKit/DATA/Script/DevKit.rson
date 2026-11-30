@@ -6544,7 +6544,9 @@
           "#": 95,
           "Code.Type": "Turn",
           "Code": [
-            "if(CurrentMods('Universe\\UniReduxAchievements') && GCntRun('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','UnlockDevKitOpened');",
+            "if(CurrentMods('Universe\\UniReduxAchievements')) {",
+            "    if(IsScriptActive('UniReduxAchievements')) RunFunctionFromScript('UniReduxAchievements','UnlockDevKitOpened');",
+            "}",
             "if(!GroupCount(TestTranc)) InjectAnswer('Tranc', \"Создать транклюкатора для тестирований\", 49);",
             "InjectAnswer('DialogId', \"Id кораблей\", 50);",
             "InjectAnswer('aTypeSearch',\"Операции с разными объектами-NPC\" + ' ' + \"(раздел)\",83);",
