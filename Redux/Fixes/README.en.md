@@ -14,4 +14,6 @@ Install the [matching full release](../README.en.md) first. Extract the cumulati
 
 Use this archive with **Universe Redux 1.6 only**.
 
-[Download the cumulative Redux 1.6 fixes](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.6_Fixes_2026-11-27.7z)
+[Download the cumulative Redux 1.6 fixes](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.6_Fixes_2026-11-30.7z)
+
+The November 30, 2026 update fixes crashes in achievement integrations when the UniReduxAchievements script is missing or inactive.

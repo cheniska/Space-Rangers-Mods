@@ -14,4 +14,6 @@
 
 **Только для Universe Redux 1.6.**
 
-[Скачать накопительный архив фиксов Redux 1.6](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.6_Fixes_2026-11-27.7z)
+[Скачать накопительный архив фиксов Redux 1.6](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.6_Fixes_2026-11-30.7z)
+
+В обновлении от 30 ноября 2026 года исправлены вылеты интеграций достижений при отсутствующем или неактивном скрипте UniReduxAchievements.
