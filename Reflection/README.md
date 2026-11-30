@@ -4,16 +4,20 @@
 
 ## Фиксы
 
-**[Фиксы Reflection](Fixes/)**
+<!-- sr-fixes:start -->
+[Скачать накопительные фиксы для Reflection 1.9.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_Fixes_1.9.0_2026_11_27-2026_11_30_da7a8326be32.zip)
+<!-- sr-fixes:end -->
+
+[Инструкции и архивы для старых версий](Fixes/).
 
 ## Файлы установщика
 
-**[Скачать установщик](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_1.9.0.exe)**
+1. Скачайте [`Reflection_1.9.0.exe`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_1.9.0.exe), запустите его и выберите папку игры.
+2. При установке поверх старой версии используйте опцию очистки устаревших модов.
+3. Установите накопительные фиксы для вашей версии и начните новую партию.
 
-Запустите установщик, выберите папку игры и начните новую партию. При установке поверх старой версии используйте опцию очистки устаревших модов.
+В выпуск входят RefQuest, RefNews и RefBridgeUpgrade.
 
 ## Дополнительный мод RefMusic
 
-**[Скачать RefMusic.zip](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/RefMusic.zip)**
-
-Распакуйте архив в папку игры и включите RefMusic в меню модов. RefMusic и RefBestMusic используйте по отдельности.
+Скачайте [`RefMusic.zip`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/RefMusic.zip) и распакуйте архив в папку игры и включите RefMusic в меню модов. RefMusic и RefBestMusic используйте по отдельности.

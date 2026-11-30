@@ -2,7 +2,7 @@
 
 [Русский](README.md)
 
-Community Mods collects older and standalone mods in one download.
+Community Mods collects older and standalone mods that would otherwise have to be downloaded individually.
 
 ## Installation
 
@@ -15,8 +15,6 @@ Community Mods collects older and standalone mods in one download.
 No cumulative fixes have been released for this package yet.
 
 ## Mod catalogue (52)
-
-“Allowed” reproduces the corresponding label in the Russian catalogue.
 
 | Mod | Description |
 | --- | --- |

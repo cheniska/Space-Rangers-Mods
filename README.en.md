@@ -4,14 +4,14 @@
 
 ## Downloads for players
 
-The collection pages list the current packages and installation instructions. The same downloads serve English and Russian players.
+The collection pages list the current packages and installation instructions. The same downloads serve English and Russian players. The page addresses stay the same when a new version is released.
 
-| Collection | Install | Update |
+| Collection | Installation files | Fixes |
 | --- | --- | --- |
-| Universe Redux | [Windows installer and all eight parts](Redux/README.en.md) | [Cumulative fixes](Redux/Fixes/README.en.md) |
-| Reflection | [Windows installer and optional mods](Reflection/README.en.md) | [Cumulative fixes](Reflection/Fixes/README.en.md) |
-| Community Mods | [Full ZIP and mod catalogue](Community/README.en.md) | [Cumulative fixes](Community/README.en.md#fixes) |
-| Solar | [Full ZIP](Solar/README.en.md) | [Cumulative fixes](Solar/Fixes/README.en.md) |
+| Universe Redux | [Current installer](Redux/README.en.md) | [Cumulative fixes](Redux/Fixes/README.en.md) |
+| Reflection | [Current installer](Reflection/README.en.md) | [Cumulative fixes](Reflection/Fixes/README.en.md) |
+| Community Mods | [Current ZIP](Community/README.en.md) | [Cumulative fixes](Community/README.en.md#fixes) |
+| Solar | [Current ZIP](Solar/README.en.md) | [Cumulative fixes](Solar/Fixes/README.en.md) |
 
 ## For mod developers
 

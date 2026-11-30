@@ -2,11 +2,19 @@
 
 [Русский](README.md)
 
-## Installation
+## Fixes
+
+<!-- sr-fixes:start -->
+[Download cumulative fixes for Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux_Fixes_1.7.0_2026_11_27-2026_11_30_024fa6798d52.zip)
+<!-- sr-fixes:end -->
+
+[Instructions and archives for older versions](Fixes/README.en.md).
+
+## Installer files
 
 1. Download the installer and all eight `.bin` files into the same folder. The total download is about 7.2 GiB.
 2. Run `Universe_Redux_1.7.0.exe` from that folder.
-3. Apply the [cumulative fixes for your installed version](Fixes/README.en.md).
+3. Apply the cumulative fixes for your installed version.
 
 - [Windows installer · `Universe_Redux_1.7.0.exe`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0.exe)
 - [Part 1 · `Universe_Redux_1.7.0-1.bin`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0-1.bin)

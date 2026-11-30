@@ -2,11 +2,19 @@
 
 [Русский](README.md)
 
-## Installation
+## Fixes
+
+<!-- sr-fixes:start -->
+[Download cumulative fixes for Reflection 1.9.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_Fixes_1.9.0_2026_11_27-2026_11_30_da7a8326be32.zip)
+<!-- sr-fixes:end -->
+
+[Instructions and archives for older versions](Fixes/README.en.md).
+
+## Installer files
 
 1. Download [`Reflection_1.9.0.exe`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_1.9.0.exe), run it, and select your game folder.
 2. When upgrading an older installation, use the installer option to remove outdated mods.
-3. Apply the [cumulative fixes for your installed version](Fixes/README.en.md), then start a new game.
+3. Apply the cumulative fixes for your installed version, then start a new game.
 
 This release bundles RefQuest, RefNews, and RefBridgeUpgrade.
 

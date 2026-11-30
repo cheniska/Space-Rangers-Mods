@@ -4,12 +4,17 @@
 
 ## Фиксы
 
-**[Фиксы Redux](Fixes/)**
+<!-- sr-fixes:start -->
+[Скачать накопительные фиксы для Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux_Fixes_1.7.0_2026_11_27-2026_11_30_024fa6798d52.zip)
+<!-- sr-fixes:end -->
+
+[Инструкции и архивы для старых версий](Fixes/).
 
 ## Файлы установщика
 
 1. Скачайте `Universe_Redux_1.7.0.exe` и все восемь файлов `.bin` в одну папку. Общий объём около 7,2 ГиБ.
 2. Запустите `Universe_Redux_1.7.0.exe` из этой папки.
+3. Установите накопительные фиксы для вашей версии.
 
 - [Установщик `Universe_Redux_1.7.0.exe`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0.exe)
 - [Часть 1 — `Universe_Redux_1.7.0-1.bin`](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Universe_Redux_1.7.0-1.bin)
