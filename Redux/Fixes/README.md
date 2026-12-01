@@ -7,7 +7,7 @@
 Сначала установите [полный выпуск той же версии](../). Распакуйте накопительный ZIP в папку игры с заменой файлов. В архиве уже есть предыдущие совместимые фиксы.
 
 <!-- sr-fixes:start -->
-[Скачать накопительные фиксы для Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux_Fixes_1.7.0_1cef1aaca408.zip)
+[Скачать накопительные фиксы для Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux.1.7.x.fixes.zip)
 <!-- sr-fixes:end -->
 
 ## ФИКСЫ ДЛЯ СТАРОЙ ВЕРСИИ
