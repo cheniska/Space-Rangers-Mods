@@ -2,10 +2,8 @@
 
 [Русский](README.md)
 
-## Fixes for Solar 2026-11-27
+## Fixes for Solar 2026-12-02
 
-Install the [matching full release](../README.en.md) first. Extract the cumulative ZIP into your game folder, replacing files when prompted. This ZIP includes earlier compatible fixes.
+Install the [matching full release](../README.en.md) first. When fixes are available, extract the cumulative ZIP into your game folder, replacing files when prompted.
 
-<!-- sr-fixes:start -->
-[Download cumulative fixes for Solar 2026-11-27](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Fixes.zip)
-<!-- sr-fixes:end -->
+No cumulative fixes have been released for this package yet.
