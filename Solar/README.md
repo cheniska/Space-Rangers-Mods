@@ -5,13 +5,13 @@
 ## Фиксы
 
 <!-- sr-fixes:start -->
-[Скачать накопительные фиксы Solar 2026-12-02+fix.1](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Fixes.zip)
+[Скачать накопительные фиксы Solar 0.5.1](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Fixes_0.5.1_2026-12-02.zip)
 <!-- sr-fixes:end -->
 
 [Инструкция по установке фиксов](Fixes/).
 
 ## Установка
 
-1. Скачайте [полный ZIP Solar для 2026-12-02](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Release_2026-12-02.zip).
+1. Скачайте [полный ZIP Solar 0.5](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Release_0.5_2026-12-02.zip).
 2. Распакуйте его в папку игры и включите нужные моды в меню игры.
 3. Если для этой версии доступны накопительные фиксы, установите их.
