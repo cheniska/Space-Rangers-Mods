@@ -6,4 +6,6 @@
 
 Сначала установите [полный выпуск той же версии](../). Когда накопительный ZIP появится, распакуйте его в папку игры с заменой файлов.
 
-Отдельных выпусков фиксов пока нет.
+<!-- sr-fixes:start -->
+[Скачать накопительные фиксы Solar 2026-12-02+fix.1](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Fixes.zip)
+<!-- sr-fixes:end -->
