@@ -7,7 +7,7 @@
 Сначала установите [полный выпуск той же версии](../). Распакуйте накопительный ZIP в папку игры с заменой файлов. В архиве уже есть предыдущие совместимые фиксы.
 
 <!-- sr-fixes:start -->
-[Скачать накопительные фиксы для Reflection 1.9.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_Fixes_1.9.0_1c08bb1ce4b6.zip)
+[Скачать накопительные фиксы для Reflection 1.9.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_Fixes.zip)
 <!-- sr-fixes:end -->
 
 ## ФИКСЫ ДЛЯ СТАРОЙ ВЕРСИИ

@@ -12,7 +12,9 @@ Community Mods collects older and standalone mods that would otherwise have to b
 
 ## Fixes
 
-No cumulative fixes have been released for this package yet.
+<!-- sr-fixes:start -->
+[Download cumulative fixes for Community 2026-11-28_r2](https://github.com/cheniska/Space-Rangers-Mods/releases/download/community/Community_Fixes.zip)
+<!-- sr-fixes:end -->
 
 ## Mod catalogue (52)
 

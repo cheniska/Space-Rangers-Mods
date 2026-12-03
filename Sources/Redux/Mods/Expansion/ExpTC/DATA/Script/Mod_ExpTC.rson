@@ -416,7 +416,7 @@
           "Pos.y": -170,
           "Parent": -1,
           "#": 68,
-          "Msg": "Наши техники - те ещё умельцы, и смогут улучшить ваш корпус <clr>1917<clrEnd> способами. Не верите? Ну и ладно! Всё равно большинство из них будут понятны лишь настоящим эстетам, а их в наше время не так и много.\r\n\r\nДля вас как рейнджера мы можем без оглядки на ситуацию - так сказать, сходу, - предложить следующие услуги:\r\n----------------\r\n1. Установка спасательной капсулы <tstr2>\r\n<clr>Спасательная капсула<clrEnd> - особая система пуска небольшого корабля-шлюпки при гибели корабля-носителя. Эта система позволяет спастись пилоту - если внезапно оказался под жестоким обстрелом врага.\r\n----------------\r\n2. Напыление защитного слоя\r\n<clr>Защитный слой<clrEnd> - наша новейшая разработка. Уникальное тетраулоновое покрытие, наносимое на наиболее уязвимые участки корпуса. Мы можем нанести его с различными добавками, которые будут действовать против конкретного типа урона, либо перемешаем их и равномерно распределим.\r\n----------------\r\n3. Смена функционала корпуса\r\nЧасто оказывается так, что возможности и потребности оказываются несоразмерными, и приходится соглашаться на меньшее. Однако, наши техники могут помочь вам разместить <clr>новые слоты<clrEnd> для корпуса. Либо, конечно же, наоборот - <clr>заварить<clrEnd>, чтобы повысить его защитные характеристики.\r\n----------------\r\n\r\nИтак, каков ваш выбор, <Player>?",
+          "Msg": "Наши техники - те ещё умельцы, и смогут улучшить ваш корпус <clr>1917<clrEnd> способами. Не верите? Ну и ладно! Всё равно большинство из них будут понятны лишь настоящим эстетам, а их в наше время не так и много.\r\n\r\nДля вас как рейнджера мы можем без оглядки на ситуацию - так сказать, сходу, - предложить следующие услуги:\r\n----------------\r\n1. Установка спасательной капсулы <tstr2>\r\n<clr>Спасательная капсула<clrEnd> - особая система пуска небольшого корабля-шлюпки при гибели корабля-носителя. Эта система позволяет спастись пилоту - если внезапно оказался под жестоким обстрелом врага.\r\n----------------\r\n2. Напыление защитного слоя <tstr3>\r\n<clr>Защитный слой<clrEnd> - наша новейшая разработка. Уникальное тетраулоновое покрытие, наносимое на наиболее уязвимые участки корпуса. Мы можем нанести его с различными добавками, которые будут действовать против конкретного типа урона, либо перемешаем их и равномерно распределим.\r\n----------------\r\n3. Смена функционала корпуса\r\nЧасто оказывается так, что возможности и потребности оказываются несоразмерными, и приходится соглашаться на меньшее. Однако, наши техники могут помочь вам разместить <clr>новые слоты<clrEnd> для корпуса. Либо, конечно же, наоборот - <clr>заварить<clrEnd>, чтобы повысить его защитные характеристики.\r\n----------------\r\n\r\nИтак, каков ваш выбор, <Player>?",
           "DMsg.Num": "10"
         },
         {
@@ -668,6 +668,16 @@
           "#": 237,
           "Msg": "Итак, для вас у нас доступно несколько услуг:\r\n\r\n\r\n1. Улучшение зондов\r\n<tstr1>",
           "DMsg.Num": "35"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 80,
+          "Parent": -1,
+          "#": 251,
+          "Msg": "<tstr1>",
+          "DMsg.Num": "36"
         }
       ],
       "Dialogs": [
@@ -822,6 +832,14 @@
           "Pos.y": 180,
           "Parent": -1,
           "#": 236
+        },
+        {
+          "Type": "TDialog",
+          "Name": "Technicians",
+          "Pos.x": 720,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 250
         }
       ],
       "Groups": [
@@ -1931,9 +1949,8 @@
             "            if(~findsubstr(EquipmentImageName(temp_dword), 'NuggetAsteroid')) temp_int = temp_int + ItemCost(temp_dword) * 2;",
             "        }",
             "        //Добавление диалогов в главное меню станции",
-            "        AddDialogInject('UpgradeCat',Format(CT('FormRuins.TC.Greeting'),'station',ShipName(GetShipRuins(Player()))),\"Улучшение оборудования и корпуса\",50,1);",
+            "        AddDialogInject('Technicians', Format(CT('FormRuins.TC.Greeting'),'station',ShipName(cur_ruin)), CT('Script.Mod_ExpTC.Technicians.Ask'), 50, 1);",
             "        if(temp_int) AddDialogInject('TB_smrd', \"А если вы любите сбивать астероиды или исследовать планеты, то у нас хорошие новости - наша сеть скупает по отличным ценам редкие минералы.\", \"Сдать редкие минералы\", 35);",
-            "        AddDialogInject('UpgradeCat2','',\"Улучшение вспомогательного оборудования\",45);",
             "",
             "        if(!TrancStage) {",
             "            //Проверяем, нет ли у игрока транков",
@@ -2246,10 +2263,10 @@
             "}",
             "else temp_int_4 = 1;",
             "",
-            "if(ItemExtraSpecialsCountByType(ShipItems(Player(), 0), FindBonusByNameInCfg('ExpTC_SecondLife'))) {",
-            "    tstr2 = \"<color=255,20,20>(уже установлена)</color>\";",
-            "}",
-            "else tstr2 = '';"
+            "tstr2 = CT('Script.Mod_ExpTC.Technicians.CanInstall');",
+            "if(!temp_int_4 || ItemExtraSpecialsCountByType(curItem, FindBonusByNameInCfg('ExpTC_SecondLife'))) tstr2 = CT('Script.Mod_ExpTC.Technicians.Installed');",
+            "tstr3 = CT('Script.Mod_ExpTC.Technicians.CanInstall');",
+            "if(ItemExtraSpecialsCountByType(curItem, FindBonusByNameInCfg('ExpTC_HullSpraying'))) tstr3 = CT('Script.Mod_ExpTC.Technicians.Installed');"
           ]
         },
         {
@@ -2871,6 +2888,37 @@
           "Code.Type": "Turn",
           "Code": [
             "if(CurrentMods('Evolution\\EvoTranc')) tstr1 = '</color>2. ' + \"Улучшение транклюкаторов\";"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 253,
+          "Code.Type": "Turn",
+          "Code": [
+            "tstr1 = '</color>' + CT('Script.Mod_ExpTC.Technicians.Description');"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 720,
+          "Pos.y": 120,
+          "Parent": -1,
+          "#": 252,
+          "Code.Type": "Turn",
+          "Code": [
+            "InjectAnswer('UpgradeCat', CT('Script.Mod_ExpTC.Technicians.Upgrade'), 0);",
+            "InjectAnswer('UpgradeCat2', CT('Script.Mod_ExpTC.Technicians.Auxiliary'), 0);",
+            "if(IsScriptActive('Mod_RefNodesCreating') && BlockExist('Script.Mod_RefNodesCreating.TechniciansAction')) InjectAnswer('Mod_RefNodesCreating:DialogTCNodes', CT('Script.Mod_RefNodesCreating.TechniciansAction'), 0);",
+            "if(IsScriptActive('Mod_ExpAcryn') && BlockExist('Script.Mod_ExpAcryn.TechniciansAction')) {",
+            "    if(RunFunctionFromScript('Mod_ExpAcryn', 'CanUpgradeTrion')) InjectAnswer('Mod_ExpAcryn:UpgradeEquip', CT('Script.Mod_ExpAcryn.TechniciansAction'), 0);",
+            "}",
+            "if(IsScriptActive('Mod_EvoRepairBox')) InjectAnswer('Mod_EvoRepairBox:RepairBox', CT('Script.Mod_EvoRepairBox.PlayerAsk'), 0);",
+            "InjectAnswer('Restart', CT('Script.Mod_ExpTC.Technicians.Back'), 1);"
           ]
         }
       ],
@@ -5377,6 +5425,27 @@
       "Type": "TGraphLink",
       "Begin": 206,
       "End": 152,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 250,
+      "End": 253,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 253,
+      "End": 251,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 251,
+      "End": 252,
       "Nom": 0,
       "Arrow": true
     }

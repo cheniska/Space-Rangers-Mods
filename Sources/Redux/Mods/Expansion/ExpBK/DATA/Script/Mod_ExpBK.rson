@@ -5622,12 +5622,12 @@
           "#": 518,
           "Code.Type": "Turn",
           "Code": [
-            "tstr1 = '</color>' + Format(CT('FormRuins.BK.Policy.BKAfterOk'),'<Player'+'>',Name(Player()));",
             "tstr2 = '</color>' + \"Вернуться к выбору услуг\";",
             "",
             "ShipMoney(Player(),ShipMoney(Player())-temp_int_1);",
             "Sound('Sound.Buy');",
-            "PlayerMedPolicy(365*5);"
+            "PlayerMedPolicy(365*5);",
+            "tstr1 = '</color>' + Format(CT('FormRuins.BK.Policy.BKAfterOk'),'<Player'+'>',Name(Player()),'<Year'+'>',PlayerMedPolicy() / 365);"
           ]
         },
         {
@@ -5639,12 +5639,12 @@
           "#": 533,
           "Code.Type": "Turn",
           "Code": [
-            "tstr1 = '</color>' + Format(CT('FormRuins.BK.Policy.BKAfterOk'),'<Player'+'>',Name(Player()));",
             "tstr2 = '</color>' + \"Вернуться к выбору услуг\";",
             "",
             "ShipMoney(Player(),ShipMoney(Player())-temp_int_2);",
             "Sound('Sound.Buy');",
-            "PlayerMedPolicy(365*7);"
+            "PlayerMedPolicy(365*7);",
+            "tstr1 = '</color>' + Format(CT('FormRuins.BK.Policy.BKAfterOk'),'<Player'+'>',Name(Player()),'<Year'+'>',PlayerMedPolicy() / 365);"
           ]
         },
         {
@@ -5656,12 +5656,12 @@
           "#": 534,
           "Code.Type": "Turn",
           "Code": [
-            "tstr1 = '</color>' + Format(CT('FormRuins.BK.Policy.BKAfterOk'),'<Player'+'>',Name(Player()));",
             "tstr2 = '</color>' + \"Вернуться к выбору услуг\";",
             "",
             "ShipMoney(Player(),ShipMoney(Player())-temp_int_3);",
             "Sound('Sound.Buy');",
-            "PlayerMedPolicy(365*10);"
+            "PlayerMedPolicy(365*10);",
+            "tstr1 = '</color>' + Format(CT('FormRuins.BK.Policy.BKAfterOk'),'<Player'+'>',Name(Player()),'<Year'+'>',PlayerMedPolicy() / 365);"
           ]
         },
         {

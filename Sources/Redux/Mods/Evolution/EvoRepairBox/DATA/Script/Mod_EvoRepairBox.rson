@@ -111,6 +111,7 @@
           "#": 6,
           "Code.Type": "DialogBegin",
           "Code": [
+            "if(IsScriptActive('Mod_ExpTC') && BlockExist('Script.Mod_ExpTC.Technicians')) exit;",
             "if(GetShipRuins(Player())) {",
             "    if(ShipType(GetShipRuins(Player()))=='TC') {",
             "        AddDialogInject('RepairBox',CT('Script.Mod_EvoRepairBox.TCBefore'),CT('Script.Mod_EvoRepairBox.PlayerAsk'),1);",

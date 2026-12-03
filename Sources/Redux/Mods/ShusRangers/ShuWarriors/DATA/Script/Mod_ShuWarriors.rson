@@ -416,6 +416,16 @@
           "#": 275,
           "Msg": "<tstr2>",
           "AMsg.Num": "39"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 1380,
+          "Pos.y": 600,
+          "Parent": -1,
+          "#": 307,
+          "Msg": "Вернуться к основному разговору",
+          "AMsg.Num": "156"
         }
       ],
       "DialogMessages": [
@@ -658,6 +668,16 @@
           "#": 274,
           "Msg": "<tstr1>",
           "DMsg.Num": "23"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 1380,
+          "Pos.y": 540,
+          "Parent": -1,
+          "#": 305,
+          "Msg": "Что вас интересует, рейнджер?",
+          "DMsg.Num": "155"
         }
       ],
       "Dialogs": [
@@ -748,6 +768,14 @@
           "Pos.y": 120,
           "Parent": -1,
           "#": 267
+        },
+        {
+          "Type": "TDialog",
+          "Name": "WBQuartermaster",
+          "Pos.x": 1380,
+          "Pos.y": 510,
+          "Parent": -1,
+          "#": 304
         }
       ],
       "Groups": [
@@ -2763,13 +2791,42 @@
             "        if(MassOffTargetIds[k] == star_id) found = 1;",
             "    }",
             "    if(!found) exit;",
-            "    if(kills < MassOffParam('RewardMinKills', 3)) exit;",
-            "    int money = GalaxyMoney(min(max(MassOffParam('RewardMoneyGrade', 3), 0), 4));",
+            "    int minKills = MassOffParam('RewardMinKills', 3);",
+            "    if(kills < minKills) exit;",
+            "    int money = GalaxyMoney(min(max(MassOffParam('RewardMoneyGrade', 4), 0), 4));",
+            "    money = money + round(0.05 * money * min(kills - minKills, 20));",
             "    ShipMoney(Player(), ShipMoney(Player()) + money);",
             "    str text = MassOffText('PlayerReward');",
             "    if(text == '') exit;",
             "    Sound('Sound.NewMsg');",
             "    NewsAdd(Format(text, '<Star'+'>', Name(GalaxyStar(star_id - 1)), '<Money'+'>', '' + money, '255,240,100'));",
+            "}",
+            "",
+            "function WBQuartermasterOffers(int showOffers)",
+            "{",
+            "    result = 0;",
+            "    str routes = 'Mod_EvoAmmoBox:AmmoBox,Mod_EvoMMUnique:DialogWBSuperModule,Mod_ShuNukes:NukeDialog,Mod_RefArts:BuyMines';",
+            "    int available = 0;",
+            "    for(int index = 0; index < 4; index = index + 1)",
+            "    {",
+            "        str destination = GetParFromString(routes, ',', index, 0);",
+            "        str ownerScript = GetParFromString(destination, ':', 0, 0);",
+            "        if(!BlockExist('Script.' + ownerScript + '.QuartermasterProvider') || !IsScriptActive(ownerScript)) continue;",
+            "        str caption = RunFunctionFromScript(ownerScript, 'WBQuartermasterService');",
+            "        if(caption == '') continue;",
+            "        available = available + 1;",
+            "        if(showOffers) InjectAnswer(destination, caption, 0);",
+            "    }",
+            "    result = available;",
+            "}",
+            "",
+            "function g_WBHasQuartermaster()",
+            "{",
+            "    result = 0;",
+            "    if(DuringConstruction) exit;",
+            "    dword station = GetShipRuins(Player());",
+            "    if(!station) exit;",
+            "    if(ShipType(station) == 'WB') result = WBQuartermasterOffers(0) >= 2;",
             "}"
           ]
         },
@@ -3163,7 +3220,7 @@
             "                        if(gift_type == 1) {",
             "                            Sound('Sound.NewMsg');",
             "                            ShipMoney(Player(),ShipMoney(Player())+gift_count);",
-            "                            NewsAdd(\"Эге, рейнджер! Ты неплохо себя показал в этом бою. И вправду - рейнджеры чего-то да стоят! Наше командование уже перечислило тебе\"+' '+gift_count+' cr. '+\"Будем рады увидеть тебя бок о бок с нами в дальнейших сражениях\"+Format('<br>')+Format('<br>')+\"Войска Межзвёздной Коалиции\");",
+            "                            NewsAdd(\"Эге, рейнджер! Ты неплохо себя показал в этом бою. И вправду - рейнджеры чего-то да стоят! Наше командование уже перечислило тебе\"+' <color=255,240,100>'+gift_count+' cr.</color> '+\"Будем рады увидеть тебя бок о бок с нами в дальнейших сражениях\"+Format('<br>')+Format('<br>')+\"Войска Межзвёздной Коалиции\");",
             "                        }",
             "                        else if(gift_type == 2) {",
             "                            Sound('Sound.NewMsg');",
@@ -3417,6 +3474,8 @@
             "    }",
             "    else if(ShipType(cur_ruin) == 'WB')",
             "    {",
+            "        if(g_WBHasQuartermaster()) AddDialogInject('WBQuartermaster', '', CT('Script.Mod_ShuWarriors.Quartermaster.Ask'), 10);",
+            "",
             "        AddDialogBlock(CT('FormRuins.WB.WarOperation.PlayerSend'), 2); //Блокируем ванильный диалог о заказе военной операции",
             "",
             "        //Подменяем информационный диалог",
@@ -6807,6 +6866,18 @@
             "}",
             "//Военный погиб/исчез - сбрасываем сборку, чтобы не висел запрет на выход из правительства",
             "else ConstrCancel();"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 1380,
+          "Pos.y": 570,
+          "Parent": -1,
+          "#": 306,
+          "Code.Type": "Turn",
+          "Code": [
+            "WBQuartermasterOffers(1);"
           ]
         }
       ],
@@ -10200,6 +10271,27 @@
       "Type": "TGraphLink",
       "Begin": 289,
       "End": 164,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 304,
+      "End": 305,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 305,
+      "End": 306,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 306,
+      "End": 307,
       "Nom": 0,
       "Arrow": true
     }

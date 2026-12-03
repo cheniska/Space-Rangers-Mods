@@ -1204,6 +1204,20 @@
             "    FreeItem(cur_item);",
             "}",
             "",
+            "function EvoSBUpgradeMaterialCost(int multiplier, int minimum, int checkOption)",
+            "{",
+            "    if(checkOption && nod_cost != 1)",
+            "    {",
+            "        result = (cost * multiplier) / 1000;",
+            "        exit;",
+            "    }",
+            "    tflt = cost * multiplier;",
+            "    tflt = tflt / 1000;",
+            "    int amount = max(round(tflt * (20 - scienceRank) / 20), minimum);",
+            "    if(nod_cost == 1) amount = (amount + 1) >> 1; // Нечётную цену округляем вверх до целого нода.",
+            "    result = amount;",
+            "}",
+            "",
             "function CanBuyResearchProgram(int series)",
             "{",
             "    result = !DomiksDefeated(series) && GalaxyDominatorResearchPercent(series) >= 100 && !HaveProgramm(series + 1);",
@@ -1356,10 +1370,7 @@
             "if(nod_cost > 0)",
             "{",
             "    nod_sum = nod_cost;",
-            "    tflt = cost * 12;",
-            "    tflt = tflt / 1000;",
-            "    nod_cost = round(tflt * (20 - scienceRank) / 20);",
-            "    nod_cost = max(nod_cost, 3);",
+            "    nod_cost = EvoSBUpgradeMaterialCost(12, 3, 0);",
             "}",
             "",
             "cost = (cost * 12) / 10 * (10 - scienceRank) / 10;"
@@ -1378,10 +1389,7 @@
             "if(nod_cost > 0)",
             "{",
             "    nod_sum = nod_cost;",
-            "    tflt = cost * 6;",
-            "    tflt = tflt / 1000;",
-            "    nod_cost = round(tflt * (20 - scienceRank) / 20);",
-            "    nod_cost = max(nod_cost, 2);",
+            "    nod_cost = EvoSBUpgradeMaterialCost(6, 2, 0);",
             "}",
             "cost = (cost * 6) / 10 * (10 - scienceRank) / 10;"
           ]
@@ -1399,10 +1407,7 @@
             "if(nod_cost > 0)",
             "{",
             "    nod_sum = nod_cost;",
-            "    tflt = cost * 3;",
-            "    tflt = tflt / 1000;",
-            "    nod_cost = round(tflt * (20 - scienceRank) / 20);",
-            "    nod_cost = max(nod_cost, 1);",
+            "    nod_cost = EvoSBUpgradeMaterialCost(3, 1, 0);",
             "}",
             "cost = (cost * 3) / 10 * (10 - scienceRank) / 10;"
           ]
@@ -3692,7 +3697,7 @@
           "#": 22,
           "Code.Type": "Turn",
           "Code": [
-            "ShipMoney(Player())>=(cost*12)/10 && nod_sum>=(cost*12)/1000"
+            "ShipMoney(Player())>=(cost*12)/10 && nod_sum>=EvoSBUpgradeMaterialCost(12, 3, 1)"
           ]
         },
         {
@@ -3704,7 +3709,7 @@
           "#": 23,
           "Code.Type": "Turn",
           "Code": [
-            "ShipMoney(Player())>=(cost*6)/10 && nod_sum>=(cost*6)/1000"
+            "ShipMoney(Player())>=(cost*6)/10 && nod_sum>=EvoSBUpgradeMaterialCost(6, 2, 1)"
           ]
         },
         {
@@ -3716,7 +3721,7 @@
           "#": 24,
           "Code.Type": "Turn",
           "Code": [
-            "ShipMoney(Player())>=(cost*3)/10 && nod_sum>=(cost*3)/1000"
+            "ShipMoney(Player())>=(cost*3)/10 && nod_sum>=EvoSBUpgradeMaterialCost(3, 1, 1)"
           ]
         },
         {
@@ -3992,7 +3997,7 @@
           "#": 165,
           "Code.Type": "Turn",
           "Code": [
-            "ShipMoney(Player())<(cost*12)/10 || nod_sum<(cost*12)/1000"
+            "ShipMoney(Player())<(cost*12)/10 || nod_sum<EvoSBUpgradeMaterialCost(12, 3, 1)"
           ]
         },
         {
@@ -4004,7 +4009,7 @@
           "#": 166,
           "Code.Type": "Turn",
           "Code": [
-            "ShipMoney(Player())<(cost*6)/10 || nod_sum<(cost*6)/1000"
+            "ShipMoney(Player())<(cost*6)/10 || nod_sum<EvoSBUpgradeMaterialCost(6, 2, 1)"
           ]
         },
         {
@@ -4016,7 +4021,7 @@
           "#": 167,
           "Code.Type": "Turn",
           "Code": [
-            "ShipMoney(Player())<(cost*3)/10 || nod_sum<(cost*3)/1000"
+            "ShipMoney(Player())<(cost*3)/10 || nod_sum<EvoSBUpgradeMaterialCost(3, 1, 1)"
           ]
         },
         {
