@@ -26,6 +26,7 @@ FullDescription=Маршруты. Позволяет добавлять на карте несколько точек пути чере
 FullDescription=Новая игра. Добавляет отдельные настройки для доминаторов Келлера, Блазера и Террона: их оснащение, агрессивность, скорость размножения и выбор оружия. Значения сохраняются в партии.
 FullDescription=Бои с Келлером. Позволяет настроить скорость роста получаемого урона по мере уничтожения противников в аркадном бою с Келлером.
 FullDescription=Галактика. Показывает ход стартовой симуляции и добавляет кнопку отмены генерации новой галактики; отмена генерации пока экспериментальная.
+FullDescription=Доминаторы. В галактиках с числом звёзд больше 73 выбор подтипов учитывает долю захваченных систем. Это сохраняет возможность появления берторов в больших галактиках, в том числе в текущих партиях.
 FullDescription=Исправления. Устраняет отдельные сбои с отсутствующим снаряжением, пустыми системами, отображением галактической карты и портретов, запуском игры при неактивном окне и чтением текстур.
 FullDescription=Подключайте мод до начала новой партии и не отключайте его для сохранений, созданных с ним: такие сохранения могут зависеть от добавленных им настроек и возможностей.
 
@@ -35,6 +36,7 @@ FullDescriptionEng=Routes. Shift-click on the map to queue several waypoints. Th
 FullDescriptionEng=New game. Adds separate settings for the Keller, Blazer and Terron Dominator series: equipment, aggression, reproduction rate and weapon restrictions. Choices are saved with the game.
 FullDescriptionEng=Keller battles. Lets you adjust how quickly incoming damage grows as enemies are destroyed in the Keller arcade battle.
 FullDescriptionEng=Galaxy. Shows the progress of the initial simulation and adds a button to cancel new-galaxy generation; cancellation is still experimental.
+FullDescriptionEng=Dominators. In galaxies with more than 73 stars, subtype selection uses the share of systems they control. Bertors can still spawn in larger galaxies, including existing games.
 FullDescriptionEng=Fixes. Addresses some errors involving missing equipment, empty systems, galaxy-map and portrait display, startup while the game window is inactive, and texture reading.
 FullDescriptionEng=Enable the mod before starting a new game and keep it enabled for saves created with it: those saves may rely on its settings and features.
 
