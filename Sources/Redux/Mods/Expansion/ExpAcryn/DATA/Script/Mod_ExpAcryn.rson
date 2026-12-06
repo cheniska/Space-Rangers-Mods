@@ -5047,7 +5047,8 @@
           "Code.Type": "DialogBegin",
           "Code": [
             "dword station = GetShipRuins(Player());",
-            "if(!station || ShipType(station) != 'TC') exit;",
+            "if(!station) exit;",
+            "if(ShipType(station) != 'TC') exit;",
             "if(IsScriptActive('Mod_ExpTC') && BlockExist('Script.Mod_ExpTC.Technicians')) exit;",
             "if(g_CanUpgradeTrion()) AddDialogInject('UpgradeEquip', CT('Script.Mod_ExpAcryn.TechniciansIntro'), CT('Script.Mod_ExpAcryn.TechniciansAction'), 10);"
           ]

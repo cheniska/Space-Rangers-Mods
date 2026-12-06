@@ -29,7 +29,7 @@
         },
         {
           "Type": "TDialogAnswer",
-          "Name": "exit",
+          "Name": "restart",
           "Pos.x": 150,
           "Pos.y": -130,
           "Parent": -1,
@@ -39,7 +39,7 @@
         },
         {
           "Type": "TDialogAnswer",
-          "Name": "exit",
+          "Name": "restart",
           "Pos.x": 40,
           "Pos.y": 30,
           "Parent": -1,

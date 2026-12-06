@@ -1,0 +1,532 @@
+{
+  "LangDatIn": "CFG\\Rus\\Lang.txt",
+  "LangDatOut": "CFG\\Rus\\Lang.dat",
+  "MainDatIn": "CFG\\Main.txt",
+  "MainDatOut": "CFG\\Main.dat",
+  "CacheDatIn": "CFG\\CacheData.txt",
+  "CacheDatOut": "CFG\\CacheData.dat",
+  "ExportLangTxt": true,
+  "ExportLangDat": true,
+  "FileID": 573785173,
+  "FileVersion": 8,
+  "ViewPos.x": 0,
+  "ViewPos.y": 0,
+  "ScriptName": "ShuMiniBoss_Elis",
+  "ScriptFileOut": "DATA\\Script\\ShuMiniBoss_Elis.scr",
+  "ScriptTextOut": "DATA\\Script\\ShuMiniBoss_Elis.txt",
+  "Visual.Objects": [
+    {
+      "Stars": [
+        {
+          "Type": "TStar",
+          "Name": "SetupStar",
+          "Pos.x": 0,
+          "Pos.y": 100,
+          "Parent": -1,
+          "#": 0,
+          "Constellation": 0,
+          "Priority": 0,
+          "NoKling": false,
+          "NoComeKling": false
+        }
+      ],
+      "Planets": [
+        {
+          "Type": "TPlanet",
+          "Name": "SetupPlanet",
+          "Pos.x": 0,
+          "Pos.y": 180,
+          "Parent": -1,
+          "#": 1,
+          "Race": 62,
+          "Owner": 0,
+          "Economy": 14,
+          "Goverment": 62,
+          "RangeMin": 0,
+          "RangeMax": 100,
+          "Dialog": -1
+        }
+      ],
+      "Ships": [
+        {
+          "Type": "TStarShip",
+          "Name": "",
+          "Pos.x": -160,
+          "Pos.y": 100,
+          "Parent": -1,
+          "#": 2,
+          "Count": 1,
+          "Owner": 62,
+          "Ship.Type": 126,
+          "Player": true,
+          "SpeedMin": 0,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        }
+      ],
+      "Groups": [
+        {
+          "Type": "TGroup",
+          "Name": "ElisPatrol",
+          "Pos.x": 0,
+          "Pos.y": 260,
+          "Parent": -1,
+          "#": 3,
+          "Owner": 62,
+          "Group.Type": 126,
+          "CntShipMin": 0,
+          "CntShipMax": 0,
+          "SpeedMin": 100,
+          "SpeedMax": 10000,
+          "Weapon": 0,
+          "CargoHook": 0,
+          "EmptySpace": 0,
+          "AddPlayer": false,
+          "StatusTraderMin": 0,
+          "StatusTraderMax": 100,
+          "StatusWarriorMin": 0,
+          "StatusWarriorMax": 100,
+          "StatusPirateMin": 0,
+          "StatusPirateMax": 100,
+          "DistSearch": 10000,
+          "Dialog": -1,
+          "StrengthMin": "0",
+          "StrengthMax": "0",
+          "Ruins": ""
+        }
+      ],
+      "States": [
+        {
+          "Type": "TState",
+          "Name": "ScriptedPatrol",
+          "Pos.x": 0,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 4,
+          "Move": 5,
+          "MoveObj": -1,
+          "Attack.Count": 0,
+          "TakeItem": -1,
+          "TakeAllItem": false,
+          "OnTalk": "",
+          "OnActCode": "",
+          "EType": 1,
+          "EUnique": "",
+          "EMsg": ""
+        }
+      ],
+      "Variables": [
+        {
+          "Type": "TVar",
+          "Name": "ElisShipId",
+          "Pos.x": 540,
+          "Pos.y": 40,
+          "Parent": -1,
+          "#": 5,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ElisBaseId",
+          "Pos.x": 540,
+          "Pos.y": 115,
+          "Parent": -1,
+          "#": 6,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ElisNextSearch",
+          "Pos.x": 540,
+          "Pos.y": 190,
+          "Parent": -1,
+          "#": 7,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ElisWaypoint",
+          "Pos.x": 540,
+          "Pos.y": 265,
+          "Parent": -1,
+          "#": 8,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        },
+        {
+          "Type": "TVar",
+          "Name": "ElisDiscussed",
+          "Pos.x": 540,
+          "Pos.y": 340,
+          "Parent": -1,
+          "#": 9,
+          "Var.Type": "Int",
+          "Init": "",
+          "Global": false
+        }
+      ],
+      "Operations": [
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 0,
+          "Parent": -1,
+          "#": 10,
+          "Code.Type": "Global",
+          "Code": [
+            "if(!GCntRun(GScriptName)) GRun();"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 80,
+          "Parent": -1,
+          "#": 11,
+          "Code.Type": "Init",
+          "Code": [
+            "function ElisObject(int objectId)",
+            "{",
+            "    dword nullObject = 0;",
+            "    dword missingObject = 4294967295;",
+            "    result = nullObject;",
+            "    if(objectId <= 0) exit;",
+            "    dword obj = IdToShip(objectId);",
+            "    if(obj == missingObject) exit;",
+            "    result = obj;",
+            "}",
+            "",
+            "function SpawnElis()",
+            "{",
+            "    dword bestBase, bestPlanet, bestStar;",
+            "    int bestDistance = -1;",
+            "    for(int si = 0; si < GalaxyStars(); si = si + 1)",
+            "    {",
+            "        dword star = GalaxyStar(si);",
+            "        if(StarOwner(star) != 0) continue;",
+            "        if(StarEnemyThreatLevel(star, 1) != 0) continue;",
+            "        if(StarRuins(star) == 0) continue;",
+            "",
+            "        int distance = DistToNearestEnemySystem(star);",
+            "        if(distance <= bestDistance) continue;",
+            "",
+            "        dword station = 0;",
+            "        for(int ri = 0; ri < StarRuins(star); ri = ri + 1)",
+            "        {",
+            "            dword ruin = StarRuins(star, ri);",
+            "            if(ShipTypeN(ruin) != t_SB) continue;",
+            "            if(ShipOwner(ruin) >= Kling) continue;",
+            "            station = ruin;",
+            "            break;",
+            "        }",
+            "        if(!station) continue;",
+            "",
+            "        for(int pi = 0; pi < StarPlanets(star); pi = pi + 1)",
+            "        {",
+            "            dword planet = StarPlanets(star, pi);",
+            "            if(PlanetOwner(planet) >= Kling) continue;",
+            "            bestBase = station;",
+            "            bestPlanet = planet;",
+            "            bestStar = star;",
+            "            bestDistance = distance;",
+            "            break;",
+            "        }",
+            "    }",
+            "    if(!bestBase) exit;",
+            "",
+            "    dword ship = BuyTransport(bestPlanet, 0, 0);",
+            "    if(!ship) exit;",
+            "    ShipJoin(ElisPatrol, ship);",
+            "    ShipOwner(ship, People);",
+            "    ShipType(ship, 'ShuElis');",
+            "    ShipCustomFaction(ship, 'SubFactionFixedStanding');",
+            "    ShipStanding(ship, 1);",
+            "    NoTalkToShip(ship, 1);",
+            "    NoTargetToShip(ship, 2);",
+            "    ShipSpecialBonuses(ship, bonAttacks, -1);",
+            "    int weaponSlots = GetEquipmentStats(ShipEqInSlot(ship, t_Hull), 1);",
+            "    ShipSpecialBonuses(ship, bonSlotWeapon, max(0, 4 - weaponSlots));",
+            "",
+            "    for(int slot = 1; slot <= 5; slot = slot + 1)",
+            "    {",
+            "        dword weapon = ShipEqInSlot(ship, t_Weapon1, slot);",
+            "        if(weapon) FreeItem(GetItemFromShip(ship, weapon));",
+            "    }",
+            "    for(int newSlot = 1; newSlot <= 4; newSlot = newSlot + 1)",
+            "    {",
+            "        int weaponType = t_Weapon1;",
+            "        int weaponSize = 20;",
+            "        if(newSlot == 4)",
+            "        {",
+            "            weaponType = t_Weapon4;",
+            "            weaponSize = 30;",
+            "        }",
+            "        dword newWeapon = CreateEquipment(weaponType, weaponSize, 4, Kling);",
+            "        ItemSubrace(newWeapon, 1);",
+            "        AddItemToShip(ship, newWeapon);",
+            "        ItemIsInUse(newWeapon, ship, 1, newSlot);",
+            "    }",
+            "",
+            "    TransferShip(ship, bestStar);",
+            "    ShipSetCoords(ship, CoordX(bestBase) + 360, CoordY(bestBase));",
+            "    Chameleon(ship, 'Ship.Keller.K1');",
+            "    OrderLock(ship, 1);",
+            "",
+            "    ElisBaseId = Id(bestBase);",
+            "    ElisShipId = Id(ship);",
+            "}",
+            "",
+            "function PatrolElis(dword ship, dword base)",
+            "{",
+            "    if(!ShipInNormalSpace(base) || !ShipInNormalSpace(ship)) exit;",
+            "    if(ShipStar(base) != ShipStar(ship)) exit;",
+            "    ShipSetBad(ship, 0);",
+            "    if(ShipOrder(ship) == 1) exit;",
+            "",
+            "    float x = CoordX(base);",
+            "    float y = CoordY(base);",
+            "    if(ElisWaypoint == 0) y = y + 360;",
+            "    if(ElisWaypoint == 1) x = x - 360;",
+            "    if(ElisWaypoint == 2) y = y - 360;",
+            "    if(ElisWaypoint == 3) x = x + 360;",
+            "    OrderMove(ship, x, y);",
+            "    ElisWaypoint = ElisWaypoint + 1;",
+            "    if(ElisWaypoint == 4) ElisWaypoint = 0;",
+            "}"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 160,
+          "Parent": -1,
+          "#": 12,
+          "Code.Type": "Turn",
+          "Code": [
+            "if(!ElisShipId)",
+            "{",
+            "    if(CurTurn() < ElisNextSearch) exit;",
+            "    ElisNextSearch = CurTurn() + 30;",
+            "    SpawnElis();",
+            "}",
+            "dword base = ElisObject(ElisBaseId);",
+            "dword ship = ElisObject(ElisShipId);",
+            "if(!ship) exit;",
+            "str callsign = 'KX-17';",
+            "if(ShipName(ship) != callsign) SetName(ship, callsign);",
+            "if(base) PatrolElis(ship, base);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 180,
+          "Pos.y": 240,
+          "Parent": -1,
+          "#": 13,
+          "Code.Type": "DialogBegin",
+          "Code": [
+            "if(ElisDiscussed || !ElisShipId) exit;",
+            "dword station = GetShipRuins(Player());",
+            "if(!station) exit;",
+            "if(Id(station) != ElisBaseId) exit;",
+            "if(!ElisObject(ElisShipId)) exit;",
+            "AddDialogInject('ElisTalk', '', CT('Script.ShuMiniBoss_Elis.Ask'), 45);"
+          ]
+        },
+        {
+          "Type": "Top",
+          "Name": "",
+          "Pos.x": 300,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 15,
+          "Code.Type": "Turn",
+          "Code": [
+            "ElisDiscussed = 1;"
+          ]
+        }
+      ],
+      "Dialogs": [
+        {
+          "Type": "TDialog",
+          "Name": "ElisTalk",
+          "Pos.x": 180,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 14
+        }
+      ],
+      "DialogMessages": [
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 420,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 16,
+          "Msg": "А, это вы про Элиса! Ой, а вы ведь и не знаете. Это у нас так этого эквентора называют. Уж не знаю, кто придумал это имя и почему именно такое, но оно прижилось.<br><br>В общем, это результат одного нашего эксперимента. Во время одной из атак нам удалось отсечь эквентора от остальной группы, устроить ловушку в канале связи и задавить его системы приёма данных. Грубой силой, но мы его всё-таки взломали и взяли под контроль.<br><br>С тех пор он летает возле станции, а мы понемногу разбираем его память. Она у него просто невероятных размеров! Оказалось, что Келлер ещё и большой мастак придумывать новые способы хранения информации и анализа окружающей среды. Да даже наши лучшие телескопы, которыми мы изучаем галактику, собирают раз в десять меньше данных, чем рядовой келлероид! Так, о чём это я?<br><br>Ну так вот, он летает, собирает данные, а мы их изучаем и заодно разбираемся, как у доминаторов всё устроено и что у них в прошивке.",
+          "DMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogMsg",
+          "Name": "",
+          "Pos.x": 660,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 17,
+          "Msg": "Видите ли, рейнджер, на подготовку всей этой операции - просто материальную - у нас ушло полгода. Ещё в течение месяца бы бомбардировали эквентора потоками данных, чтобы вывести его системы защиты из строя. Попробуйте сами взять эскадру, поставить её в течение месяца следить за доминаторским кораблём, а одного из них ещё подлететь к нему поближе, не открывая огня, и просто возиться с нашей аппаратурой. Он вам многое о нас расскажет.<br><br>Так что на данный момент мы не можем ничего загрузить в ваш бортовой компьютер, а значит, о чём-то кроме единичных использований нам пока и нечего думать. Но будьте уверены - мы вовсю разрабатываем данный вопрос: мы убедили Совет, что наше оборудование никакое не передовое, а было собрано на коленке, а вот уже с финансированием мы горы свернём. Так что мы ещё дадим о себе знать.",
+          "DMsg.Num": "1"
+        }
+      ],
+      "DialogAnswers": [
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 540,
+          "Pos.y": 280,
+          "Parent": -1,
+          "#": 18,
+          "Msg": "Понятно. Удачи вам с Элисом.",
+          "AMsg.Num": "0"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "",
+          "Pos.x": 540,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 19,
+          "Msg": "А почему бы вам не проделать то же самое с остальными келлероидами?",
+          "AMsg.Num": "1"
+        },
+        {
+          "Type": "TDialogAnswer",
+          "Name": "restart",
+          "Pos.x": 780,
+          "Pos.y": 350,
+          "Parent": -1,
+          "#": 20,
+          "Msg": "Что ж, надеюсь, у вас получится.",
+          "AMsg.Num": "2"
+        }
+      ]
+    }
+  ],
+  "Visual.Links": [
+    {
+      "Type": "TGraphLink",
+      "Begin": 1,
+      "End": 0,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 2,
+      "End": 0,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 3,
+      "End": 1,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 3,
+      "End": 4,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 14,
+      "End": 15,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 15,
+      "End": 16,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 16,
+      "End": 18,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 16,
+      "End": 19,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 19,
+      "End": 17,
+      "Nom": 0,
+      "Arrow": true
+    },
+    {
+      "Type": "TGraphLink",
+      "Begin": 17,
+      "End": 20,
+      "Nom": 0,
+      "Arrow": true
+    }
+  ],
+  "BlockPar.EC.Total.Strings": 5,
+  "BlockPar.EC": [
+    {
+      "#": "0",
+      "String": "А, это вы про Элиса! Ой, а вы ведь и не знаете. Это у нас так этого эквентора называют. Уж не знаю, кто придумал это имя и почему именно такое, но оно прижилось.<br><br>В общем, это результат одного нашего эксперимента. Во время одной из атак нам удалось отсечь эквентора от остальной группы, устроить ловушку в канале связи и задавить его системы приёма данных. Грубой силой, но мы его всё-таки взломали и взяли под контроль.<br><br>С тех пор он летает возле станции, а мы понемногу разбираем его память. Она у него просто невероятных размеров! Оказалось, что Келлер ещё и большой мастак придумывать новые способы хранения информации и анализа окружающей среды. Да даже наши лучшие телескопы, которыми мы изучаем галактику, собирают раз в десять меньше данных, чем рядовой келлероид! Так, о чём это я?<br><br>Ну так вот, он летает, собирает данные, а мы их изучаем и заодно разбираемся, как у доминаторов всё устроено и что у них в прошивке."
+    },
+    {
+      "#": "1",
+      "String": "Видите ли, рейнджер, на подготовку всей этой операции - просто материальную - у нас ушло полгода. Ещё в течение месяца бы бомбардировали эквентора потоками данных, чтобы вывести его системы защиты из строя. Попробуйте сами взять эскадру, поставить её в течение месяца следить за доминаторским кораблём, а одного из них ещё подлететь к нему поближе, не открывая огня, и просто возиться с нашей аппаратурой. Он вам многое о нас расскажет.<br><br>Так что на данный момент мы не можем ничего загрузить в ваш бортовой компьютер, а значит, о чём-то кроме единичных использований нам пока и нечего думать. Но будьте уверены - мы вовсю разрабатываем данный вопрос: мы убедили Совет, что наше оборудование никакое не передовое, а было собрано на коленке, а вот уже с финансированием мы горы свернём. Так что мы ещё дадим о себе знать."
+    },
+    {
+      "#": "2",
+      "String": "Понятно. Удачи вам с Элисом."
+    },
+    {
+      "#": "3",
+      "String": "А почему бы вам не проделать то же самое с остальными келлероидами?"
+    },
+    {
+      "#": "4",
+      "String": "Что ж, надеюсь, у вас получится."
+    }
+  ]
+}
