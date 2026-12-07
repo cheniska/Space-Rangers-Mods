@@ -7,7 +7,7 @@
 <!-- sr-fixes:start -->
 [Скачать накопительные фиксы для Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux.1.7.x.fixes.zip)
 
-**Обновлено** 1.7.5 · 2026-12-06 23:42:26 (UTC+3)
+**Обновлено** 1.7.5 · 2026-12-06
 
 **Предыдущий выпуск** 1.7.4 · 2026-12-04
 <!-- sr-fixes:end -->
