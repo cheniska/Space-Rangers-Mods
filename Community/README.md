@@ -14,6 +14,8 @@
 
 <!-- sr-fixes:start -->
 [Скачать накопительные фиксы для Community 2026-11-28_r2](https://github.com/cheniska/Space-Rangers-Mods/releases/download/community/Community_Fixes.zip)
+
+**Обновлено** 2026-12-04 02:22:28 (UTC+3)
 <!-- sr-fixes:end -->
 
 ## Список модов (52)

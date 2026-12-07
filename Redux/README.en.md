@@ -6,6 +6,10 @@
 
 <!-- sr-fixes:start -->
 [Download cumulative fixes for Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux.1.7.x.fixes.zip)
+
+**Updated** 1.7.5 · 2026-12-06 23:42:26 (UTC+3)
+
+**Previous release** 1.7.4 · 2026-12-04
 <!-- sr-fixes:end -->
 
 [Instructions and archives for older versions](Fixes/README.en.md).
