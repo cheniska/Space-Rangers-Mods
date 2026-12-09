@@ -554,7 +554,7 @@
           "TakeItem": -1,
           "TakeAllItem": false,
           "OnTalk": "",
-          "OnActCode": "[t_OnPlayerChangeHull,t_OnEnteringForm,t_OnReEnteringForm]dword hull = ShipEqInSlot(Player(), t_Hull);dword oldHull = hull;if(ScriptItemActionType(t_OnPlayerChangeHull)) { hull = ScriptItemActObject1(); oldHull = ScriptItemActObject2(); }g_SyncPlayerDefence(hull, oldHull);",
+          "OnActCode": "[t_OnPlayerChangeHull,t_OnEnteringForm,t_OnReEnteringForm|]dword hull = ShipEqInSlot(Player(), t_Hull);dword oldHull = hull;if(ScriptItemActionType(t_OnPlayerChangeHull)) { hull = ScriptItemActObject1(); oldHull = ScriptItemActObject2(); }g_SyncPlayerDefence(hull, oldHull);",
           "EType": 1,
           "EUnique": "",
           "EMsg": ""
