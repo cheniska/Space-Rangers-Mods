@@ -19,7 +19,7 @@
       "DialogAnswers": [
         {
           "Type": "TDialogAnswer",
-          "Name": "exit",
+          "Name": "restart",
           "Pos.x": 300,
           "Pos.y": 120,
           "Parent": -1,
@@ -2752,7 +2752,7 @@
     {
       "Type": "TGraphLink",
       "Begin": 100,
-      "End": 93,
+      "End": 101,
       "Nom": 0,
       "Arrow": true
     },
