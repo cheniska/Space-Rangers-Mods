@@ -5479,7 +5479,7 @@
           "TakeItem": -1,
           "TakeAllItem": false,
           "OnTalk": "",
-          "OnActCode": "[t_OnPlayerChangeHull,t_OnEnteringForm,t_OnReEnteringForm|]\r\ndword next_hull = 0;\r\nif(ScriptItemActionType(t_OnPlayerChangeHull)) next_hull = ScriptItemActObject1();\r\ng_SyncLifeSystem(Player(), next_hull);",
+          "OnActCode": "[t_OnPlayerChangeHull,t_OnEnteringForm,t_OnReEnteringForm|Any]\r\nif (!ScriptItemActionType(t_OnStep)) {\r\n    dword next_hull = 0;\r\n    if(ScriptItemActionType(t_OnPlayerChangeHull)) next_hull = ScriptItemActObject1();\r\n    g_SyncLifeSystem(Player(), next_hull);\r\n}",
           "EType": 1,
           "EUnique": "",
           "EMsg": ""

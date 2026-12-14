@@ -372,6 +372,12 @@
           "Code": [
             "if(!ElisShipId)",
             "{",
+            "    int clearanceTurn;",
+            "    clearanceTurn = GLastTurnRun('MS_SB2', -1);",
+            "    if(clearanceTurn < 0) exit;",
+            "    int delaySeed;",
+            "    delaySeed = (GetObjectGenerationSeed(GalaxyPtr()) ^ clearanceTurn) & 2147483647;",
+            "    if(CurTurn() < clearanceTurn + 70 + (delaySeed % 31)) exit;",
             "    if(CurTurn() < ElisNextSearch) exit;",
             "    ElisNextSearch = CurTurn() + 30;",
             "    SpawnElis();",

@@ -28,6 +28,7 @@ FullDescription=Ѕои с  еллером. ѕозвол€ет настроить скорость роста получаемого у
 FullDescription=√алактика. ѕоказывает ход стартовой симул€ции и добавл€ет кнопку отмены генерации новой галактики; отмена генерации пока экспериментальна€.
 FullDescription=ƒоминаторы. ¬ галактиках с числом звЄзд больше 73 выбор подтипов учитывает долю захваченных систем. Ёто сохран€ет возможность по€влени€ берторов в больших галактиках, в том числе в текущих парти€х.
 FullDescription=»справлени€. ”стран€ет отдельные сбои с отсутствующим снар€жением, пустыми системами, отображением галактической карты и портретов, запуском игры при неактивном окне и чтением текстур.
+FullDescription=ћагазины оборудовани€. PlanetShopQuota исправл€ет проверку квот оружи€ на планетах; StationShopTarget фиксирует целевой размер магазина станции на врем€ одного обновлени€; StationShopInhabitedSource не пропускает удаление из-за случайного выбора необитаемой планеты. ќба исправлени€ включаютс€ в DLLSettings.BugFix.
 FullDescription=ѕодключайте мод до начала новой партии и не отключайте его дл€ сохранений, созданных с ним: такие сохранени€ могут зависеть от добавленных им настроек и возможностей.
 
 FullDescriptionEng=Controls. Adds a settings tab for rebinding keys by category: space, ship, planets and stations, arcade battles, menus and dialogs.
@@ -38,6 +39,7 @@ FullDescriptionEng=Keller battles. Lets you adjust how quickly incoming damage g
 FullDescriptionEng=Galaxy. Shows the progress of the initial simulation and adds a button to cancel new-galaxy generation; cancellation is still experimental.
 FullDescriptionEng=Dominators. In galaxies with more than 73 stars, subtype selection uses the share of systems they control. Bertors can still spawn in larger galaxies, including existing games.
 FullDescriptionEng=Fixes. Addresses some errors involving missing equipment, empty systems, galaxy-map and portrait display, startup while the game window is inactive, and texture reading.
+FullDescriptionEng=Equipment shops. PlanetShopQuota fixes weapon quota indexing on planets; StationShopTarget keeps the station shop target constant during one refresh; StationShopInhabitedSource prevents a random uninhabited planet from skipping stock removal. Both switches are in DLLSettings.BugFix.
 FullDescriptionEng=Enable the mod before starting a new game and keep it enabled for saves created with it: those saves may rely on its settings and features.
 
 
