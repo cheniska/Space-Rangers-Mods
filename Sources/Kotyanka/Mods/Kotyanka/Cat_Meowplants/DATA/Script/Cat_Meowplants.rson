@@ -96,8 +96,7 @@
             "        ShipDeleteCustomShipInfo(Player(),mp_name);",
             "    }",
             "}",
-            "if(~ShipFindCustomShipInfoByType(Player(),'bioMM_Miko')) GQuestVarExt_MikoBiomodule = 1;",
-            "else GQuestVarExt_MikoBiomodule = 0;"
+            "GQuestVarExt_MikoBiomodule = mp_found;"
           ]
         },
         {
@@ -109,6 +108,10 @@
           "#": 8,
           "Code.Type": "DialogBegin",
           "Code": [
+            "GQuestVarExt_MikoBiomodule = 0;",
+            "for(int biomodIdx = 0; biomodIdx < ShipCustomShipInfosCount(Player()); biomodIdx = biomodIdx + 1) {",
+            "    if(ShipCustomShipInfoTextData(Player(),biomodIdx,2) == 'Biomodules.8_gtu.20') { GQuestVarExt_MikoBiomodule = 1; break; }",
+            "}",
             "if(TalkByAI()) {",
             "    if(GetTalkType() == 3) {",
             "        if(~ShipFindCustomShipInfoByType(Player(),'bioMM_Akabos')) {",

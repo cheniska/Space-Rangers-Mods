@@ -6496,10 +6496,10 @@
             if(ShipMoney(cur_ship) < 1000000) continue;
             if(~ShipFindCustomShipInfoByType(cur_ship,'ArtiUniqueShipsPack_Crutch')) continue;
     
-            if(StarOwner(cur_star) == 2 && StarCustomFaction(cur_star) == '') {
+            if(StarOwner(cur_star) == 2 && StarHostileFaction(cur_star) == '') {
                 if(ShipStanding(cur_ship) == 2) continue;
             }
-            else if(!StarOwner(cur_star) && StarCustomFaction(cur_star) == '') {
+            else if(!StarOwner(cur_star) && StarHostileFaction(cur_star) == '') {
                 if(ShipStanding(cur_ship) == 8) continue;
             }
     

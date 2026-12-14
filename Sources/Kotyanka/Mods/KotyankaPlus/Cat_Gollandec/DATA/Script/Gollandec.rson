@@ -25,7 +25,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 35,
-          "Msg": "",
+          "Msg": "Заберу корабль со склада.",
           "AMsg.Num": "0"
         },
         {
@@ -35,7 +35,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 36,
-          "Msg": "",
+          "Msg": "Понятно.",
           "AMsg.Num": "1"
         },
         {
@@ -45,7 +45,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 37,
-          "Msg": "",
+          "Msg": "Хорошо.",
           "AMsg.Num": "2"
         },
         {
@@ -55,7 +55,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 38,
-          "Msg": "",
+          "Msg": "Вернусь позже.",
           "AMsg.Num": "3"
         },
         {
@@ -65,7 +65,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 39,
-          "Msg": "",
+          "Msg": "Понятно.",
           "AMsg.Num": "4"
         },
         {
@@ -75,7 +75,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 40,
-          "Msg": "",
+          "Msg": "Во сколько мне это обойдётся?",
           "AMsg.Num": "5"
         },
         {
@@ -85,7 +85,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 41,
-          "Msg": "",
+          "Msg": "Согласен. Приступайте.",
           "AMsg.Num": "6"
         },
         {
@@ -95,7 +95,7 @@
           "Pos.y": 575,
           "Parent": -1,
           "#": 42,
-          "Msg": "",
+          "Msg": "Я ещё подумаю.",
           "AMsg.Num": "7"
         }
       ],
@@ -107,9 +107,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 28,
-          "Msg": "",
-          "DMsg.Num": "0",
-          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str218\"))"
+          "Msg": "Да, есть, но сразу скажу что корпус экспериментальный, а значит - дорогой и уникальный. Твои заслуги перед Пиратским кланом внушают доверие и, если ты желаешь, мы можем продать тебе корпус, но сначала загрузим в бортовой компьютер программу слежения, чтобы получать данные для тестирования систем. Устраивает?",
+          "DMsg.Num": "0"
         },
         {
           "Type": "TDialogMsg",
@@ -118,9 +117,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 29,
-          "Msg": "",
-          "DMsg.Num": "1",
-          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str209\"))"
+          "Msg": "Да-да, мы вас ждали, всё готово, корабль ждёт вас на складе!<br>",
+          "DMsg.Num": "1"
         },
         {
           "Type": "TDialogMsg",
@@ -129,9 +127,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 30,
-          "Msg": "",
-          "DMsg.Num": "2",
-          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str114\"))"
+          "Msg": "Не понимаю, о чем вы",
+          "DMsg.Num": "2"
         },
         {
           "Type": "TDialogMsg",
@@ -140,9 +137,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 31,
-          "Msg": "",
-          "DMsg.Num": "3",
-          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str210\"))"
+          "Msg": "Работа не пыльная, но долгая. Подождите ещё пару дней.<br>",
+          "DMsg.Num": "3"
         },
         {
           "Type": "TDialogMsg",
@@ -151,9 +147,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 32,
-          "Msg": "",
-          "DMsg.Num": "4",
-          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str114\"))"
+          "Msg": "Не понимаю, о чем вы",
+          "DMsg.Num": "4"
         },
         {
           "Type": "TDialogMsg",
@@ -162,9 +157,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 33,
-          "Msg": "",
-          "DMsg.Num": "5",
-          "_orig_dtext": "DText(Format(CT(\"Script.Gollandec.Str223\"),\"<0>\",cost_sponsor,\"<1>\",cost_sponsor_node))"
+          "Msg": "Корабль с прогой будет <0> cr. и <1> нод.",
+          "DMsg.Num": "5"
         },
         {
           "Type": "TDialogMsg",
@@ -173,9 +167,8 @@
           "Pos.y": 505,
           "Parent": -1,
           "#": 34,
-          "Msg": "",
-          "DMsg.Num": "6",
-          "_orig_dtext": "DText(CT(\"Script.Gollandec.Str196\"))"
+          "Msg": "Приступаем к работе",
+          "DMsg.Num": "6"
         }
       ],
       "Dialogs": [
@@ -527,6 +520,7 @@
           "#": 53,
           "Code.Type": "Turn",
           "Code": [
+            "DText(Format(CT('Script.Gollandec.Str223'), '<' + '0>', cost_sponsor, '<' + '1>', cost_sponsor_node));",
             "if(ShipMoney(Player()) >= cost_sponsor && (GetNodesFromStorage(GetShipRuins(Player())) >= cost_sponsor_node || GetNodesFromShip(Player()) >= cost_sponsor_node)) {",
             "  DAdd(6);",
             "}",
