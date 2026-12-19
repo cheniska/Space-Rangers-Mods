@@ -1216,6 +1216,8 @@
             "}",
             "function g_ReduxAchCheckCraftor() {",
             "    if(RAResetLock || RAUnlocked[64]) exit;",
+            "    str raMusic = GetGameOptions('Music');",
+            "    if(raMusic != 'Yes' && raMusic != 'yes' && raMusic != 'True' && raMusic != 'true' && raMusic != 'TRUE' && raMusic != '1') exit;",
             "    str raTrack = lowercase(MusicControls('GetCurFile'));",
             "    if(findsubstr(raTrack,'craftor-') < 0) exit;",
             "    if(!RACraftor0 && findsubstr(raTrack,'craftor-space_pirate') >= 0) {",

@@ -5,11 +5,11 @@
 ## Fixes
 
 <!-- sr-fixes:start -->
-[Download cumulative fixes Solar 0.5.6](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_Fixes_0.5.6_2026-12-15.zip)
+[Download cumulative fixes Solar 0.5.7](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_fixes.zip)
 
-**Updated** 0.5.6 · 2026-12-15
+**Updated** 0.5.7 · 2026-12-19
 
-**Previous release** 0.5.5 · 2026-12-06
+**Previous release** 0.5.6 · 2026-12-15
 <!-- sr-fixes:end -->
 
 [Fix installation instructions](Fixes/README.en.md).

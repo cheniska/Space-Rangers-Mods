@@ -7,11 +7,11 @@
 Install the [matching full release](../README.en.md) first. Extract the cumulative ZIP into your game folder, replacing files when prompted. This ZIP includes earlier compatible fixes.
 
 <!-- sr-fixes:start -->
-[Download cumulative fixes for Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux.1.7.x.fixes.zip)
+[Download cumulative fixes for Redux 1.7.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/redux/Redux_fixes.zip)
 
-**Updated** 1.7.7 · 2026-12-15
+**Updated** 1.7.8 · 2026-12-19
 
-**Previous release** 1.7.6 · 2026-12-09
+**Previous release** 1.7.7 · 2026-12-15
 <!-- sr-fixes:end -->
 
 ## Legacy fixes for Redux 1.6
