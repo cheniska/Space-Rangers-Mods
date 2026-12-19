@@ -1840,7 +1840,7 @@
             "    if (GetShipRuins(Player())) startRuinsType=ShipTypeN(GetShipRuins(Player()));",
             "    else startRuinsType=0;",
             "",
-            "    if (startRuinsType != t_RC && !mSBeginState) {",
+            "    if (startRuinsType != t_RC && !mSBeginState && !(isPlayerInClan && CurrentMods('Expansion\\ExpTraitors'))) {",
             "        if (1==int((int(startClass)-1)/5)) DAddText(Format(CT('Script.Mod_UniExtraStarts.GotoRCPirate'),'<1'+'>',startSystemName,'<0'+'>', startRCName, '255,240,100'));",
             "        else DAddText(Format(CT('Script.Mod_UniExtraStarts.GotoRC'),'<1'+'>',startSystemName,'<0'+'>', startRCName,'255,240,100'));",
             "        Ether(3,'UniStart_GoToRC',Format(CT('Script.Mod_UniExtraStarts.GotoRCQuest'),'<1'+'>',startSystemName,'<0'+'>', startRCName,'255,240,100'));",

@@ -7,9 +7,9 @@
 <!-- sr-fixes:start -->
 [Download cumulative fixes for Reflection 1.9.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_Fixes.zip)
 
-**Updated** 1.9.6 · 2026-12-15
+**Updated** 1.9.6 · 2026-12-19
 
-**Previous release** 1.9.5 · 2026-12-06
+**Previous release** 1.9.6 · 2026-12-15
 <!-- sr-fixes:end -->
 
 [Instructions and archives for older versions](Fixes/README.en.md).
