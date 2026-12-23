@@ -7,9 +7,9 @@
 Сначала установите [полный выпуск той же версии](../). Когда накопительный ZIP появится, распакуйте его в папку игры с заменой файлов.
 
 <!-- sr-fixes:start -->
-[Скачать накопительные фиксы Solar 0.5.8](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_fixes.zip)
+[Скачать накопительные фиксы Solar 0.5.9](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_fixes.zip)
 
-**Обновлено** 0.5.8 · 2026-12-19
+**Обновлено** 0.5.9 · 2026-12-24
 
-**Предыдущий выпуск** 0.5.7 · 2026-12-19
+**Предыдущий выпуск** 0.5.8 · 2026-12-19
 <!-- sr-fixes:end -->
