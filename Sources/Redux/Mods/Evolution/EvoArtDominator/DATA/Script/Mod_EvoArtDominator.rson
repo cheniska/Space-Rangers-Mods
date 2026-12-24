@@ -403,7 +403,7 @@
             "        result = CurrentMods('Solar\\\\SolVerteroids') && EqCustomFaction(item) == 'Verter' && EquipmentImageName(item) == 'VerterRemains_' + remains_index && ((remains_index >= 0 && remains_index <= 8) || (remains_index >= 24 && remains_index <= 28));",
             "        exit;",
             "    }",
-            "    if(remains_index < 0 || remains_index >= 24) { result = 0; exit; }",
+            "    if(remains_index < 0 || remains_index >= 24 || ItemSubrace(item) == 3) { result = 0; exit; }",
             "    // Super Coordinators keep the same config key after renaming.",
             "    if(remains_index == 0 && EquipmentImageName(item) == 'Remains_0')",
             "    {",

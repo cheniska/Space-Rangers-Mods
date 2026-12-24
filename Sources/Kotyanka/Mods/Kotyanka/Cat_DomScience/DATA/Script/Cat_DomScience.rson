@@ -589,7 +589,9 @@
           "Code": [
             "if(GetShipRuins(Player())) {",
             "    if(FindModule()) {",
-            "        if(!CurrentMods('Evolution\\EvoSB') || DomiksDefeated()) {",
+            "        int all_series_defeated = DomiksDefeated();",
+            "        if(IsScriptActive('SolVerteroids')) all_series_defeated = RunFunctionFromScript('SolVerteroids', 'VictoryIncludingVerter');",
+            "        if(!CurrentMods('Evolution\\EvoSB') || all_series_defeated) {",
             "            if(ShipType(GetShipRuins(Player())) == 'SB') {",
             "                AddDialogInject('UnlockSB','',\"Я нашёл здесь модуль памяти...\",15);",
             "            }",

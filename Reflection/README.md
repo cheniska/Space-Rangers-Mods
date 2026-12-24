@@ -7,9 +7,9 @@
 <!-- sr-fixes:start -->
 [Скачать накопительные фиксы для Reflection 1.9.0](https://github.com/cheniska/Space-Rangers-Mods/releases/download/reflection/Reflection_Fixes.zip)
 
-**Обновлено** 1.9.6 · 2026-12-19
+**Обновлено** 1.9.7 · 2026-12-24
 
-**Предыдущий выпуск** 1.9.6 · 2026-12-15
+**Предыдущий выпуск** 1.9.6 · 2026-12-19
 <!-- sr-fixes:end -->
 
 [Инструкции и архивы для старых версий](Fixes/).
