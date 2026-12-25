@@ -13,7 +13,7 @@ The table shows the upload date of the current fixes archive.
 | Universe Redux | [Current installer](Redux/README.en.md) | [Cumulative fixes](Redux/Fixes/README.en.md)<br>1.7.10 · 2026-12-24 |
 | Reflection | [Current installer](Reflection/README.en.md) | [Cumulative fixes](Reflection/Fixes/README.en.md)<br>1.9.7 · 2026-12-24 |
 | Community Mods | [Current ZIP](Community/README.en.md) | [Cumulative fixes](Community/README.en.md#fixes)<br>2026-12-19 |
-| Solar | [Current ZIP](Solar/README.en.md) | [Cumulative fixes](Solar/Fixes/README.en.md)<br>0.5.10 · 2026-12-24 |
+| Solar | [Current ZIP](Solar/README.en.md) | [Cumulative fixes](Solar/Fixes/README.en.md)<br>0.5.11 · 2026-12-25 |
 
 ## For mod developers
 

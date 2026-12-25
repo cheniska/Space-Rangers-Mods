@@ -13,7 +13,7 @@
 | Universe Redux | [Актуальный установщик](Redux/) | [Фиксы Redux](Redux/Fixes/)<br>1.7.10 · 2026-12-24 |
 | Reflection | [Актуальный установщик](Reflection/) | [Фиксы Reflection](Reflection/Fixes/)<br>1.9.7 · 2026-12-24 |
 | Community Mods | [Актуальный ZIP](Community/) | [Фиксы](Community/#фиксы)<br>2026-12-19 |
-| Solar | [Актуальный ZIP](Solar/) | [Фиксы Solar](Solar/Fixes/)<br>0.5.10 · 2026-12-24 |
+| Solar | [Актуальный ZIP](Solar/) | [Фиксы Solar](Solar/Fixes/)<br>0.5.11 · 2026-12-25 |
 
 ## Разработчикам
 
