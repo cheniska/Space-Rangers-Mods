@@ -2,7 +2,7 @@ Name=SolUtilities
 
 Author=FC_Fan, zauronix
 
-Conflict=
+Conflict=FairanCoalitionHeart
 
 Dependence=
 
@@ -20,6 +20,7 @@ SmallDescription=Управление, диалоги, маршруты, настройки доминаторов и исправле
 SmallDescription=<color=255,165,0>Мод </color><color=255,0,0>нельзя включать</color><color=255,165,0> / </color><color=255,0,0>нельзя отключать</color><color=255,165,0> во время партии.</color>
 
 
+FullDescription=При ошибке создания текстуры SolHook.log показывает ресурс, параметры текстуры, свободную память и результат повторной попытки. Диагностику отключает DLLSettings.TextureDiagnostics=0.
 FullDescription=Управление. Добавляет в настройки игры отдельную вкладку для переназначения клавиш по разделам: космос, корабль, планеты и станции, аркадные бои, меню и диалоги.
 FullDescription=Диалоги. Позволяет выбирать ответы цифрами на клавиатуре и открывать бортовой журнал клавишей F1 прямо во время разговора.
 FullDescription=Маршруты. Позволяет добавлять на карте несколько точек пути через Shift+клик. Корабль посещает их по очереди; обычный клик по-прежнему задаёт одну новую цель.
@@ -29,8 +30,9 @@ FullDescription=Галактика. Показывает ход стартовой симуляции и добавляет кнопку
 FullDescription=Доминаторы. В галактиках с числом звёзд больше 73 выбор подтипов учитывает долю захваченных систем. Это сохраняет возможность появления берторов в больших галактиках, в том числе в текущих партиях.
 FullDescription=Исправления. Устраняет отдельные сбои с отсутствующим снаряжением, пустыми системами, отображением галактической карты и портретов, запуском игры при неактивном окне и чтением текстур.
 FullDescription=Магазины оборудования. PlanetShopQuota исправляет проверку квот оружия на планетах; StationShopTarget фиксирует целевой размер магазина станции на время одного обновления; StationShopInhabitedSource не пропускает удаление из-за случайного выбора необитаемой планеты. Оба исправления включаются в DLLSettings.BugFix.
-FullDescription=Подключайте мод до начала новой партии и не отключайте его для сохранений, созданных с ним: такие сохранения могут зависеть от добавленных им настроек и возможностей.
+FullDescription=Подключайте мод до начала новой партии и не отключайте его для сохранений, созданных с ним: такие сохранения могут зависеть от добавленных им настроек и возможностей. Исправлено начисление фоновых очков звания клановых пиратов (DLLSettings.BugFix.PirateRankPoints).
 
+FullDescriptionEng=When texture creation fails, SolHook.log records the resource, texture parameters, free memory and retry result. Set DLLSettings.TextureDiagnostics=0 to disable these diagnostics.
 FullDescriptionEng=Controls. Adds a settings tab for rebinding keys by category: space, ship, planets and stations, arcade battles, menus and dialogs.
 FullDescriptionEng=Dialogs. Lets you choose answers with number keys and open the ship journal with F1 during a conversation.
 FullDescriptionEng=Routes. Shift-click on the map to queue several waypoints. The ship visits them in order; a regular click still sets a single new destination.
@@ -40,7 +42,7 @@ FullDescriptionEng=Galaxy. Shows the progress of the initial simulation and adds
 FullDescriptionEng=Dominators. In galaxies with more than 73 stars, subtype selection uses the share of systems they control. Bertors can still spawn in larger galaxies, including existing games.
 FullDescriptionEng=Fixes. Addresses some errors involving missing equipment, empty systems, galaxy-map and portrait display, startup while the game window is inactive, and texture reading.
 FullDescriptionEng=Equipment shops. PlanetShopQuota fixes weapon quota indexing on planets; StationShopTarget keeps the station shop target constant during one refresh; StationShopInhabitedSource prevents a random uninhabited planet from skipping stock removal. Both switches are in DLLSettings.BugFix.
-FullDescriptionEng=Enable the mod before starting a new game and keep it enabled for saves created with it: those saves may rely on its settings and features.
+FullDescriptionEng=Enable the mod before starting a new game and keep it enabled for saves created with it: those saves may rely on its settings and features. Fixes passive rank points for clan pirates (DLLSettings.BugFix.PirateRankPoints).
 
 
 

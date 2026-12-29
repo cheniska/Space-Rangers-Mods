@@ -5,11 +5,11 @@
 ## Фиксы
 
 <!-- sr-fixes:start -->
-[Скачать накопительные фиксы Solar 0.5.11](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_fixes.zip)
+[Скачать накопительные фиксы Solar 0.5.12](https://github.com/cheniska/Space-Rangers-Mods/releases/download/solar/Solar_fixes.zip)
 
-**Обновлено** 0.5.11 · 2026-12-25
+**Обновлено** 0.5.12 · 2026-12-29
 
-**Предыдущий выпуск** 0.5.10 · 2026-12-24
+**Предыдущий выпуск** 0.5.11 · 2026-12-25
 <!-- sr-fixes:end -->
 
 [Инструкция по установке фиксов](Fixes/).
